@@ -13,7 +13,7 @@ pageClass: container-page container-columns
 - [P4wnP1](https://github.com/mame82/P4wnP1) - P4wnP1 是一个高度可定制的 USB 攻击平台，基于低成本的 Raspberry Pi Zero 或 Raspberry Pi Zero W（HID 后门必需）。
 - [Smart Mirror](https://github.com/evancohen/smart-mirror) - 带 IoT 集成的语音控制智能镜子。
 - [Circle](https://github.com/rsta2/circle) - 适用于 Raspberry Pi 的 C++ 裸机环境。
-- [Secluso](https://github.com/secluso/core) - 默认私有的 Raspberry Pi 家庭安全摄像头，使用端到端加密。支持 Raspberry Pi Zero 2 W。
+- [Secluso](https://github.com/secluso/core) - 默认私有的 Raspberry Pi 家庭安防摄像头，使用端到端加密。支持 Raspberry Pi Zero 2 W。
 - [PiFmRds](https://github.com/ChristopheJacquet/PiFmRds) - 使用 Raspberry Pi 的 FM-RDS 发射器。
 - [CookCLI](https://github.com/cooklang/CookCLI) - 将Raspberry Pi变成自托管食谱服务器。使用纯文本Cooklang格式管理食谱，提供Web界面、购物清单和膳食计划。
 - [Stratux](https://github.com/cyoung/stratux) - 开源 ADS-B 接收器，通过 wifi 将天气、交通、GPS 和 AHRS 数据馈送到电子飞行包软件。
@@ -38,7 +38,7 @@ pageClass: container-page container-columns
 - [Hearing aid prototoype](https://github.com/m-r-s/hearingaid-prototype) - 由 Raspberry Pi 驱动的助听器原型。
 - [Internet Chronometer](https://github.com/rothman857/chronometer) - 将 Raspberry Pi 变成互联网天文钟。
 - [RPI tempmon](https://github.com/gavinlyonsrepo/raspberrypi_tempmon) - CPU GPU 温度监控器，具有 LED GPIO、图形输出、电子邮件、报警限制、通知和日志记录等多种功能。
-- [docsis-cable-load-monitor](https://github.com/sp4rkie/docsis-cable-load-monitor) - 用于监控DOCSIS电缆网络下游负载的工具。
+- [docsis-cable-load-monitor](https://github.com/sp4rkie/docsis-cable-load-monitor) - 用于监控 DOCSIS 电缆网络下游负载的工具。
 - [clockOS](https://github.com/iGerli/clockOS) - 使用Raspberry Pi显示屏的简单智能桌面时钟。
 - [Raspberry Pi Setup](https://github.com/atao/raspberrypi-setup) - ⚡ 快速设置我的 Raspberry Pi。
 - [Ceil](https://github.com/helmuthva/ceil) - 自动配置的 RPi 集群，在裸机上运行 K8S。
@@ -55,29 +55,29 @@ pageClass: container-page container-columns
 - [pi_payments](https://github.com/anshulahuja98/pi_payments) - 基于 RFID 的支付模块。
 - [DIY Arcade Machine](https://github.com/SimonWaldherr/DIY-Arcade-Machine) - 基于 Raspberry Pi Pico、Hub75 LED 矩阵和其他一些部件（Wii 双节棍、3D 打印零件等）的复古风格街机。
 - [idle-less](https://github.com/tvup/idle-less) - 基于 Docker 的 nginx 反向代理，可通过 Wake-on-LAN 唤醒休眠服务器，非常适合节能的 Raspberry Pi 家庭实验室。
-- [NALIVATOR-9000](https://github.com/fote/nalivator9000) - 机器人调酒师，用 Golang 实现 Telegram 机器人接口和语音合成，制作鸡尾酒。
+- [NALIVATOR-9000](https://github.com/fote/nalivator9000) - 机器人调酒师，用于制作鸡尾酒，带 Telegram 机器人接口和 Golang 语音合成。
 - [RaspiBlitz](https://github.com/rootzoll/raspiblitz) - 运行自己的 Lightning Node 最快且最便宜的方式。
-- [Gaussmeter](https://github.com/gaussmeter/gaussmeter) - 利用 Raspberry Pi Zero W、WS2812B LED 和 Tesla API 收集并显示 Tesla 状态的项目。
+- [Gaussmeter](https://github.com/gaussmeter/gaussmeter) - 利用 Raspberry Pi Zero W、WS2812B LED 和 Tesla API 收集并显示特斯拉状态的项目。
 - [Drumbooth controller with touch interface](https://github.com/FDelporte/DrumBoothController) - 使用 Java、JavaFX、Pi4J 和 Arduino 控制 8 个继电器和 LED 灯带的项目。
 - [Pi Image Capturer](https://github.com/rajeshkumarkhadka/Pi-Image-Capturer) - 捕获图像，集成 Google IoT 云平台生态系统。
 - [RGB-LED-Matrix](https://github.com/SimonWaldherr/RGB-LED-Matrix) - 一块 128x128 像素 RGB LED 矩阵，用于显示图像、动画、康威生命游戏及其他内容。
 - [Occu-Pi](https://github.com/bww/occu-pi) - Occu-pi 的控制器软件，一个超棒的浴室门传感器。
 - [Ultimate DNS Shield](https://github.com/cherifon/Ultimate-DNS-Shield) - 在 Raspberry Pi 4 上使用 Pi-hole、Unbound 和 Docker 的自托管递归 DNS 服务器。
-- [Relayboard Control](https://github.com/leinir/relayboard-control) - 一个将 Waveshare 8 通道继电器板连接到 MQTT 服务器的 Qt 应用程序。
+- [Relayboard Control](https://github.com/leinir/relayboard-control) - 一个 Qt 应用程序，用于将 Waveshare 8 通道继电器板连接到 MQTT 服务器。
 - [NanoBot AI Chat Robot](https://github.com/samartzidis/NanoBot) - 树莓派驱动的 AI 聊天机器人，适合教育和教学辅助。
-- [CocktailTDI](https://github.com/SimonWaldherr/CocktailTDI) - 另一款鸡尾酒机器（由Raspberry Pi 4、Golang、气动泵和阀门驱动）。
-- [PiSpot-Show](https://github.com/GeiserX/PiSpot-Show) - WiFi 优惠券显示系统，集成天气和 PiJuice 电池管理。
+- [CocktailTDI](https://github.com/SimonWaldherr/CocktailTDI) - 另一台鸡尾酒机器（由 Raspberry Pi 4、Golang、气动泵和阀门驱动）。
+- [PiSpot-Show](https://github.com/GeiserX/PiSpot-Show) - WiFi 凭证显示系统，集成天气和 PiJuice 电池管理。
 - [PiSpot Watch](https://github.com/GeiserX/PiSpot-Watch) - 腕戴式 Pi Zero 智能手表，带电子墨水显示屏，通过按钮按需生成 WiFi 优惠券代码。
-- [40-node Raspberry Pi Cluster](http://hackaday.com/2014/02/17/40-node-raspi-cluster/) - 旨在小于全塔式台式机尺寸的集群。
-- [BeeMonitor](https://beemonitor.org/setup/) - 蜂箱监控项目。
+- [40-node Raspberry Pi Cluster](http://hackaday.com/2014/02/17/40-node-raspi-cluster/) - 目标尺寸小于全塔式台式机的集群。
+- [BeeMonitor](https://beemonitor.org/setup/) - 蜜蜂蜂箱监控项目。
 - [BlackRoad OS](https://blackroad.io) - 自托管边缘 AI 操作系统，在配备 Hailo-8 加速器的 Raspberry Pi 5 集群上运行 52 TOPS 推理，支持 WireGuard 网状网络和自愈自动化。
-- [Building a Ceph Cluster on Raspberry Pi](http://bryanapperson.com/blog/the-definitive-guide-ceph-cluster-on-raspberry-pi/) - 高冗余、低功耗的RADOS家庭存储解决方案。
+- [Building a Ceph Cluster on Raspberry Pi](http://bryanapperson.com/blog/the-definitive-guide-ceph-cluster-on-raspberry-pi/) - 高冗余、低功耗的 RADOS 家庭存储解决方案。
 - [Building Timelapse with Resin](https://steveedson.co.uk/project-matilda/) - 使用 Docker、Resin 和 3G 互联网远程部署延时摄影相机。
 - [Chromebook Charger Kiosk](https://www.reddit.com/r/raspberry_pi/comments/53nj1z/chromebook_charger_kiosk_last_minute_charge_for/) - 为学校使用Chromebook的学生设计的定时充电站。
 - [Coder for Raspberry Pi](http://googlecreativelab.github.io/coder/) - 由谷歌员工发起的开源项目，将Raspberry Pi变成简单、小巧的个人Web服务器和基于Web的开发环境。
 - [DIY USB Rubber Ducky](https://hackaday.io/project/17598-diy-usb-rubber-ducky) - Raspberry Pi Zero Rubber Ducky被几乎所有带USB端口的设备识别为USB HID，从而允许您像键盘一样运行自定义脚本。
 - [FruitNanny](https://ivadim.github.io/2017-08-21-fruitnanny/) - 婴儿监视器，包括定制外壳、服务器和客户端源代码。
-- [Harry Potter and the real life Daily Prophet](https://www.raspberrypi.org/blog/harry-potter-and-the-real-life-daily-prophet/) - 使用7英寸Raspberry Pi显示屏模拟《哈利·波特》中的预言家日报。
+- [Harry Potter and the real life Daily Prophet](https://www.raspberrypi.org/blog/harry-potter-and-the-real-life-daily-prophet/) - 使用 7 英寸 Raspberry Pi 显示屏模拟《哈利·波特》中的预言家日报。
 - [Jasper](https://jasperproject.github.io/) - 灵活的开源个人助理。
 - [LocalKin](https://localkin.dev) - 23MB 单二进制 AI Agent，适用于树莓派和边缘设备。自我锻造技能，Genesis 协议用于自动硬件发现（GPIO、I2C、USB、Camera），离线优先，支持 Ollama。
 - [Lumos](https://www.instructables.com/id/LUMOS-Smart-Lamp-for-Better-Health/) - 智能灯，助你更好睡眠。
@@ -90,8 +90,8 @@ pageClass: container-page container-columns
 - [Pi4j Project](http://pi4j.com) - Raspberry Pi 的 Java I/O 库。
 - [PiAware](https://uk.flightaware.com/adsb/piaware/install) - 使用 Raspberry Pi 进行实时航班跟踪。
 - [PiE-Ink](http://www.htxt.co.za/2017/02/07/pie-ink-is-a-raspberry-pi-name-tag-that-uses-an-e-ink-display/) - 运行在 Pi Zero 上的电子墨水名牌显示器。
-- [PiScan](http://denis.papathanasiou.org/posts/2015.05.30.post.html) - 使用树莓派 + EAN 扫描器模拟 Amazon Dash 下单。
-- [Planning lunch with a Slackbot on resin.io](https://resin.io/blog/planning-lunch-with-a-slackbot-on-resin-io/) - Node.js Slackbot（午餐机器人），托管在 Resin 上。
+- [PiScan](http://denis.papathanasiou.org/posts/2015.05.30.post.html) - 使用 Raspberry Pi + EAN 扫描器模拟 Amazon Dash 下单。
+- [Planning lunch with a Slackbot on resin.io](https://resin.io/blog/planning-lunch-with-a-slackbot-on-resin-io/) - Node.js Slackbot（lunchbot），托管在 Resin 上。
 - [Power Sniffing Strip](https://hackaday.com/2012/10/04/malicious-raspberry-pi-power-strip-looks-a-bit-scary/) - 外壳集成在电源插排中，嗅探网络数据。
 - [Project MyHouse](https://maxoffsky.com/research-progress/project-myhouse-a-smart-dollhouse-with-gesture-recognition/) - 带手势识别的智能玩偶屋，使用树莓派 3 或 Pi Zero 和 PSMove 运动控制器。
 - [Raspberry Pi Erlang Cluster](https://medium.com/@pieterjan_m/erlang-pi2-arm-cluster-vs-xeon-vm-40871d35d356#.bpao66cm8) - Raspberry Pi 2 上的 Erlang 集群。
@@ -101,11 +101,11 @@ pageClass: container-page container-columns
 - [Receiving GOES-16 Images on a Raspberry Pi](https://gist.github.com/lxe/c1756ca659c3b78414149a3ea723eae2#file-goes16-rtlsdr-md) - 一个高级项目，使用软件定义无线电（SDR）接收 GOES-16 卫星的天气图像。
 - [Rhasspy](https://rhasspy.readthedocs.io) - 开源、完全离线的语音助手服务集，与 Home Assistant、Node-RED、MQTT 等配合良好。
 - [RPi-eth-display](https://pierre-couy.dev/tinkering/2023/03/turning-rpi-into-external-monitor-driver.html) - 开源的 DisplayLink 替代方案，以太网转 HDMI 适配器。
-- [Skate-o-Meter](http://www.instructables.com/id/Skate-o-Meter/) - 带 RFID 用户系统的滑板里程表和速度计。
+- [Skate-o-Meter](http://www.instructables.com/id/Skate-o-Meter/) - 带有 RFID 用户系统的滑板里程表和速度计。
 - [SkyJack](https://samy.pl/skyjack/) - 接管并完全控制无线距离内的任何 Parrot AR Drone。
 - [Smart Security Camera](https://www.pyimagesearch.com/2019/03/25/building-a-raspberry-pi-security-camera-with-opencv/) - 使用 OpenCV、Twilio 和 WebCam/picam。
 - [StreamPi](https://stream-pi.com/) - Elgato Stream Deck 的稳健替代品，可以启动应用程序、脚本、网站并控制 OBS 等应用程序。
-- [TelePi](https://github.com/besoeasy/telepi) - Telepi 允许你通过 Telegram 监控和控制你的 Raspberry Pi，具有文件下载、系统监控、网络洞察、速度测试以及打开 Web 隧道等功能。
+- [TelePi](https://github.com/besoeasy/telepi) - Telepi 允许你通过 Telegram 监控和控制 Raspberry Pi，具有文件下载、系统监控、网络洞察、速度测试以及打开 Web 隧道等功能。
 - [Vinyl Shelf Finder](https://valentingalea.github.io/vinyl-shelf-finder/) - 使用倾斜和旋转激光在唱片收藏中找到唱片。
 - [Voice Kit](https://aiyprojects.withgoogle.com/voice) - 来自 Google 的 AIY Voice Kit，用于构建使用 Google Assistant 的独立语音识别系统，或为你的基于 Raspberry Pi 的项目添加语音识别和自然语言处理。
 - [Whispering Mirror](http://whisperingwallproject.com/whisperingmirror/) - 使用 Hifiberry DAC 的交互式声音艺术装置。
@@ -156,7 +156,7 @@ pageClass: container-page container-columns
 - [Raspbian QEMU with network](https://ownyourbits.com/2017/02/06/raspbian-on-qemu-with-network-access/) - 在 Raspbian 上启动 QEMU 的简单工具，带有系统和内核所需的修改。自动网络访问。方便在电脑上创建镜像。
 - [RelaySSH](https://relayssh.com) - 为位于 CGNAT 或 LTE 后面的树莓派提供托管的反向 SSH 中继，使用普通 ssh 连接，无需端口转发或客户端软件。
 - [sbc.compare](https://sbc.compare/raspberry-pi) - 20多款Raspberry Pi型号的基准测试、规格和价格，从Zero到Pi 5的各种内存版本，均采用相同方法在内部测试，并提供并排对比。
-- [WiFi config generator](https://steveedson.co.uk/tools/wpa/) - 用于生成包含WiFi设置的wpa_supplicant.conf文件的简单工具。
+- [WiFi config generator](https://steveedson.co.uk/tools/wpa/) - 用于生成包含 WiFi 设置的 wpa_supplicant.conf 文件的简单工具。
 :::
 
 ::: masonry
@@ -176,7 +176,7 @@ pageClass: container-page container-columns
 - [Arch Linux ARM](https://archlinuxarm.org/) - 轻量且灵活的 Linux 发行版，力求保持简单。
 - [Armbian](https://www.armbian.com/rpi4b/) - 面向单板计算机（SBC）的基础操作系统平台，其他项目可放心在其上构建。
 - [balenaOS](https://www.balena.io/os/) - 用于在嵌入式设备上运行 Docker 容器的开源操作系统，专为可靠性而设计，并已在生产环境中得到验证。
-- [BerryBoot](http://www.berryterminal.com/doku.php/berryboot) - 引导加载程序/通用操作系统安装器，支持 VNC 和 HDMI-CEC。
+- [BerryBoot](http://www.berryterminal.com/doku.php/berryboot) - 引导加载程序/通用操作系统安装程序，支持 VNC 和 HDMI-CEC。
 - [Channels DVR Server](https://getchannels.com/raspberry-pi/) - 用于 Channels DVR Server 的自定义镜像，提供全屋 DVR 系统。
 - [Debian](https://raspi.debian.net) - 非官方的 Raspberry Pi Debian 镜像（由 Debian 开发者维护）。
 - [Fedora](https://fedoraproject.org/wiki/Raspberry_Pi#Preparing_the_SD_card) - 为 Pi 构建的 Linux Fedora 发行版。
@@ -184,7 +184,7 @@ pageClass: container-page container-columns
 - [FreedomBox](https://www.freedombox.org) - FreedomBox 是面向非专家的私人家庭服务器。
 - [Gentoo](https://wiki.gentoo.org/wiki/Raspberry_Pi) - 适用于 Raspberry Pi 的 Gentoo Stage 3 tarball。
 - [Gladys Assistant](https://gladysassistant.com) - Gladys，一个隐私优先的开源家庭助手。
-- [HamPi](https://sourceforge.net/projects/hampi/) - 前身为 W3DJS Raspberry Pi for Ham Radio。
+- [HamPi](https://sourceforge.net/projects/hampi/) - 原名为 W3DJS Raspberry Pi for Ham Radio。
 - [Hass.io](https://home-assistant.io/hassio/installation/) - 用于嵌入式设备的家庭自动化操作系统/应用程序，也可独立使用。
 - [HypriotOS](http://blog.hypriot.com/about/) - 基于 Debian 的精简操作系统，专为运行 Docker 优化。
 - [Kali Linux](https://www.offensive-security.com/kali-linux-arm-images/) - 面向 ARM 设备的渗透测试与道德黑客 Linux 发行版。
@@ -234,19 +234,19 @@ pageClass: container-page container-columns
 - [Bridging Wifi to the Raspberry Pi over Ethernet](https://thibmaek.com/posts/bridging-wifi-to-the-raspberry-pi-over-ethernet) - 在 macOS 与 Raspberry Pi 之间设置网络共享连接。
 - [Build a $35 Time Capsule](https://raymii.org/s/articles/Build_a_35_dollar_Time_Capsule_-_Raspberry_Pi_Time_Machine.html) - Time Machine 备份服务器。
 - [Controlling Spotify with Slack and a Raspberry Pi](https://thesocietea.org/2016/03/controlling-spotify-with-slack-and-a-raspberry-pi/) - 使用 libspotify 控制 Spotify 与 Slack 的 Node.js 项目。
-- [DC++ Hub](https://medium.com/@anshul.ahu/guide-to-setup-an-adc-dc-hub-on-raspberry-pi-4dbf86ca8547) - 在 Raspberry Pi 上设置 ADC（DC++）集线器的指南。
+- [DC++ Hub](https://medium.com/@anshul.ahu/guide-to-setup-an-adc-dc-hub-on-raspberry-pi-4dbf86ca8547) - 在 Raspberry Pi 上设置 ADC（DC++）Hub 的指南。
 - [DIY Neural Network](http://hackaday.com/2017/06/14/diy-raspberry-neural-network-sees-all-recognizes-some/) - 利用图像识别和 Google 的 Inception 识别特定物体。
 - [Docker Swarm with LetsEncrypt](https://aaron.haurwitz.com/#!/posts/raspberry-pi-docker-swarm-with-lets-encrypt) - 关于如何使用 Docker 搭建集群、使用 Docker Compose 分发服务以及使用 Letsencrypt 签署有效 SSL 证书的清晰指南。
-- [How To Make a Raspberry Pi Turn on a Lamp with iBeacon™ Technology](http://developer.radiusnetworks.com/2014/04/27/how-to-make-a-raspberry-pi-turn-on-a-lamp-with-an-ibeacon.html) - 适合初学者的 Beacon 技术使用指南。
+- [How To Make a Raspberry Pi Turn on a Lamp with iBeacon™ Technology](http://developer.radiusnetworks.com/2014/04/27/how-to-make-a-raspberry-pi-turn-on-a-lamp-with-an-ibeacon.html) - 面向初学者的 Beacon 技术使用指南。
 - [Raspberry Pi 5 SSD Boot Guide](https://raspberry.tips/raspberry-pi-5-zubehoer-test) - 关于使用 NVMe SSD 升级 RPi 5 的全面指南，包括基准测试和硬件兼容性测试（2026 年更新）。
 - [Raspberry Pi Game Console](https://lifehacker.com/how-to-turn-your-raspberry-pi-into-a-retro-game-console-498561192) - 如何用 35 美元打造一台 Raspberry Pi 复古游戏机。
 - [Raspberry Pi login with SSH keys](https://thibmaek.com/posts/raspberry-pi-login-with-ssh-keys) - Raspberry Pi 上 SSH 会话的无密码登录。
 - [Raspberry Pi Media Server Guides](http://www.htpcguides.com/category/raspberry-pi/) - 来自 HTPC Guides 的媒体服务器和 NAS 教程。
-- [Turn a Raspberry Pi into a Plex Media Server](https://www.codedonut.com/raspberry-pi/raspberry-pi-plex-media-server/) - 设置 Plex 媒体服务器以流式传输所有媒体内容的初学者指南。
+- [Turn a Raspberry Pi into a Plex Media Server](https://www.codedonut.com/raspberry-pi/raspberry-pi-plex-media-server/) - 面向初学者的 Plex 媒体服务器设置指南，用于流式传输所有媒体内容。
 - [Turn the Raspberry Pi Zero into a mini dongle computer](https://n-o-d-e.net/pi_zero_dongle.html) - 设置 pi0 以通过 USB 进行 SSH 和 VNC 连接。
 - [TutorialSearch](https://tutorialsearch.io/browse/programming-languages/raspberry-pi) - 免费跨平台搜索引擎，索引来自 Udemy、Skillshare、Pluralsight 等主要学习平台 45+ 类别的 50,000+ 教程。
 - [Use a Raspberry Pi with multiple WiFi networks](https://www.mikestreety.co.uk/blog/use-a-raspberry-pi-with-multiple-wifi-networks) - 关于在 Raspberry Pi 上使用多个网络的教程。
-- [Use a Raspberry Pi with Netflix](https://thepi.io/how-to-watch-netflix-on-the-raspberry-pi/) - 在 Raspberry Pi 上观看 Netflix 的教程。
+- [Use a Raspberry Pi with Netflix](https://thepi.io/how-to-watch-netflix-on-the-raspberry-pi/) - 关于在 Raspberry Pi 上观看 Netflix 的教程。
 - [Using openSUSE's YaST on the Raspberry Pi](https://www.raspberry-pi-geek.com/Archive/2017/22/Using-openSUSE-s-YaST-on-the-Raspberry-Pi) - 。
 :::
 
@@ -262,7 +262,7 @@ pageClass: container-page container-columns
 
 ::: masonry
 ## 文章
-- [Raspberry Pi A to Z List](https://github.com/wtsxDev/Raspberry-Pi) - 包含常见问题与陷阱链接的完整列表。
+- [Raspberry Pi A to Z List](https://github.com/wtsxDev/Raspberry-Pi) - 包含常见问题与陷阱链接的全面列表。
 - [10 Years of Raspberry Pi](https://kandi.openweaver.com/collections/educational-service-providers/10-years-of-raspberry-pi) - 关于树莓派 10 周年的合集，展示了业余爱好者用例、家庭自动化、物联网、操作系统和实用工具中最受欢迎的库。
 - [Raspberry Pi and why do I need one?](https://www.liquidlight.co.uk/blog/article/raspberry-pi-what-is-it-and-why-do-i-need-one/) - 树莓派入门介绍及其用途。
 - [Raspberry Pi Beginners](https://medium.com/@anshul.ahu/how-to-setup-raspberry-pi-for-beginners-aeedc2cb994a) - 面向初学者的树莓派设置指南。
@@ -302,7 +302,7 @@ pageClass: container-page container-columns
 - [Screen Stream Mirroring](https://play.google.com/store/apps/details?id=com.mobzapp.screenstream.trial) - 将手机屏幕直接流式传输到 Pi。
 - [TeamViewer](https://play.google.com/store/apps/details?id=com.teamviewer.teamviewer.market.mobile) - 在路上时远程进入 Raspberry Pi！。
 - [Termius](https://play.google.com/store/apps/details?id=com.server.auditor.ssh.client) - 适用于 Pi 的最简洁 SSH 客户端之一。
-- [Tubio](https://play.google.com/store/apps/details?id=com.aesoftware.tubio) - 将网络视频直接投射到 Pi。
+- [Tubio](https://play.google.com/store/apps/details?id=com.aesoftware.tubio) - 直接将网络视频投射到 Pi。
 - [Turbo FTP](https://play.google.com/store/apps/details?id=turbo.client) - 一款用于访问树莓派文件的好用 FTP 客户端应用。
 - [VNC Viewer](https://play.google.com/store/apps/details?id=com.realvnc.viewer.android&hl=en) - 远程控制树莓派桌面。
 :::

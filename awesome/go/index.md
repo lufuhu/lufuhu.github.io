@@ -1631,7 +1631,6 @@ pageClass: container-page container-columns
 - [Task](https://github.com/go-task/task) - 简单的“Make”替代品。
 - [mage](https://github.com/magefile/mage) - Mage 是一个使用 Go 的类似 make/rake 的构建工具。
 - [realize](https://github.com/tockins/realize) - Go 构建系统，带有文件监视器和热重载。运行、构建并监视自定义路径的文件变化。
-- [mmake](https://github.com/tj/mmake) - 现代 Make。
 - [xc](https://github.com/joerdav/xc) - 任务运行器，支持通过 README.md 定义任务，可执行的 Markdown。
 - [goyek](https://github.com/goyek/goyek) - 在 Go 中创建构建流水线。
 - [taskctl](https://github.com/taskctl/taskctl) - 并发任务运行器。
@@ -1641,6 +1640,7 @@ pageClass: container-page container-columns
 - [rex](https://github.com/rexrun-dev/rex) - 零配置的通用项目运行器。检测你的技术栈（Go、Node、Python、Rust、PHP、Zig、Elixir）并运行正确的命令。
 - [gilbert](https://go-gilbert.github.io) - Go 项目的构建系统和任务运行器。
 - [gob](https://github.com/kcmvp/gob) - 类似 [Gradle](https://docs.gradle.org/)/[Maven](https://maven.apache.org/) 的 Go 项目构建工具。
+- [mmake](https://github.com/tj/mmake) - 现代 Make。
 :::
 
 ::: masonry
@@ -1746,7 +1746,6 @@ pageClass: container-page container-columns
 - [grequests](https://github.com/levigross/grequests) - 著名 Requests 库的 Go "克隆"。
 - [water](https://github.com/songgao/water) - 简单的 TUN/TAP 库。
 - [tls-client](https://github.com/bogdanfinn/tls-client) - 类似 net/http.Client 的 HTTP 客户端，可选择用于请求的特定客户端 TLS 指纹。
-- [surf](https://github.com/enetx/surf) - 高级 HTTP 客户端，支持 HTTP/1.1、HTTP/2、HTTP/3（QUIC）、SOCKS5 代理和浏览器级 TLS 指纹。
 - [go-getter](https://github.com/hashicorp/go-getter) - Go 库，用于从各种来源通过 URL 下载文件或目录。
 - [gws](https://github.com/lxzan/gws) - 高性能 WebSocket 服务器与客户端，支持 AsyncIO。
 - [gev](https://github.com/Allenxuxu/gev) - gev 是一个基于 Reactor 模式的轻量级、快速的非阻塞 TCP 网络库。
@@ -1839,6 +1838,7 @@ pageClass: container-page container-columns
 - [ws-reconnect](https://github.com/sing198/ws-reconnect) - 弹性 WebSocket 客户端，支持自动重连、指数退避和心跳管理。
 - [mqttPaho](https://eclipse.org/paho/clients/golang/) - Paho Go 客户端提供了一个 MQTT 客户端库，可通过 TCP、TLS 或 WebSockets 连接到 MQTT 代理。
 - [net](https://golang.org/x/net) - 此仓库包含补充的 Go 网络库。
+- [surf](https://github.com/enetx/surf) - 高级 HTTP 客户端，支持 HTTP/1.1、HTTP/2、HTTP/3（QUIC）、SOCKS5 代理和浏览器级 TLS 指纹。
 :::
 
 ::: masonry
@@ -2173,7 +2173,6 @@ pageClass: container-page container-columns
 - [set](https://github.com/StudioSol/set) - 使用 LinkedHashMap 实现的 Go 简单集合数据结构。
 - [mspm](https://github.com/BlackRabbitt/mspm) - 用于信息检索的多字符串模式匹配算法。
 - [gloop](https://github.com/alvii147/gloop) - 使用 Go 的 range-over-func 特性实现便捷循环。
-- [FSM](https://github.com/enetx/fsm) - Go 的 FSM。
 - [merkle](https://github.com/bobg/merkle) - 高效计算 Merkle 根哈希和包含证明。
 - [slices](https://github.com/twharmon/slices) - 纯泛型切片函数。
 - [bloomfilter](https://github.com/OldPanda/bloomfilter) - 另一个 Go 布隆过滤器实现，兼容 Java 的 Guava 库。
@@ -2192,6 +2191,7 @@ pageClass: container-page container-columns
 - [graphlib](https://github.com/aio-arch/graphlib) - 拓扑排序库，用于 DAG 图的排序和剪枝。
 - [combo](https://github.com/bobg/combo) - 组合操作，包括排列、组合和带替换的组合。
 - [hmap](https://github.com/lyonnee/hmap) - HMap 是一个并发且安全的泛型 Map 实现，旨在提供易于使用的 API。
+- [FSM](https://github.com/enetx/fsm) - Go 的 FSM。
 :::
 
 ::: masonry
@@ -2938,9 +2938,9 @@ pageClass: container-page container-columns
 - [go-vcs](https://github.com/sourcegraph/go-vcs) - 在 Go 中操作和检查 VCS 仓库。
 - [froggit-go](https://github.com/jfrog/froggit-go) - Froggit-Go 是一个 Go 库，允许对 VCS 提供商执行操作。
 - [git-courer](https://github.com/Alejandro-M-P/git-courer) - 用于 Git 操作的本地 MCP 服务器，使用 Ollama 节省令牌并防止秘密泄露。
-- [gitty](https://github.com/Omibranch/gitty) - 单二进制 Git/GitHub CLI，用一条命令替代 add→commit→push；语法可读，无外部依赖。
 - [hgo](https://github.com/beyang/hgo) - Hgo 是一组 Go 包，提供对本地 Mercurial 仓库的读取访问。
 - [cli](https://gitlab.com/gitlab-org/cli) - 一个开源的 GitLab 命令行工具，将 GitLab 的酷炫功能带到你的命令行中。
+- [gitty](https://github.com/Omibranch/gitty) - 单二进制 Git/GitHub CLI，用一条命令替代 add→commit→push；语法可读，无外部依赖。
 :::
 
 ::: masonry
@@ -3082,12 +3082,12 @@ pageClass: container-page container-columns
 - [slack-bot](https://github.com/innogames/slack-bot) - 为懒惰开发者准备的即用型 Slack 机器人：自定义命令、Jenkins、Jira、Bitbucket、Github...
 - [go-tg](https://github.com/mr-linch/go-tg) - 根据官方文档生成的 Go 客户端库，用于访问 Telegram Bot API，包含构建复杂机器人的内置功能。
 - [slacker](https://github.com/slack-io/slacker) - 易于使用的框架，用于创建 Slack 机器人。
-- [TG](https://github.com/enetx/tg) - Go 的 Telegram 机器人框架。
 - [micha](https://github.com/onrik/micha) - Telegram Bot API 的 Go 库。
 - [Wisp](https://github.com/wisp-trading/wisp) - Go 的事件驱动交易框架。支持现货、永续合约、预测市场。多交易所（Bybit、Hyperliquid、Polymarket）。
 - [ymsdk](https://github.com/rekurt/ymsdk) - Yandex Messenger Bot API 的 Go SDK，具有类型安全模型、自动重试和速率限制处理。
 - [teleflow](https://github.com/kslamph/teleflow) - 简单、类型安全的 Telegram 机器人框架，具有流畅的流程和自动状态管理。
 - [go-joe](https://joe-bot.net) - 一个通用机器人库，灵感来自 Hubot，但用 Go 编写。
+- [TG](https://github.com/enetx/tg) - Go 的 Telegram 机器人框架。
 :::
 
 ::: masonry
@@ -3193,19 +3193,6 @@ pageClass: container-page container-columns
 :::
 
 ::: masonry
-## 工作流框架
-> 用于创建工作流的库。
-- [Dagu](https://github.com/dagu-go/dagu) - 无代码工作流执行器。它执行以简单 YAML 格式定义的 DAG。
-- [go-taskflow](https://github.com/noneback/go-taskflow) - 类似 taskflow 的通用任务并行编程框架，内置可视化器和分析器。
-- [Cadence-client](https://github.com/uber-go/cadence-client) - 一个用于编写工作流和活动的框架，运行在 Uber 制作的 Cadence 编排引擎之上。
-- [workflow](https://github.com/luno/workflow) - 与技术栈无关的事件驱动工作流框架。
-- [Flowbaker](https://github.com/flowbaker/flowbaker) - 自托管执行引擎，用于构建、连接和自动化无代码工作流。
-- [go-dag](https://github.com/rhosocial/go-dag) - 一个用 Go 开发的框架，管理由有向无环图描述的工作流的执行。
-- [GopherFlow](https://github.com/RealZimboGuy/gopherflow) - 持久工作流引擎，内置 Web 控制台，支持 Postgres、MySQL 或 SQLite。
-- [durable-go](https://github.com/agenticenv/durable-go) - 适用于单进程 Go 应用和 AI 代理的持久执行引擎，零依赖。
-:::
-
-::: masonry
 ## Gophers
 - [Free Gophers Pack](https://github.com/MariaLetta/free-gophers-pack) - 由 Maria Letta 制作的 Gopher 图形包，包含矢量图和位图形式的插图和情感角色。
 - [gophers](https://github.com/egonelbre/gophers) - 免费的 Gopher 素材。
@@ -3284,8 +3271,8 @@ pageClass: container-page container-columns
 - [gofp](https://github.com/rbrahul/gofp) - 类似 lodash 的 Golang 强大工具库。
 - [fuego](https://github.com/seborama/fuego) - Go 中的函数式实验。
 - [underscore](https://github.com/rjNemo/underscore) - 面向 Go 1.18 及更高版本的函数式编程辅助工具。
-- [g](https://github.com/enetx/g) - Go 的函数式编程框架。
 - [valor](https://github.com/phelmkamp/valor) - 泛型 Option 和 Result 类型，可选地包含一个值。
+- [g](https://github.com/enetx/g) - Go 的函数式编程框架。
 :::
 
 ::: masonry
@@ -3455,6 +3442,19 @@ pageClass: container-page container-columns
 - [xml2map](https://github.com/sbabiv/xml2map) - 用 Golang 编写的 XML 到 MAP 转换器。
 - [xmlwriter](https://github.com/shabbyrobe/xmlwriter) - 基于 libxml2 的 xmlwriter 模块的过程式 XML 生成 API。
 - [XML-Comp](https://github.com/xml-comp/xml-comp) - 简单的命令行 XML 比较器，可生成文件夹、文件和标签的差异。
+:::
+
+::: masonry
+## 工作流框架
+> 用于创建工作流的库。
+- [go-taskflow](https://github.com/noneback/go-taskflow) - 类似 taskflow 的通用任务并行编程框架，内置可视化器和分析器。
+- [Cadence-client](https://github.com/uber-go/cadence-client) - 一个用于编写工作流和活动的框架，运行在 Uber 制作的 Cadence 编排引擎之上。
+- [workflow](https://github.com/luno/workflow) - 与技术栈无关的事件驱动工作流框架。
+- [Flowbaker](https://github.com/flowbaker/flowbaker) - 自托管执行引擎，用于构建、连接和自动化无代码工作流。
+- [go-dag](https://github.com/rhosocial/go-dag) - 一个用 Go 开发的框架，管理由有向无环图描述的工作流的执行。
+- [GopherFlow](https://github.com/RealZimboGuy/gopherflow) - 持久工作流引擎，内置 Web 控制台，支持 Postgres、MySQL 或 SQLite。
+- [durable-go](https://github.com/agenticenv/durable-go) - 适用于单进程 Go 应用和 AI 代理的持久执行引擎，零依赖。
+- [Dagu](https://github.com/dagu-go/dagu) - 无代码工作流执行器。它执行以简单 YAML 格式定义的 DAG。
 :::
 
 ::: masonry

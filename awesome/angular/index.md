@@ -61,8 +61,8 @@ pageClass: container-page container-columns
 - [docgeni](https://github.com/docgeni/docgeni) - 现代、强大且开箱即用的 Angular 组件库和 Markdown 文档生成器。
 - [ng-prism](https://github.com/ng-prism/ng-prism) - 现代 Angular 的组件展示工具，无需 story 文件。
 - [ngmd](https://github.com/erkamyaman/ngmd) - Angular 文档入门工具。放入 Markdown 文件，即可获得路由。
-- [envguards](https://github.com/princeofv/envguards) - 框架无关的环境变量验证、文档生成器和 `.env.example` 创建器。
 - [FeastDocs](https://github.com/Mindfeast/feastdocs) - 基于 Angular 构建的 Docusaurus 风格文档框架，Markdown 内可嵌入实时 Angular 组件。[FeastDocsDemo](https://feastdocs.feast-labs.com/)。
+- [envguards](https://github.com/princeofv/envguards) - 框架无关的环境变量验证、文档生成器和 `.env.example` 创建器。
 - [storybook-addon-angular-manifest](https://github.com/anrouxel/storybook-addon-angular-manifest) - Storybook 插件，从你的故事和 Compodoc 文档构建 Angular 组件清单。
 :::
 
@@ -83,7 +83,6 @@ pageClass: container-page container-columns
 - [ng-agentic-skills](https://github.com/L-X-T/ng-agentic-skills) - Angular 开发的代理技能。这是 [Agentic Engineering 系列](https://www.angulararchitects.io/blog/best-llms-for-angular/) 的官方配套仓库。
 - [reangular](https://github.com/AleksanderBodurri/reangular) - 一个编码代理技能，可将 React 库转换为功能完全对等的现代 Angular 库，包含自动化浏览器验证和并排对比审查。
 - [context7-widget-angular](https://github.com/DeSource-Labs/context7-widget/tree/main/packages/angular) - 嵌入自定义样式的 Angular 组件，直接在应用内提供实时的 Context7 文档答案。
-- [agentbridge](https://github.com/ayoubachak/agentbridge) - 一个框架，标准化 AI 代理发现、交互和控制应用组件的方式。
 - [MacroQuest](https://github.com/Soverius-AI/angular-a2ui-macroquest) - 一个 Angular 演示应用，展示 CopilotKit Angular A2UI、CopilotKit 聊天控件、NgRx Signal Store 和本地 Gemma 4 模型服务器。
 - [ngx-prompt-kit](https://github.com/PianoNic/ngx-prompt-kit) - 基于 Spartan UI 构建的 AI 聊天界面 Angular 组件。
 - [ago-sdk](https://github.com/useago/ago-sdk) - 通过将 AI 代理直接嵌入前端技术栈，AGO 流式响应、触发工作流，并交互式操作您的 UI。
@@ -106,12 +105,12 @@ pageClass: container-page container-columns
 - [@full-stack-skills/angular-skills](https://github.com/full-stack-skills/angular-skills) - 面向 AI 编码代理的 Angular 框架开发技能。
 - [ngx-quill-ink](https://github.com/AhsanAyaz/ngx-quill-ink) - TypeScript 引擎和 Angular 包装器，将文本流以手写体动画呈现，并捕获笔迹以供 Vision LLM 使用。
 - [ngx-transformers](https://github.com/qwertymuzaffar/ngx-transformers) - 在 Angular 中运行 Hugging Face [Transformers.js](https://github.com/huggingface/transformers.js) 模型——通过 signals API 实现设备端机器学习。
-- [ngx-gen-ui](https://github.com/alessiopelliccione/ngx-gen-ui) - 轻量级 Angular 指令和服务，通过 Firebase AI 流式传输生成式 UI 内容。
 - [Official AI docs](https://angular.dev/ai)
 - [Official Angular CLI MCP Server Setup](https://angular.dev/ai/mcp)
 - [Official llms.txt file](https://angular.dev/llms.txt)
 - [Official llms-full.txt file](https://angular.dev/assets/context/llms-full.txt)
 - [AGENT.md](https://ampcode.com/AGENT.md#tool-integration) - 通用代理配置文件。
+- [agentbridge](https://github.com/ayoubachak/agentbridge) - 一个框架，标准化 AI 代理发现、交互和控制应用组件的方式。
 - [aitools.fyi](https://aitools.fyi/technology/angular) - 使用 Angular 构建的 AI 工具。
 - [Angular code editor rules](https://promptgenius.net/cursorrules/frameworks/frontend/angular) - 处理 Angular 代码时有效 AI 交互模式指南。
 - [Angularize](https://beta.angularize.dev/) - 在人类编码员的协助下，为您的 Angular 应用进行 Vibe 编码。
@@ -121,6 +120,7 @@ pageClass: container-page container-columns
 - [gitingest](https://gitingest.com/) - 将任何 Git 仓库转换为代码库的简单文本摘要。这有助于将代码库输入到任何 LLM 中。
 - [glama](https://glama.ai/mcp/servers?query=angular) - 筛选出与 Angular 相关条目的 MCP 服务器目录。
 - [ng-pr-review](https://richa-29.github.io/angular-pr-reviewer/) - 真正理解 Angular 的 AI 代码审查。
+- [ngx-gen-ui](https://github.com/alessiopelliccione/ngx-gen-ui) - 轻量级 Angular 指令和服务，通过 Firebase AI 流式传输生成式 UI 内容。
 - [PureCode AI](https://purecode.ai/components/angular/application-ui) - 使用 PureCode AI 将 Angular 应用 UI 构建速度提升 50%。
 - [UI2CODE](https://ui2code.ai/) - 使用 AI 在几秒内将 UI 转换为代码。
 - [Workik](https://workik.com/angular-code-generator) - 免费 AI 驱动的 Angular 代码生成器 | 您的上下文驱动 AI 伙伴！
@@ -147,10 +147,8 @@ pageClass: container-page container-columns
 - [@badisi/ngx-auth](https://github.com/Badisi/auth-js/tree/main/libs/ngx-auth) - 对基于 Angular 的桌面和移动应用提供认证和授权支持。
 - [frontegg-angular](https://github.com/frontegg/frontegg-angular) - Angular 的托管登录 SDK；参见 [快速入门](https://developers.frontegg.com/ciam/sdks/frontend/angular/hosted-login)。
 - [omni-auth](https://github.com/ngx-addons/omni-auth) - Angular 认证库，提供认证流程、守卫和错误处理的核心功能。
-- [zenuxs-oauth](https://github.com/zenuxs-dev/zenuxs-oauth) - 适用于现代应用的通用 OAuth 2.0 + PKCE 客户端。
 - [awesome-angular-auth](https://github.com/awesome-lang-auth/awesome-angular-auth) - 用于 [awesome-node-auth](https://github.com/awesome-lang-auth/awesome-node-auth) 的 Angular 拦截器和守卫。
 - [ngx-auth-client](https://github.com/ismailza/ngx-auth-client) - Angular 认证层，提供基于信号的 state 管理、函数式路由保护和 Keycloak 集成。
-- [ngx-oauth](https://github.com/Fl0r14n/ngx-oauth) - 适用于 Angular 22 的无 zone、基于信号的 OAuth 2.1 库。
 - [ngxfire](https://github.com/teve-no/ngxfire) - 无 zone 的 AngularFire 替代品。
 - [ngx-webauthn](https://github.com/JonnyHeavey/ngx-webauthn) - 一个 Angular 库，提供对原生 WebAuthn API 的类型安全、精简抽象，内置对标准类型的支持，并为常见用例提供可选预设。
 - [authon-sdk](https://github.com/mikusnuz/authon-sdk/tree/main/packages/angular) - 用于 [Authon](https://authon.dev/) 的 Angular SDK — 服务、守卫和拦截器。
@@ -161,8 +159,10 @@ pageClass: container-page container-columns
 - [FusionAuth Angular SDK](https://fusionauth.io/docs/sdks/angular-sdk) - 用于登录/注册、注销和刷新令牌处理的 Angular SDK。
 - [Logto](https://logto.io/) - 开源的 Auth0 替代方案（OIDC/OAuth2/SAML）。Angular [快速入门](https://docs.logto.io/quick-starts/angular#prerequisites)。
 - [MojoAuth](https://mojoauth.com/) - 集成 passkeys 的最简单方式。
+- [ngx-oauth](https://github.com/Fl0r14n/ngx-oauth) - 适用于 Angular 22 的无 zone、基于信号的 OAuth 2.1 库。
 - [Supabase](https://supabase.com/docs/guides/getting-started/tutorials/with-angular) - 使用 Angular 构建用户管理应用。
 - [SuperTokens](https://supertokens.com) - 配置你的 [Angular](https://supertokens.com/docs/quickstart/frontend-setup) 应用以使用 SuperTokens 进行认证。
+- [zenuxs-oauth](https://github.com/zenuxs-dev/zenuxs-oauth) - 适用于现代应用的通用 OAuth 2.0 + PKCE 客户端。
 - [zitadel](https://zitadel.com/docs/examples/login/angular) - 为你的应用提供安全的认证管理。随着你的成长进行自定义，提供易用的 API 和可编程工作流。专注于成长，你的登录由我们守护。
 :::
 
@@ -175,7 +175,6 @@ pageClass: container-page container-columns
 - [symbiote-native](https://github.com/OneEyed1366/symbiote-native) - 一个稳定的原生运行时，利用 React Native 的核心引擎直接从 Angular 驱动真实的 iOS/Android 技术栈。
 - [ionic-header-parallax](https://github.com/RaschidJFR/ionic-header-parallax) - 此指令在 `ion-header` 元素上启用视差效果，在页面顶部显示封面照片，向下滚动时过渡到正常工具栏。
 - [ionic-angular-library](https://github.com/rdlabo-dev/ionic-angular-library) - 一组对开发 Ionic Angular 应用有用的组件和服务。
-- [ionx-search-select](https://github.com/kisimediaDE/ionx-search-select) - 现代 Angular/Ionic 搜索与选择，支持独立组件、信号和完整的 `ControlValueAccessor` 支持。
 - [ionic-angular-collect-icons](https://github.com/rdlabo-dev/ionic-angular-collect-icons) - 用于分组 ionIcons 并自动生成导出文件的库，简化小型项目中的 addIcons() 管理。
 - [IDEA-Ionic8-extra](https://github.com/iter-idea/IDEA-Ionic8-extra) - [IDEA's](https://www.iter-idea.com/) 基于 Ionic 8 构建的额外组件和服务，并通过不同的 NPM 包分发。
 - [ionic-insta-api-wrapper](https://github.com/appit-online/ionic-insta-api-wrapper) - 轻量级 Ionic/Cordova 库，用于获取 Instagram 内容（Stories、Reels、帖子、个人资料），支持登录和 Cookie。
@@ -185,6 +184,7 @@ pageClass: container-page container-columns
 - [Ionic Academy](https://ionicacademy.com/) - 学习 Ionic 最快的方式。
 - [Elite Ionic](https://eliteionic.com/) - 面向希望创建顶级原生 Web 应用的 Angular 开发者的高级培训。
 - [Ionic Start](https://ionicstart.com/) - 使用 Ionic 构建 Web 和原生移动应用，同时学习使用 Angular 进行现代响应式开发。
+- [ionx-search-select](https://github.com/kisimediaDE/ionx-search-select) - 现代 Angular/Ionic 搜索与选择，支持独立组件、信号和完整的 `ControlValueAccessor` 支持。
 - [Capgo](https://capgo.app) - Capacitor 应用的实时更新 / OTA。
 :::
 
@@ -194,7 +194,6 @@ pageClass: container-page container-columns
 - [xstate](https://github.com/statelyai/xstate) - 基于 Actor 的状态管理和编排，适用于复杂应用逻辑。
 - [@tanstack/angular-db](https://github.com/TanStack/db/tree/main/packages/angular-db) - Angular hooks 用于 TanStack DB，这是一个响应式客户端 store，可让你构建快速、同步驱动的应用，并具有与后端无关的实时数据层。
 - [state-adapt](https://github.com/state-adapt/state-adapt) - 声明式、增量式状态管理库。
-- [usm](https://github.com/unadlib/usm) - 一个与 Angular 兼容的模块化状态管理库。
 - [exome](https://github.com/Marcisbee/exome) - 基于代理的简单状态管理器，适用于深层嵌套状态，可与 Angular Signals 和 RxJS 配合使用。
 - [mini-rx](https://github.com/mini-rx/mini-rx) - 响应式状态管理平台。
 - [editate](https://github.com/inokawa/editate) - 一个实验性的、类型安全、框架无关且体积小（5kB+）的 contenteditable 状态管理器。
@@ -216,7 +215,6 @@ pageClass: container-page container-columns
 - [rs-x](https://github.com/robert-sanders-software-ontwikkeling/rs-x) - 一个响应式引擎，将同步和异步数据统一到一个透明模型中，为 Angular 提供细粒度的自动变更检测，无需手动异步处理。
 - [ngx-state-crafter](https://github.com/irvrodflo/ngx-state-crafter) - 一个轻量级、信号驱动的 Angular 状态库，提供简洁、无样板代码的 API。
 - [craft-ts](https://github.com/craft-ts/craft-ts) - 一个基于 Signal 的 Angular 工具包，用于建模状态、异步工作、服务、表单、依赖注入和路由，具有显式依赖和强大的 TypeScript 推断。
-- [ngx-query](https://github.com/CoreSyncHub/ngx-query) - 一个轻量级、基于可观察对象的查询库，帮助你管理服务器状态、缓存以及后端与 UI 之间的同步。
 - [ngx-simple-signal-store](https://github.com/adamcsk1/ngx-simple-signal-store) - 一种创建具有只读接口的 signal store 的简单方法。
 - [ngx-event-bus-lib](https://github.com/orelnatan/ngx-event-bus-lib) - 在应用中的任何位置广播强类型事件，并以声明方式响应它们——无需服务、DI、提供者、RxJS、信号或紧耦合。
 - [stateloom](https://github.com/sujeet-pro/stateloom) - 一个通用状态管理 SDK，具有 signal 驱动的响应式核心，以及范式适配器（Store、Atom、Proxy）和针对 React、Angular 等的框架适配器。
@@ -228,6 +226,8 @@ pageClass: container-page container-columns
 - [ng-signal-state-manager](https://github.com/EugBoy/ng-signal-state-manager) - 由 Angular Signals 和 RxJS 驱动的独立、轻量、类型安全的异步查询缓存和状态管理器。
 - [ngx-signal-flow](https://github.com/danseid/ngx-signal-flow) - 使用 Angular Signals 管理状态，通过 Immer 更新，并利用 RxJS 处理异步副作用。
 - [ng-eagleeye.js](https://github.com/webKrafters/ng-eagleeye.js) - 一个框架无关、原生 JavaScript 的不可变状态管理器，支持变更流，可部署到任何环境。
+- [ngx-query](https://github.com/CoreSyncHub/ngx-query) - 一个轻量级、基于可观察对象的查询库，帮助你管理服务器状态、缓存以及后端与 UI 之间的同步。
+- [usm](https://github.com/unadlib/usm) - 一个与 Angular 兼容的模块化状态管理库。
 :::
 
 ::: masonry
@@ -291,9 +291,9 @@ pageClass: container-page container-columns
 - [angular-static-assets-hash](https://github.com/sitelint/angular-static-assets-hash) - 创建 Angular 静态资源列表，并为每个文件生成哈希。
 - [ngx-devkit-builders](https://github.com/Celtian/ngx-devkit-builders) - 此包包含用于构建和测试 Angular 应用及库的 Architect 构建器。
 - [angular-env-builder](https://github.com/igorissen/angular-env-builder) - 构建器，根据你的环境变量生成 `src/environments/environment.ts` 文件。
-- [ngx-schematic-builder](https://github.com/kstepien3/ngx-schematic-builder) - 用于构建 Angular schematic 项目的工具。编译并打包你的自定义 schematics，为发布和使用做好准备。
 - [Webpack](https://webpack.js.org)
 - [esbuild](https://esbuild.github.io/)
+- [ngx-schematic-builder](https://github.com/kstepien3/ngx-schematic-builder) - 用于构建 Angular schematic 项目的工具。编译并打包你的自定义 schematics，为发布和使用做好准备。
 :::
 
 ::: masonry
@@ -304,7 +304,6 @@ pageClass: container-page container-columns
 - [swetrix](https://github.com/Swetrix/swetrix) - [将 Swetrix 与您的 Angular 应用集成](https://swetrix.com/docs/angular-integration)，以跟踪页面浏览量、监控错误并捕获自定义事件——同时保持隐私友好且符合 GDPR。
 - [ngx-matomo-client](https://github.com/EmmanuelRoux/ngx-matomo-client) - 适用于 Angular 应用的 Matomo 分析客户端。
 - [clickstream-analytics-on-aws-web-sdk](https://github.com/aws-solutions-library-samples/clickstream-analytics-on-aws-web-sdk) - 支持通过提供的数据管道将浏览器点击流数据收集到 AWS。
-- [oculr-ngx](https://github.com/Progressive-Insurance/oculr-ngx) - 一个让 Angular 应用中的数据收集变得简单的分析库。
 - [inspect-ng-collector](https://github.com/oneteme/inspect-ng-collector) - 适用于 Angular 应用的全面前端遥测和监控库。
 - [ngx-umami](https://github.com/mitsuru17/ngx-umami) - [Umami Analytics](https://umami.is/) 的 Angular 集成——一款为 Angular 应用量身定制的轻量级、隐私优先的跟踪解决方案。
 - [ngx-piwik-pro](https://github.com/PiwikPRO/ngx-piwik-pro) - 用于实现 Tag Manager 和跟踪的专用 [Piwik PRO](https://piwik.pro/) Angular 库。
@@ -318,6 +317,7 @@ pageClass: container-page container-columns
 - [Heap](https://help.heap.io/hc/en-us/articles/37271957075345-Using-Heap-With-Popular-Web-Frameworks-Libraries) - 用于跟踪客户旅程、转化和留存的产品分析。
 - [kitbase](https://docs.kitbase.dev/sdks/angular) - 用于产品分析和功能管理的开发者平台。
 - [@luzmo/ngx-embed](https://www.npmjs.com/package/@luzmo/ngx-embed) - 用于在 Angular 应用中嵌入 [Luzmo](https://www.luzmo.com/) 仪表盘的库。
+- [oculr-ngx](https://github.com/Progressive-Insurance/oculr-ngx) - 一个让 Angular 应用中的数据收集变得简单的分析库。
 - [gizmo](https://gizmoanalytics.io/) - Google Analytics 的 AI 原生替代方案，免费层级比竞争对手更慷慨。
 - [ngx-piano](https://gitlab.com/SNCF/ngx-piano) - 此库将 [Piano Analytics](https://www.piano.io/) 集成到 Angular 应用中。
 - [fingerprint](https://dev.fingerprint.com/docs/angular) - 将 Fingerprint 集成到 Angular 应用中的简单方法。
@@ -339,11 +339,11 @@ pageClass: container-page container-columns
 - [Qodalis Web CLI](https://github.com/qodalis-solutions/web-cli) - 一个灵活的 CLI 工具，旨在简化工作流程、自动化任务，并为开发者提供可定制的实用程序。
 - [i18n-fixer](https://github.com/zfurkandurum/i18n-fixer) - 框架无关的 CLI 工具，用于查找硬编码字符串、缺失的 i18n 键和未使用的翻译。
 - [js-stack](https://github.com/vipinyadav01/js-stack) - 用于搭建生产就绪 JavaScript 全栈项目的现代 CLI，提供自定义和最佳实践预设。
-- [alterforge](https://github.com/themodulardev/alterforge) - 一个 CLI 工具，用于搭建和管理模块化微服务架构，可选 React 或 Angular 前端。
 - [ignite-ng](https://github.com/wilfriedtankwe/ignite-ng) - 启动一个新的 Angular 22 应用，已内置认证、守卫和基于功能的结构。
 - [ngTooLazy](https://github.com/Iram0598/ng-toolazy) - 一个 Node.js CLI，使用现代约定、有主见的架构和入门样板（守卫、拦截器、布局）搭建 Angular 应用。
 - [ng-create-with-config](https://github.com/tranvo-dev/ng-create-with-config) - 一个极简工具，用于初始化预配置了 Prettier、ESLint、Husky 和 Lint-staged 的新 Angular 项目。
 - [Official website](https://angular.dev/tools/cli)
+- [alterforge](https://github.com/themodulardev/alterforge) - 一个 CLI 工具，用于搭建和管理模块化微服务架构，可选 React 或 Angular 前端。
 - [ng new command generator](https://ng.gridatek.com/) - 生成优化的 `ng new` 命令。
 :::
 
@@ -479,8 +479,8 @@ pageClass: container-page container-columns
 - [ngx-webstore](https://github.com/saurabh-vaish/ngx-webstore) - 一个全面的 Angular 浏览器存储管理库，支持 TypeScript、响应式 API、加密、TTL 等。
 - [ngx-local-vault](https://github.com/ysndmr/ngx-local-vault) - 一个响应式、加密的 Angular 浏览器存储——基于 Signals，gzip 后小于 2KB，零运行时依赖。
 - [typed-storage-angular](https://github.com/JeanHaro/typed-storage-angular) - [@jeanharo98/typed-storage](https://github.com/JeanHaro/typed-storage) 的 Angular 封装，集成原生 Angular Signals 并自动同步 localStorage。
-- [secure-client-store](https://github.com/msaadart/secure-client-store) - 用于 AES-256-GCM 客户端加密的通用 TypeScript 库（支持浏览器和 Node.js）。
 - [rxdb](https://rxdb.info/) - [IndexedDB](https://rxdb.info/articles/angular-indexeddb.html) 的抽象层。
+- [secure-client-store](https://github.com/msaadart/secure-client-store) - 用于 AES-256-GCM 客户端加密的通用 TypeScript 库（支持浏览器和 Node.js）。
 :::
 
 ::: masonry
@@ -492,7 +492,6 @@ pageClass: container-page container-columns
 - [ng-openapi](https://github.com/ng-openapi/ng-openapi) - Angular OpenAPI 客户端生成器。
 - [spiderly](https://github.com/filiptrivan/spiderly) - 一个 `.NET`（C#）生成器，将你的 EF Core 模型转换为可定制的 `.NET` 和 Angular 应用。
 - [tmf](https://github.com/tripsnek/tmf) - Eclipse Modeling Framework (EMF) 的轻量级 TypeScript 移植版，用于跨 Node.js、Java 和 Angular/React 的模型驱动、类型安全数据模型。
-- [jangular-cli](https://github.com/nathangtg/jangular-cli) - 一个 Spring Boot + Angular 入门套件，包含 JWT 认证、Flyway 迁移、路由保护和 CLI 设置。
 - [enterprise-java-saas-starter-kit](https://github.com/zukovlabs/enterprise-java-saas-starter-kit) - 生产就绪的 SaaS 启动器，基于 Java 21、Spring Boot 3.4、Angular 21（Standalone + Signals）、MSSQL、JWT 认证和 Docker Compose。
 - [AutoFormsBuilderFilesGenerator](https://github.com/XHAlawa/AutoFormsBuilderFilesGenerator) - 使用 `ng-openapi-gen` 从 OpenAPI/Swagger 生成 Angular 表单，具备强类型、验证和 UI 辅助功能。
 - [angular-scaffold](https://github.com/EPAM-JS-Competency-center/angular-scaffold) - 使用生产项目所需的所有工具搭建 Angular 项目。
@@ -503,7 +502,6 @@ pageClass: container-page container-columns
 - [angular-momentum](https://github.com/TheGameKnave/angular-momentum) - 以最小配置快速在 monorepo 中启动 Angular 项目。
 - [angular-openapi-gen](https://github.com/constantant/angular-openapi-gen) - 可摇树优化、信号原生的 API 客户端生成器。
 - [SaaS Starter](https://github.com/sayahweb2-png/saas-starter-lite) - 生产就绪的 NestJS + Angular 21 SaaS 样板，包含 JWT/OAuth/2FA 认证、Stripe 支付、多租户、RBAC、BullMQ、Docker、Terraform 和 55+ 测试。
-- [polyfront-scaffold](https://github.com/NirmalSamaranayaka/polyfront-scaffold) - 一个提供广泛配置选项的生成器，用于构建灵活、可扩展的 Angular 应用。
 - [ngx-autogen](https://github.com/barcidev/ngx-autogen) - 一组 schematics，通过生成最佳实践代码和减少重复设置任务来简化 Angular 工作流。
 - [swaggular](https://github.com/AlexMA2/swaggular) - 一个从 Swagger/OpenAPI 规范生成 Angular 服务和模型的工具。
 - [ForgeCMS](https://github.com/Andersseen/ForgeCMS) - 面向 Angular 和 Analog.js 的代码优先无头 CMS，带有可复用的 Angular 管理后台，以及 Cloudflare D1/R2 或 Node/libSQL/S3 适配器。
@@ -514,7 +512,9 @@ pageClass: container-page container-columns
 - [nx](https://nx.dev/nx-api/angular) - 此插件提供执行器、生成器和工具，用于管理应用和库。
 - [skulljs](https://skulljs.github.io/) - 为使用流行的 JavaScript 和 TypeScript 框架构建 Web 应用提供标准化的文件结构。
 - [Bootify.io](https://bootify.io) - 生成带有自定义数据库、Angular 前端和 CRUD 功能的 Spring Boot 应用。
+- [jangular-cli](https://github.com/nathangtg/jangular-cli) - 一个 Spring Boot + Angular 入门套件，包含 JWT 认证、Flyway 迁移、路由保护和 CLI 设置。
 - [JHipster](https://www.jhipster.tech) - 用于 Spring Boot 和 Angular 的开源应用生成器。
+- [polyfront-scaffold](https://github.com/NirmalSamaranayaka/polyfront-scaffold) - 一个提供广泛配置选项的生成器，用于构建灵活、可扩展的 Angular 应用。
 - [NGX View Builder](https://ngxviewbuilder.io/) - 拖放式低代码构建器，通过 JSON 以原生方式可视化设计整个页面、仪表板和表单。
 :::
 
@@ -615,7 +615,6 @@ pageClass: container-page container-columns
 - [ngxsmk-ui-kit](https://github.com/NGXSMK/ngxsmk-ui-kit) - 200+ 免费 Angular 组件。原生支持 signals。无 zone。令牌主题。内置暗色模式。
 - [ngx-semantic](https://github.com/ngx-semantic/ngx-semantic) - Angular 生态系统中 Semantic UI 的现代原生惯用移植。
 - [luma-ui](https://github.com/lumaui/luma-ui) - 适用于 Angular 应用的新极简设计系统。
-- [kage-ui](https://github.com/sanjib-kumar-mandal/kage-ui) - 轻量、灵活的 Angular 库，包含受 border-first 设计系统启发的可复用组件，用于构建可扩展、一致的 UI。
 - [kanso-protocol](https://github.com/GregNBlack/kanso-protocol) - 开源、跨框架的设计系统，包含 W3C DTCG 令牌、Web 组件和 AI 就绪的 MCP 服务器——围绕 kanso（簡素）即去除不必要之物的原则构建。
 - [mk-kit](https://github.com/mk-kit/mk-kit) - 用于管理面板的 MIT 组件库：180 个基于 signals、无 zone 就绪的组件，使用 CSS 变量主题化，WCAG 2.1 AA，并提供 PrimeNG 迁移示意图。[文档](https://mk-kit.dev)，[npm](https://www.npmjs.com/package/@mk-kit/ui)。
 - [mantic-ui](https://github.com/KY-Programming/mantic-ui) - 用于 [Semantic UI](https://semantic-ui.com/) 和 [Fomantic UI](https://fomantic-ui.com/) 的 Angular 组件。
@@ -630,7 +629,6 @@ pageClass: container-page container-columns
 - [Gleks Web UI](https://github.com/GuildOfGleks/gleks_web_ui) - 使用 Signals、OnPush 和 CSS 变量的无障碍独立 Angular 组件，零 Material 或 CDK 依赖。
 - [OGE UI](https://github.com/oge-ui/oge-ui) - 用于数据密集型应用的 Angular 组件（含 React 版本）：数据网格、输入框和表单（MIT 许可），以及付费的数据透视表、图表、调度器和甘特图。[文档和演示](https://www.ogeui.com)。
 - [angulux](https://github.com/anguless-com/angulux) - Angular 22 UI 组件库——PrimeNG 最后一个 MIT 版本的社区精选分支。
-- [ngx-nova-ui](https://github.com/lebocow/ngx-nova-ui) - 一个现代 Angular 20 UI 组件库，采用信号、独立组件和 CSS 优先的主题方法构建。
 - [ngx-cupertino](https://github.com/gacc94/ngx-cupertino) - 实现 Apple iOS 26 / macOS Tahoe 26 设计系统的 Angular 组件。
 - [OpenMFP Web Components Library](https://github.com/openmfp/webcomponents) - 一个现代 Angular 21 Web 组件库，提供基于最新 signal API 构建的声明式 UI 组件。
 - [@tooark/web-components](https://github.com/Tooark/web-components) - 一个基于原生 Web 组件构建的框架无关组件库，为 React、Vue 和 Angular 提供一流包装器。
@@ -657,6 +655,8 @@ pageClass: container-page container-columns
 - [bryntum](https://bryntum.com/) - 世界级的 Web 组件，用于日历、甘特图、看板和时间调度。
 - [Vega](https://vega.hlprd.com/) - 通过利用适合您首选框架的可复用组件和样式，加速功能开发。
 - [Blueprint UI](https://blueprintui.dev/) - 使用灵活、随处可用的 UI 组件和工具加速您的开发。
+- [kage-ui](https://github.com/sanjib-kumar-mandal/kage-ui) - 轻量、灵活的 Angular 库，包含受 border-first 设计系统启发的可复用组件，用于构建可扩展、一致的 UI。
+- [ngx-nova-ui](https://github.com/lebocow/ngx-nova-ui) - 一个现代 Angular 20 UI 组件库，采用信号、独立组件和 CSS 优先的主题方法构建。
 - [NgBracket](https://ngbracket.com) - 无障碍优先的 Angular 组件包（表单、数据表格、调度器、图表等），v22+ 上原生支持 signals 和 Signal Forms；WCAG AA，手动测试键盘和屏幕阅读器。
 - [Hub UI](https://hubui.dev/) - 用于独立应用、Angular Signals 工作流、无障碍、CSS 变量和生产级文档的可复用 Angular UI 组件。
 - [solanda-ui](https://gitlab.com/federa-social/libraries/solanda-ui) - 适用于 Vue、Nuxt、React、Angular、Svelte 和原生 JavaScript 的极简 Web 组件 UI 库。
@@ -704,8 +704,8 @@ pageClass: container-page container-columns
 - [rxjs-broker](https://github.com/chrisguttandin/rxjs-broker) - 用于 WebRTC DataChannels 和 WebSockets 的 RxJS 消息代理。
 - [reactive-event-source](https://github.com/andreasnicolaou/reactive-event-source) - 轻量级基于 RxJS 的 EventSource 包装器，具有自动重连、泄漏预防和响应式状态管理功能。
 - [web-serial-rxjs](https://github.com/gurezo/web-serial-rxjs) - 一个 TypeScript 库，为 Web Serial API 提供基于 RxJS 的响应式包装器，使 Web 应用中的串口通信变得简单。
-- [rxjs-conduit](https://github.com/Fasteroid/rxjs-conduit) - 具有附加功能的 RxJS ReplaySubjects，使响应式编程更简单。
 - [Official website](https://rxjs.dev/) - JavaScript 的响应式扩展库。
+- [rxjs-conduit](https://github.com/Fasteroid/rxjs-conduit) - 具有附加功能的 RxJS ReplaySubjects，使响应式编程更简单。
 :::
 
 ::: masonry
@@ -761,7 +761,6 @@ pageClass: container-page container-columns
 - [TabularJS](https://github.com/jspreadsheet/tabularjs) - 轻量级 JavaScript 表格和数据网格库，为 Angular 提供高级表格功能。
 - [ngx-tabulator-tables](https://github.com/knackstedt/ngx-tabulator-tables) - [Tabulator](https://tabulator.info/) 表格库的 Angular 封装。
 - [angular-tree](https://github.com/h-k-dev/angular-tree) - 高性能、无头树组件，无 zone、基于 signals、完全虚拟化，唯一运行时依赖为 `@angular/cdk`。
-- [GuiExpert Table](https://github.com/guiexperttable/ge-table) - 框架无关的表格库，旨在与主流框架无缝集成，包括 [Angular](https://gui.expert/getstarted/angular/)（参见 [Angular 22 示例](https://github.com/guiexperttable/angular-22-table)）。
 - [ogrid](https://github.com/alaarab/ogrid) - 轻量级、多框架数据网格，具备企业级功能，却零企业成本。
 - [ngx-datawindow](https://github.com/sugitter/ngx-datawindow) - 现代化经典 DataWindow 的表格组件，提供零配置 CRUD、计算列、多缓冲状态、离线同步和细粒度变更跟踪。
 - [@some-angular-utils/table](https://github.com/some-angular-utils/table) - 远程或本地数据、分页、过滤、响应式布局和完全模板控制——集成到一个声明式 `<sau-table>` 元素中。
@@ -769,7 +768,6 @@ pageClass: container-page container-columns
 - [@Trixwell/data-grid](https://github.com/Trixwell/data-grid) - 一个 Angular 数据表格组件，支持过滤、排序、分页、CSV 导出、子网格和 Material 集成。
 - [ngx-powerful-tree](https://github.com/raknjarasoa/ngx-powerful-tree) - 基于 `@angular/cdk/scrolling` 构建的虚拟化树，支持 HTML5 拖放、快速搜索、锁定子树和文件选择器模式，在 10 万行以上数据时保持流畅性能。
 - [ngx-simple-datatables](https://github.com/rinturaj/ngx-simple-datatables) - 轻量级、高性能的 Angular 数据表格组件，支持虚拟滚动、列冻结和自定义模板。
-- [ngxsmk-datatable](https://github.com/toozuuu/ngxsmk-datatable) - 现代 Angular 17+ 数据表格，专注于性能、可定制性和开发者体验。
 - [ngx-column-filter](https://github.com/DevShivamSharma/ngx-column-filter) - 功能强大、可复用的 Angular 列过滤器组件，支持多种字段类型、高级过滤规则和可自定义的匹配模式。
 - [angular-datatables.net](https://github.com/Vinccool96/angular-datatables.net) - Angular 加 [DataTables](https://datatables.net/)。
 - [agrid](https://github.com/thkl/agrid) - Angular 数据网格，具备类电子表格编辑、虚拟滚动、过滤、排序、分组、剪贴板工作流、行操作、分页和自定义单元格渲染器。
@@ -781,7 +779,9 @@ pageClass: container-page container-columns
 - [ignite-ui-angular's grid](https://www.infragistics.com/products/ignite-ui-angular/angular/components/grid/grid) - `Ignite UI` 中的数据网格、树形网格、分层网格提供类似 Excel 的过滤、实时数据、排序、可拖拽行和其他工具栏功能。
 - [sheetjs](https://docs.sheetjs.com/docs/demos/frontend/angular) - 一个用于读写电子表格数据的 JavaScript 库。
 - [handsontable](https://handsontable.com/docs/javascript-data-grid/angular-installation/) - 一个流行的 JavaScript 数据网格组件，为您的应用带来熟悉的电子表格外观和感觉。
+- [GuiExpert Table](https://github.com/guiexperttable/ge-table) - 框架无关的表格库，旨在与主流框架无缝集成，包括 [Angular](https://gui.expert/getstarted/angular/)（参见 [Angular 22 示例](https://github.com/guiexperttable/angular-22-table)）。
 - [activereportsjs/angular-reporting-tool](https://developer.mescius.com/activereportsjs/angular-reporting-tool) - 用于数据可视化和报表的 Angular 组件。使用 [ActiveReportsJS](https://developer.mescius.com/activereportsjs) 嵌入报表。
+- [ngxsmk-datatable](https://github.com/toozuuu/ngxsmk-datatable) - 现代 Angular 17+ 数据表格，专注于性能、可定制性和开发者体验。
 :::
 
 ::: masonry
@@ -828,7 +828,6 @@ pageClass: container-page container-columns
 - [maskito](https://github.com/taiga-family/maskito) - 用于创建输入掩码的库集合，确保用户按照预定义格式输入值。
 - [ngx-mask](https://github.com/NepipenkoIgor/ngx-mask) - Angular 插件，用于在表单字段和 HTML 元素上创建掩码。
 - [formisch](https://github.com/open-circle/formisch) - 一个基于 schema 的无头 JS 表单库，在轻量、模块化的包中提供快速、类型安全的状态管理和验证。
-- [ngx-sub-form](https://github.com/cloudnc/ngx-sub-form) - 用于将 Angular 表单拆分为多个组件的工具库。
 - [GolemUI](https://github.com/golemui/golemui) - 声明式表单引擎。
 - [ng-forge](https://github.com/ng-forge/ng-forge) - 一个为 Angular 基于信号的表单构建的类型安全、动态表单库。
 - [ngx-vest-forms](https://github.com/ngx-vest-forms/ngx-vest-forms) - 一个轻量级、类型安全的适配器，将 Angular 模板驱动表单与 [Vest.js](https://vestjs.dev/) 连接，用于复杂的异步验证。
@@ -853,9 +852,7 @@ pageClass: container-page container-columns
 - [formsync](https://github.com/sudhucodes/formsync) - 一个开发者友好的 Angular 就绪表单后端，无需服务器端代码即可收集和管理提交。
 - [form-nodes](https://github.com/gastonmesseri/form-nodes) - Angular 的类型化信号表单。
 - [fieldia](https://github.com/fieldia-dev/fieldia) - 一个用于 JavaScript 的表单引擎和表单构建器：一种 JSON 页面格式，可在 Angular、React、Vue 或纯 JavaScript 中渲染，从简单调查到完整 ERP 界面。
-- [@luistabotelho/angular-signal-forms](https://github.com/luistabotelho/angular-signal-forms) - 用于使用 signals 实现表单的简单 Angular 库。
 - [pro-form](https://github.com/ProAngular/pro-form) - 一组基于 Angular Material 的预定义响应式、可复用表单输入组件。
-- [ngx-autosave-forms](https://github.com/zinetnorf/ngx-autosave-forms) - 使用 Angular 中的模板表单或响应式表单自动保存表单值到 localStorage。
 - [ngx-form-stepper](https://github.com/rayaneriahi/ngx-form-stepper) - 一个强类型 Angular 库，用于构建健壮的多步骤表单，在开发期间以最少配置防止无效状态。
 - [ngx-form-rules](https://github.com/bulbul5391/ngx-form-rules) - 一个轻量级 Angular 库，通过简单的声明式规则轻松启用、禁用和控制响应式表单字段。
 - [@neutro-web/form](https://github.com/neutro-web/form) - 高性能、零依赖、框架无关的响应式表单引擎。
@@ -865,7 +862,10 @@ pageClass: container-page container-columns
 - [ngx-form-signals](https://github.com/xonaib/ngx-form-signals) - 一个无头、信号原生的 Angular 表单协调库，管理字段状态和跨字段规则，而不强制组件、CSS、布局或适配器。
 - [formular.dev](https://github.com/binaryjack/formular.dev) - 一个先进、高性能、模式优先的表单管理和验证引擎，适用于现代 TypeScript 和 JavaScript 应用。
 - [ngx-currency-v2](https://github.com/gabriel-hawerroth/ngx-currency-v2) - [ngx-currency](https://github.com/nbfontana/ngx-currency) 的分支，已更新至最新的 Angular 版本。
+- [ngx-sub-form](https://github.com/cloudnc/ngx-sub-form) - 用于将 Angular 表单拆分为多个组件的工具库。
+- [@luistabotelho/angular-signal-forms](https://github.com/luistabotelho/angular-signal-forms) - 用于使用 signals 实现表单的简单 Angular 库。
 - [cc-form-engine](https://github.com/ChristianCruzArango/cc-form-engine) - 用于响应式表单生成和管理的高级 Angular 库，支持动态验证、变更跟踪和可自定义的错误消息。
+- [ngx-autosave-forms](https://github.com/zinetnorf/ngx-autosave-forms) - 使用 Angular 中的模板表单或响应式表单自动保存表单值到 localStorage。
 :::
 
 ::: masonry
@@ -919,13 +919,13 @@ pageClass: container-page container-columns
 - [ngx-virtual-dnd](https://github.com/gultyayev/ngx-virtual-dnd) - 用于虚拟滚动的 Angular 拖放功能。
 - [ngx-tracing-beam](https://github.com/omnedia/ngx-tracing-beam) - 一个简单的组件库，为垂直滚动添加动画追踪光束。
 - [ngx-virtual-sortable](https://github.com/mfuu/ngx-virtual-sortable) - 一个可通过拖拽排序的虚拟滚动列表组件。
-- [ar-virtual-scroll](https://github.com/artomenwork/ar-virtual-scroll) - 轻量级 Angular 虚拟滚动，支持自动动态高度，非常适合聊天、信息流和可变列表。
 - [ngx-virtual-grid](https://github.com/theryansmee/ngx-virtual-grid) - 一个响应式、虚拟滚动的 Angular 网格，支持无限加载，使用 CSS Grid，自动测量项目大小，并仅渲染可见元素。
 - [@omnedia/ngx-scrollbar](https://github.com/omnedia/ngx-scrollbar) - 自定义滚动条，支持平滑滚动和完全样式控制。
 - [ngx-scrollbar-ultimate](https://github.com/andrew-dev283/ngx-scrollbar-ultimate) - 一个用于垂直滚动的轻量级库。
 - [ngx-scroll-top](https://github.com/ProAngular/ngx-scroll-top) - 可配置、轻量级的 Angular 项目返回顶部按钮。
 - [ngx-virtual-scroller-flexible](https://github.com/onexip/ngx-virtual-scroller-flexible) - 超快、灵活的虚拟滚动器，无缝渲染具有不同高度的无限项目。
 - [angular-infinity-scroller](https://github.com/Jayant061/angular-infinity-scroller) - 一个轻量、高性能的无限滚动指令，可与现代 Angular 和 SSR 设置无缝协作。
+- [ar-virtual-scroll](https://github.com/artomenwork/ar-virtual-scroll) - 轻量级 Angular 虚拟滚动，支持自动动态高度，非常适合聊天、信息流和可变列表。
 :::
 
 ::: masonry
@@ -972,7 +972,6 @@ pageClass: container-page container-columns
 - [nx-ng-starter](https://github.com/rfprod/nx-ng-starter) - 包含工作流自动化的 Monorepo 入门套件：Nx、Angular、Angular Elements、Electron、Node、Nest、Firebase。
 - [free-angular-tailwind-dashboard](https://github.com/TailAdmin/free-angular-tailwind-dashboard) - 免费、开源的 Angular + Tailwind CSS 管理仪表板，包含基本 UI 组件和预构建页面，提供时尚、现代的界面。
 - [devextreme-angular-template](https://github.com/DevExpress/devextreme-angular-template) - 基于 DevExtreme Angular 组件的响应式应用布局模板。
-- [elite-angular-zen](https://github.com/saiyan666-4Wk/elite-angular-zen) - 2026 Angular 17 Pro 管理模板，采用简洁现代设计。
 - [spike-angular-pro-starter](https://github.com/juwairiyah09/spike-angular-pro-starter) - Spike Angular 2026：面向现代仪表盘的终极免费 Material 管理模板。
 - [jet](https://github.com/karmasakshi/jet) - 用于快速构建高质量 Web 应用的 Angular 入门套件。
 - [LightNap](https://github.com/SharpLogic/LightNap) - 一个全栈单页应用入门套件，包含 `ASP.NET` Core Identity、JWT 管理和管理员身份功能。
@@ -1010,6 +1009,7 @@ pageClass: container-page container-columns
 - [Colorlib](https://colorlib.com/wp/free-angular-templates/)
 - [HTMLrev](https://htmlrev.com/free-angular-templates.html)
 - [radixweb](https://radixweb.com/starter-kits/enterprise-microservices-boilerplate) - 完整的生产就绪微服务样板。
+- [elite-angular-zen](https://github.com/saiyan666-4Wk/elite-angular-zen) - 2026 Angular 17 Pro 管理模板，采用简洁现代设计。
 :::
 
 ::: masonry
@@ -1027,7 +1027,6 @@ pageClass: container-page container-columns
 - [23blocks SDK](https://github.com/23blocks-OS/frontend-sdk) - 使用模块化后端模块，将全栈应用开发速度提升 10 倍。
 - [angular-twitter-timeline](https://github.com/mustafaer/angular-twitter-timeline) - Angular 公共 Twitter 时间线组件。
 - [ng-xtend](https://github.com/dont-code/ng-xtend) - 通过灵活、可扩展的插件生态系统赋能 Angular 应用。
-- [ngx-signalr-websocket](https://github.com/yurivoronin/ngx-signalr-websocket) - 适用于 Angular 的轻量级 ASP.NET SignalR 客户端。
 - [ngx-iobroker](https://github.com/pottio/ngx-iobroker) - 此库提供了将 [ioBroker](https://www.iobroker.net/) 服务器快速轻松集成到 Angular 应用中的可能性。
 - [ngx-unity](https://github.com/jjmhalew/ngx-unity) - 用于 Unity WebGL/WebGPU 与 Angular 之间双向通信的类型安全桥接。
 - [ngx-opentui](https://github.com/quinnjr/ngx-opentui) - 实验性的 OpenTUI Angular 渲染器，使用模板和信号驱动原生终端 UI。
@@ -1041,6 +1040,7 @@ pageClass: container-page container-columns
 - [Strich](https://docs.strich.io/angular-integration-guide.html) - 用于在 Web 浏览器中直接进行实时、多格式条码扫描的 JavaScript 库。
 - [HyperFormula](https://hyperformula.handsontable.com/guide/integration-with-angular.html#demo) - 基于 TypeScript 的无头电子表格引擎，用于公式解析/求值，并附带 Angular 集成演示。
 - [Bit](https://bit.dev/docs/angular-introduction/) - 利用 Bit 构建可组合软件。
+- [ngx-signalr-websocket](https://github.com/yurivoronin/ngx-signalr-websocket) - 适用于 Angular 的轻量级 ASP.NET SignalR 客户端。
 - [Keploy](https://keploy.io/docs/quickstart/openhospital/) - 通过与 Angular UI 交互记录测试用例和模拟，然后使用 Keploy 进行测试。
 - [ngx-wp-shortcode](https://codeberg.org/tomaszatoo/ngx-wp-shortcode.git) - 一个让 Angular 应用将 WordPress 短代码渲染为原生 Angular 组件的库。
 :::
@@ -1091,11 +1091,8 @@ pageClass: container-page container-columns
 - [ngx-atomic-i18n](https://github.com/viacharles/ngx-atomic-i18n) - 支持懒加载的 Angular 翻译库。
 - [signal-translate](https://github.com/NGneers/signal-translate) - 以 signals 为核心的翻译服务。
 - [ngx-translate-phraseapp](https://github.com/phrase/ngx-translate-phraseapp) - 用于将 [Phrase Strings In-Context Editor](https://support.phrase.com/hc/articles/5784095916188-In-Context-Editor-Strings) 与 Angular 应用中的 `ngx-translate` 集成的官方库。
-- [rust-ngx-translate-lint](https://github.com/hafnerpw/rust-ngx-translate-lint) - `ngx-translate-lint` 的 Rust 移植版，旨在提升性能。
 - [xlf-sync](https://github.com/atheodosiou/xlf-sync) - 用于同步 Angular XLIFF（1.2 和 2.0）区域设置文件的 CLI 工具。
-- [ngx-i18n-tools](https://github.com/Ascor8522/ngx-i18n-tools) - 用于翻译 Angular 应用的工具，包括 Excel/XLIFF 转换器——[ngx-xlf-xlsx](https://github.com/Ascor8522/ngx-i18n-tools/tree/master/ngx-xlf-xlsx)。
 - [ngx-runtime-i18n](https://github.com/AshwinSathian/ngx-runtime-i18n) - Angular 的运行时国际化——信号优先、SSR 安全、框架无关的核心。
-- [ngx-translate-toolkit](https://github.com/robmanganelly/ngx-translate-toolkit) - 一个旨在扩展 `@ngx-translate/core` 并简化大型项目中翻译管理流程的 Angular 库。
 - [ngx-translate-version](https://github.com/Celtian/ngx-translate-version) - 为您的语言文件提供版本的 Angular 模块。
 - [KeyLint](https://github.com/Wigtertainment-Ltd/key-lint) - 在缺失、未使用和不一致的 Angular 翻译键进入生产环境之前捕获它们。
 - [localive](https://github.com/Arigatouz/localive) - 直接在运行中的 React、Vue、Angular 或 Svelte 应用中更新文本，无需搜索 JSON 键即可将更改即时保存到您的语言文件中。
@@ -1114,8 +1111,11 @@ pageClass: container-page container-columns
 - [angular-intlayer](https://www.npmjs.com/package/angular-intlayer) - 这个 [intlayer](https://github.com/aymericzip/intlayer) 包允许您国际化 Angular 应用程序。它提供了用于 Angular 国际化的上下文提供者和钩子。
 - [Crowdin](https://crowdin.com/) - AI 驱动的本地化软件，通过 600 多个应用和[集成](https://store.crowdin.com/search?query=angular)自动翻译内容。
 - [doloc](https://doloc.io/) - 在您的 [Angular](https://doloc.io/getting-started/frameworks/angular/) 工作流中即时翻译。
+- [ngx-i18n-tools](https://github.com/Ascor8522/ngx-i18n-tools) - 用于翻译 Angular 应用的工具，包括 Excel/XLIFF 转换器——[ngx-xlf-xlsx](https://github.com/Ascor8522/ngx-i18n-tools/tree/master/ngx-xlf-xlsx)。
+- [ngx-translate-toolkit](https://github.com/robmanganelly/ngx-translate-toolkit) - 一个旨在扩展 `@ngx-translate/core` 并简化大型项目中翻译管理流程的 Angular 库。
 - [rerune](https://rerune.io/angular-localization) - 通过替换 `ngx-translate` 或 Transloco 根提供器，使用 [@rerune/angular](https://www.npmjs.com/package/@rerune/angular) 添加 OTA 翻译。
 - [runtime-localizer](https://forge.deejayy.hu/angular-packages/runtime-localizer) - Angular 的运行时本地化工具。
+- [rust-ngx-translate-lint](https://github.com/hafnerpw/rust-ngx-translate-lint) - `ngx-translate-lint` 的 Rust 移植版，旨在提升性能。
 :::
 
 ::: masonry
@@ -1146,13 +1146,13 @@ pageClass: container-page container-columns
 - [pioneer-charts](https://github.com/PioneerCode/pioneer-charts) - 一个使用 D3.js 创建响应式、可定制图表的 Angular 库——支持柱状图、折线图、饼图等。
 - [mayacharts](https://github.com/BbekShr/mayacharts) - 一个框架无关、零依赖的 Web 组件，仅需几行代码即可渲染美观且无障碍的图表，完全由浏览器驱动。
 - [ngx-circle-chart](https://github.com/angx-libs/ngx-circle-chart) - 适用于 Angular 的漂亮、自动缩放的圆形（环形）进度图表。
-- [angular-gantt](https://github.com/ErlonRr/angular-gantt) - 基于信号、无 Zone 的 Angular 20+ 甘特图。
 - [mochart-angular](https://github.com/mocharts/mochart/blob/main/packages/mochart-angular/README.md) - 用于 [@mochart/core](https://github.com/mocharts/mochart) 图表库的 Angular 组件。
 - [ngx-flexmonster](https://github.com/flexmonster/ngx-flexmonster) - 一个功能强大且完全可定制的 JavaScript 组件，用于 Web 报表和数据可视化。
 - [schedula-core-angular](https://github.com/RGabGH/schedula-core/tree/main/integrations/packages/angular) - [SchedulaCore](https://www.npmjs.com/package/schedula-core) 的官方 Angular 封装——一个快速、轻量级的甘特图和资源调度组件。
 - [silverpoint](https://github.com/ecrespo/silverpoint) - React 和 Angular 图表组件，具有历史绘图美学风格。
 - [systelab-charts](https://github.com/systelab/systelab-charts) - Systelab Angular 图表服务。
 - [@cubejs-client/ngx](https://www.npmjs.com/package/@cubejs-client/ngx) - 结合 [@cubejs-client/core](https://www.npmjs.com/package/@cubejs-client/core)，您可以在 Angular 中[集成](https://cube.dev/docs/product/apis-integrations/javascript-sdk/angular) Cube.js。
+- [angular-gantt](https://github.com/ErlonRr/angular-gantt) - 基于信号、无 Zone 的 Angular 20+ 甘特图。
 :::
 
 ::: masonry
@@ -1163,7 +1163,6 @@ pageClass: container-page container-columns
 - [voicecapture-angular](https://github.com/angular-a11y/voicecapture-angular) - 该库为处理语音输入和转录提供了可自定义选项，是增强用户界面的灵活解决方案。
 - [ngx-streaming-player](https://github.com/jhonsferg/ngx-streaming-player) - 一个统一的即插即用视频播放器组件，通过单一 API 处理 HLS、DASH、MP4 和 YouTube。
 - [ngx-audio-wave](https://github.com/joldibaev/ngx-audio-wave) - 来自 Silicon 的非常简单的音频波形系统。
-- [ngx-rumbletalk](https://github.com/RumbleTalk/ngx-rumbletalk) - 用于 [Rumbletalk](https://rumbletalk.com/) 群聊的 Angular 库。
 - [ngx-pro-media-player](https://github.com/kamal-dev1/ngx-pro-media-player) - Angular 媒体播放器，支持音频、视频、队列、交叉淡化、歌词和 RTL。
 - [MediaSFU-Angular](https://github.com/MediaSFU/MediaSFU-Angular) - 用于 WebRTC 视频会议、网络研讨会、直播、聊天、屏幕共享、录制、分组讨论室、白板、投票、实时字幕和翻译的 Angular SDK。
 - [ng-three-model-cropper](https://github.com/AlexRynas/ng-three-model-cropper) - 一个 Angular `Three.js` 库，用于可配置的 3D 模型裁剪，支持 GLB/FBX 格式和三角面修剪导出。
@@ -1171,6 +1170,7 @@ pageClass: container-page container-columns
 - [ngx-sync-videos](https://github.com/goodbaguette/ngx-sync-videos) - 一个 Angular 指令，用于同时播放、同步和偏移多个视频。
 - [@dytesdk/web-core](https://www.npmjs.com/package/@dytesdk/web-core) - 本[快速入门](https://docs.dyte.io/guides/livestream/client-setup/angular)展示了如何将 Dyte 的 Livestream SDK 添加到 Angular 应用中。
 - [ngx-user-camera](https://codeberg.org/tomaszatoo/ngx-user-camera) - 现代 Angular 20+ 相机组件，支持前后切换、可选画布渲染和无 zone 响应式信号。
+- [ngx-rumbletalk](https://github.com/RumbleTalk/ngx-rumbletalk) - 用于 [Rumbletalk](https://rumbletalk.com/) 群聊的 Angular 库。
 :::
 
 ::: masonry
@@ -1213,7 +1213,6 @@ pageClass: container-page container-columns
 - [ngx-bootstrap-icons-picker](https://github.com/gdgvda/ngx-bootstrap-icons-picker) - 这个图标选择器管理免费、高质量、开源的 [Bootstrap Icons](https://icons.getbootstrap.com/) 图标库。
 - [ngx-morse](https://github.com/monkeyscript/ngx-morse) - 一个简单的 Angular 摩尔斯电码编码器和解码器。
 - [nicematic-emoji-picker](https://github.com/myposty/nicematic-emoji-picker) - 高性能、零依赖的 Angular 17+ 表情选择器，包含 929 个表情、自动主题、国际化（i18n）和响应式设计。
-- [@nsnayp1/angular-datepicker2](https://github.com/nsnayp13/angular-datepicker2) - 轻量级 Angular 16+ 日期选择器，支持独立使用、范围和多日期选择，以及可自定义模板——无外部依赖。
 - [ngx-libs-workspace](https://github.com/dineeek/ngx-libs-workspace) - 一个小型响应式表单控件家族——基于 Signal Forms，可通过 CSS 自定义属性定制，且不依赖 Angular Material、Angular CDK 和 `ControlValueAccessor`。
 - [ngx-mat-table-multi-sort](https://github.com/lion-and-bear/ngx-mat-table-multi-sort) - 为 Angular Material 表格添加多排序功能。
 - [ngx-input-color](https://github.com/mr-samani/ngx-input-color) - `ngx-input-gradient` 和 `ngx-input-color` 是可定制的 Angular 组件，用于颜色/渐变选择，带预览和表单集成。
@@ -1236,15 +1235,16 @@ pageClass: container-page container-columns
 - [ng-jvx-multiselect](https://github.com/giovanni-venturelli/ng-jvx-multiselect) - 基于 Angular 的选择组件，支持单选/多选和异步选项。
 - [ngx-country-selector](https://github.com/evicio1/ngx-country-selector) - 一款简洁、可定制的 Angular Material 国家选择器，提供无障碍下拉菜单，包含国旗、区号、本地名称等。
 - [ngx-phone](https://github.com/manishpatidar028/ngx-phone) - Angular 电话输入框，支持自动国家检测、实时格式化、验证和完整表单支持。
-- [touchspin-angular](https://github.com/istvan-ujjmeszaros/touchspin-angular) - Angular 适配器，用于 [TouchSpin](https://github.com/istvan-ujjmeszaros/touchspin) 数字输入组件，支持按渲染器定制。
 - [ngx-mat-searchable-select](https://github.com/khalilElmouedene/ngx-mat-searchable-select) - 一个可复用的 Angular Material 选择组件，支持无限滚动、防抖搜索、“无结果”反馈以及静态/模拟数据。
 - [ngx-starflow](https://github.com/ahmadfakher/ngx-starflow) - 一个轻量级 Angular 组件，用于显示全精度的小数星级评分。
 - [ngx-multi-field-dropdown](https://github.com/luismtapiab/ngx-multi-field-dropdown) - 一个可定制的 Angular 可搜索下拉组件，支持多字段搜索。
 - [ngx-dual-rangepicker](https://github.com/olivierpetitjean/ngx-dual-rangepicker) - 适用于 Angular 20+ 和 Angular Material M3 的双日历日期范围选择器。
 - [@some-angular-utils/date-range-picker](https://github.com/some-angular-utils/date-range-picker) - 一个可直接集成到响应式表单中的日期范围选择器。
-- [ngx-phone-country-input](https://github.com/mostafaM212/ngx-phone-country-input) - 全面的 Angular 电话输入和国家选择库，支持响应式表单。
 - [ngx-colors2](https://github.com/DominicWrege/ngx-colors) - 一个 Material 风格的 Angular 颜色选择器，已更新至 Angular 20+，使用信号且无动画依赖。
 - [@amirsavand/ngx-input](https://www.npmjs.com/package/@amirsavand/ngx-input) - 一个出色的 Angular 一体化输入和表单处理包。
+- [@nsnayp1/angular-datepicker2](https://github.com/nsnayp13/angular-datepicker2) - 轻量级 Angular 16+ 日期选择器，支持独立使用、范围和多日期选择，以及可自定义模板——无外部依赖。
+- [ngx-phone-country-input](https://github.com/mostafaM212/ngx-phone-country-input) - 全面的 Angular 电话输入和国家选择库，支持响应式表单。
+- [touchspin-angular](https://github.com/istvan-ujjmeszaros/touchspin-angular) - Angular 适配器，用于 [TouchSpin](https://github.com/istvan-ujjmeszaros/touchspin) 数字输入组件，支持按渲染器定制。
 :::
 
 ::: masonry
@@ -1261,10 +1261,10 @@ pageClass: container-page container-columns
 - [ngx-md-slides](https://github.com/ngx-md-slides/ngx-md-slides) - 使用 Markdown、HTML 和 Angular 组件创建多语言演示文稿，支持实时示例。
 - [@render-policy/angular](https://github.com/shteynu/render-policy/tree/main/packages/angular) - 渲染流式 agent/LLM Markdown 和 HTML，无需使用 `[innerHTML]` 或 `bypassSecurityTrustHtml`：清理为片段、允许图片主机、兼容 Trusted Types。
 - [ngx-markdown-pages](https://github.com/jamesmandrews/ngx-markdown-pages) - 一个 Angular 库，用于将 Markdown 文件渲染为可路由的页面。
-- [ngx-streamdown](https://github.com/dina-kar/ngx-streamdown) - [Streamdown](https://streamdown.ai/) 的 Angular 移植版，一个针对 AI 驱动应用优化的流式 Markdown 渲染器。
 - [streamdown-angular](https://github.com/XurshidJurayev1/streamdown-angular) - 为 Angular 提供流式安全的 Markdown 渲染，专为 AI 聊天 UI 构建。Angular 移植版，源自 [Vercel Streamdown](https://github.com/vercel/streamdown)。
 - [mark-down](https://github.com/mzebley/mark-down) - 一个框架无关的代码片段引擎，带有 Angular 适配器，在构建时索引 Markdown，在运行时渲染 HTML，并支持可选的净化。
 - [ngx-md-editable](https://codeberg.org/tomaszatoo/ngx-md-editable) - 一个轻量级 Angular 组件，用于编辑 Markdown 并渲染富有表现力的 HTML 内容。
+- [ngx-streamdown](https://github.com/dina-kar/ngx-streamdown) - [Streamdown](https://streamdown.ai/) 的 Angular 移植版，一个针对 AI 驱动应用优化的流式 Markdown 渲染器。
 :::
 
 ::: masonry
@@ -1335,7 +1335,6 @@ pageClass: container-page container-columns
 - [IgniteUI Angular](https://github.com/IgniteUI/igniteui-angular) - 一套完整的 Angular 原生、基于 Material 的 Angular UI 组件库，包含最快的表格、图表等。
 - [@ng-matero/extensions](https://github.com/ng-matero/extensions) - Angular Material 扩展库。
 - [angular-material-css-vars](https://github.com/johannesjo/angular-material-css-vars) - 用于在 Angular Material 中使用 CSS 变量的小型库。
-- [angular-ui-plusify](https://github.com/RockyCott/angular-ui-plusify) - 包含日期时间选择器和 Markdown 编辑器，并计划扩展为完整的 Angular UI 工具包。
 - [simplematcomponents](https://github.com/wobkenh/simplematcomponents) - 一组适配或使用 Angular Material Design 的 Angular 组件。
 - [mat-exp](https://github.com/Angular-Material-Dev/mat-exp) - 一个 Angular Material 组件和样式库，基于最新的 Material Design 3 Expressive 设计系统构建。
 - [ngx-components](https://github.com/DSI-HUG/ngx-components) - Angular 的有用组件和工具函数。
@@ -1344,15 +1343,16 @@ pageClass: container-page container-columns
 - [ngx-material-entity](https://github.com/Service-Soft/ngx-material-entity) - 使用 `NgxMaterialEntity`，您可以创建实体并直接在属性上定义其显示方式。它甚至可以生成完整且高度可定制的 CRUD 表格。
 - [sdcorejs-angular](https://github.com/sdcorejs/sdcorejs-angular) - 面向数据密集型业务应用的可复用 Angular UI。
 - [nmce](https://github.com/zijianhuang/nmce) - Angular Material 扩展套件，包含可重用代码和 UI 增强功能，适用于复杂、数据密集型的业务应用。
-- [ngx-dynamic-stepper](https://github.com/yingyu-projects/ngx-dynamic-stepper) - 一个强大、灵活的 Angular 库，用于创建基于 Angular Material Stepper 的动态向导式步进器。
 - [angular-material-components](https://github.com/fbf-prog64/angular-material-components) - 为 Angular Material 项目提供额外组件：日期时间选择器、时间选择器、颜色选择器等。
 - [c3-components](https://github.com/c3ulnta0rk/c3-components) - 一个扩展 `@angular/material` 库的开源组件库。
 - [NgxMatFacetToolkit](https://github.com/drsutphin/NgxMatFacetToolkit) - Angular 独立构面过滤工具包，使用 Material UI。
 - [angular-material-extended](https://github.com/all-the-rest/angular-material-extended) - Angular Material 的社区扩展（Standalone、Signals、Zoneless、SSR、M3 主题）。
 - [parl](https://github.com/Trixwell/parl) - 一个与后端无关的 Angular 21+ 聊天 UI 库，支持媒体预览、消息回应、置顶项目和滑动回复。
+- [angular-ui-plusify](https://github.com/RockyCott/angular-ui-plusify) - 包含日期时间选择器和 Markdown 编辑器，并计划扩展为完整的 Angular UI 工具包。
 - [Angular Material](https://material.angular.dev/) - Angular 的 Material Design 组件。
 - [angular-jqwidgets](https://www.jqwidgets.com/angular/) - 采用 Material Design 的高级 Angular 组件。
 - [Angular Material Dev UI](https://ui.angular-material.dev/home) - 开发人员探索其基于 Angular Material 和 Tailwind CSS 的应用程序的组件和模块的一站式场所。
+- [ngx-dynamic-stepper](https://github.com/yingyu-projects/ngx-dynamic-stepper) - 一个强大、灵活的 Angular 库，用于创建基于 Angular Material Stepper 的动态向导式步进器。
 - [BuilderKit](https://builderkit.dev/) - 一个完整的 UI 工具包和现代设计系统，基于 Angular Material 构建，包含模块、模板，为构建 Angular 应用程序提供坚实基础。
 :::
 
@@ -1384,7 +1384,6 @@ pageClass: container-page container-columns
 - [angular2-froala-wysiwyg](https://github.com/froala/angular-froala-wysiwyg) - Froala 所见即所得 HTML 编辑器的 Angular 包装器。
 - [svg-engine](https://github.com/mosaicoo/svg-engine) - 基于 Angular signals 构建的可嵌入、无头优先的 SVG 编辑器。
 - [trevixal-editor](https://github.com/adityabhalsod/trevixal-editor) - 独立、定制引擎的所见即所得富文本引擎，提供 Angular 集成。
-- [kritzel](https://github.com/kasual1/kritzel) - 无限画布编辑器，对 Angular 提供一流支持。
 - [angular-rich-text-editor](https://github.com/manishpatidar028/angular-rich-text-editor) - 用于 [RichTextEditor](https://richtexteditor.com/) 的 Angular 封装，支持许可证密钥和 `ControlValueAccessor`。
 - [armor-editor](https://github.com/technicults/armor-editor) - 安全、轻量级的富文本编辑器，具备高级功能——专为无缝集成到 Angular 应用而设计。
 - [ngx-workflow](https://github.com/abdulkyume/ngx-workflow) - 功能强大、高度可定制的 Angular 库，用于构建交互式节点编辑器、流程图和图表。
@@ -1403,6 +1402,7 @@ pageClass: container-page container-columns
 - [RichTextEditor](https://richtexteditor.com/angular-rich-text-editor) - 独立的 Angular 组件，用于所见即所得 HTML 编辑器，支持图片上传、表格、修订和评论。商业永久许可证。
 - [Scryb](https://scryb.dev/) - 基于 Tiptap 构建的 TypeScript 所见即所得编辑器，统一费率 $39/月，提供无限加载、最终用户和文档。
 - [Updog](https://docs.updog.tech/getting-started/other-frameworks/) - 客户端数据导入器和电子表格编辑器。
+- [kritzel](https://github.com/kasual1/kritzel) - 无限画布编辑器，对 Angular 提供一流支持。
 :::
 
 ::: masonry
@@ -1432,7 +1432,6 @@ pageClass: container-page container-columns
 - [ngx-task](https://github.com/MahmoudAdelJR/ngx-task-suite) - 面向 Angular 的信号优先受控异步操作，支持取消、生命周期清理和显式并发策略。
 - [angular-fetcher](https://github.com/aliomnt/angular-fetcher) - 一个现代、基于信号的 Angular 库，用于无缝、类型安全的远程 API 数据管理，响应式地处理获取、变更和错误跟踪。
 - [ngx-smart-interceptor](https://github.com/ErickG123/ngx-smart-interceptor) - 适用于现代 Angular 应用的企业级、弹性且智能的 HTTP 拦截器。
-- [ng-memento](https://github.com/terzurumluoglu/ng-memento) - 通过防止 Angular 项目中重复调用相同的 HTTP 请求，使应用运行更快。
 - [ng-error-handling](https://github.com/ressurectit/ng-error-handling) - 一个专为管理 HTTP API 错误响应而设计的 Angular 模块。
 - [active-connect](https://github.com/HiptJo/active-connect) - 一个用于 Node.js、Angular 和 WebSockets 的连接框架，通过装饰器和工具简化实时客户端-服务器通信。
 - [ngx-http](https://github.com/OGS-GmbH/ngx-http) - 一个轻量级 Angular 库，通过提供类型、静态值和工具函数来增强 HTTP 功能。
@@ -1449,6 +1448,7 @@ pageClass: container-page container-columns
 - [angular-query](https://github.com/klheb/angular-query) - 一个受 TanStack Query 启发的 Angular 优先数据获取库，使用 Angular Signals 进行响应式查询、缓存和状态管理。
 - [signal-http-cache](https://github.com/frontkit-ng/signal-http-cache) - 基于 Angular Signal 的 HTTP 缓存库（查询、变更、TTL、SWR）。
 - [my-http-resource](https://github.com/viktor-poliakov/my-http-resource/tree/main/projects/my-http-resource) - 一个响应式 Angular HttpClient 包装器，通过管理状态、URL 参数和配置来简化请求。
+- [ng-memento](https://github.com/terzurumluoglu/ng-memento) - 通过防止 Angular 项目中重复调用相同的 HTTP 请求，使应用运行更快。
 - [api-caller](https://forge.deejayy.hu/angular-packages/api-caller) - 一个简单的 Angular API 调用库。
 :::
 
@@ -1484,7 +1484,6 @@ pageClass: container-page container-columns
 - [gapi](https://github.com/Stradivario/gapi) - 受 Angular 启发，旨在以最少的工作量提供复杂的 Node.js GraphQL 后端应用。
 - [@coregx/signals](https://github.com/coregx/signals) - 为 Go 提供类型安全的响应式状态管理，灵感来自 Angular Signals。
 - [armature](https://github.com/quinnjr/armature) - 一个现代、类型安全的 Rust HTTP 框架，深受 Angular 和 NestJS 启发。
-- [sio](https://github.com/silicia-apps/sio) - Silicia 框架：基于 Ionic 的全新方法，旨在简化混合应用和网站的开发。
 - [ioc](https://github.com/Isqanderm/ioc) - 适用于 TypeScript 应用的强大且灵活的控制反转（IoC）容器。受 Angular 和 NestJS 启发。
 - [dom-harness](https://github.com/koorchik/dom-harness) - 受 Angular CDK 的 `ComponentHarness` 启发的框架无关 DOM 组件测试工具库。
 - [named-slots](https://github.com/maybebot/named-slots) - React 组件的声明式“插槽”，受 Vue、Svelte、Angular 和 WebComponents 中的插槽启发。
@@ -1497,16 +1496,17 @@ pageClass: container-page container-columns
 - [angular-style-injector](https://github.com/emmat-york/angular-style-injector) - 受 Angular Injector 启发的轻量级依赖注入容器。
 - [di](https://github.com/kaokei/di) - 一个轻量级依赖注入库，类似于 [InversifyJS](https://github.com/inversify/InversifyJS) 和 [typedi](https://github.com/typestack/typedi)。
 - [GTPL](https://github.com/garag-lib/GTPL) - 使用 Direct DOM 和 Proxy 的响应式模板 TypeScript 库，受 Vue、Angular AOT 和 JSX 启发，打包体积仅 9KB。
-- [react-di-lite](https://github.com/zobla-kv/react-di-lite) - 受 Angular 服务启发的轻量级、分层依赖注入，用于 React。
 - [rgenex](https://github.com/asengar14/rgenex) - 一个 Angular-CLI 风格的 React 生成器，可即时搭建组件、钩子和页面。
 - [Socketeer](https://github.com/lookMyCode/Socketeer) - 结构化、无装饰器的 WebSocket 框架，具有原生类型，架构灵感来自 NestJS 和 Angular 模式（控制器、管道、守卫）。
 - [illuma](https://github.com/git-illuma/core) - Angular 风格的 TypeScript 依赖注入。
-- [indulgent](https://github.com/frodi-karlsson/indulgent) - 一组轻量级 TypeScript 工具，专为 Web 开发设计，无外部依赖，并针对稳定的运行时性能进行了优化。
 - [media-observer](https://github.com/tonysamperi/media-observer) - 受 Angular Flex Layout Media Observer 启发的 JavaScript 可观察 resize（事件监听器）。
 - [semantic-react-cli](https://github.com/ashmit152000/semantic-react-cli) - 一个脚手架 React 组件的 CLI 工具，灵感来自 Angular 的 `ng generate`。
 - [@woubuc/signals](https://github.com/woubuc/signals) - 一个简单的独立信号实现，灵感来自 Angular。
 - [sigsharp](https://github.com/bowlerhats/sigsharp) - 一个面向 .NET 的计算依赖库，灵感来自 Angular signals。
 - [use-component-store](https://github.com/jalbr74/use-component-store) - 为 React 提供使用 RxJS 的组件存储的最小实现。
+- [indulgent](https://github.com/frodi-karlsson/indulgent) - 一组轻量级 TypeScript 工具，专为 Web 开发设计，无外部依赖，并针对稳定的运行时性能进行了优化。
+- [react-di-lite](https://github.com/zobla-kv/react-di-lite) - 受 Angular 服务启发的轻量级、分层依赖注入，用于 React。
+- [sio](https://github.com/silicia-apps/sio) - Silicia 框架：基于 Ionic 的全新方法，旨在简化混合应用和网站的开发。
 :::
 
 ::: masonry
@@ -1553,7 +1553,6 @@ pageClass: container-page container-columns
 ::: masonry
 ## 部署
 - [angular-cli-ghpages](https://github.com/angular-schule/angular-cli-ghpages) - SSR 无法工作，且可能存在一些注意事项，但你可以在 GitHub Pages 上托管你的 Angular 项目。
-- [Genezio](https://github.com/Genez-io/genezio) - 编写和托管无服务器应用的最简单方式。
 - [oSStack Deploy](https://github.com/sanketpadhyal/oSStack-Deploy) - 受 Vercel 启发的高性能部署平台；具备零配置部署、自动框架检测和实时构建流功能。
 - [deploy-with-git](https://github.com/RunOnFlux/deploy-with-git-samples) - 允许你从 Git 仓库直接将 Angular 应用部署到 [Flux Network](https://runonflux.com/)。
 - [analog-publish-gh-pages](https://github.com/k9n-dev/analog-publish-gh-pages) - 用于在 GitHub Pages 上部署 `Analog.js` 应用的 GitHub Action。
@@ -1565,6 +1564,7 @@ pageClass: container-page container-columns
 - [Vercel](https://vercel.com/solutions/angular)
 - [Firebase Hosting](https://firebase.google.com/docs/app-hosting/get-started)
 - [Netlify](https://docs.netlify.com/frameworks/angular/) - Netlify 上的 Angular 应用通过 [Angular Runtime](https://github.com/netlify/angular-runtime) 插件获得自动框架检测和重定向。
+- [Genezio](https://github.com/Genez-io/genezio) - 编写和托管无服务器应用的最简单方式。
 - [Cloudflare Pages](https://developers.cloudflare.com/pages/framework-guides/deploy-an-angular-site/#create-a-new-project-using-the-create-cloudflare-cli-c3)
 - [SST](https://sst.dev/) - 一个框架，让构建和自动化现代全栈应用变得简单。
 - [ngx-ssh-deploy](https://bitbucket.org/dkhang97/ngx-ssh-deploy/src/master/) - 使用 SSH 部署 Angular 项目。
@@ -1674,13 +1674,13 @@ pageClass: container-page container-columns
 - [ngx-advanced-toast](https://github.com/Hamed-kshiem/ngx-advanced-toast) - 基于原生 `<dialog>` 元素的高级 Angular toast 通知——信号优先、零 RxJS、纯 CSS 动画、完全可访问。
 - [ngx-cozy-popup](https://github.com/Mohantech123/CozyAlert) - 适用于现代 Web 应用的框架无关的弹窗和 toast 库。
 - [@klausbrandner/ngx-notifications](https://github.com/klausbrandner/ngx-notifications) - 简单、轻量的 Angular toast 通知。
-- [ngx-popify](https://github.com/fgilmet/ngx-popify) - 使用响应式信号构建的 Angular 16+ toast 通知，可通过视图组件轻松集成。
 - [Notiflow](https://github.com/schimmer123/Notiflow) - 一个现代的 Angular toast/通知库——基于信号、独立且无 zone 安全，无需 `@angular/animations` 构建。
 - [ngx-yet-another-toast-library](https://github.com/Zeeraa/ngx-yet-another-toast-library) - 一个轻量、基于信号的 Angular toast 通知库，支持 Bootstrap 5 调色板。
 - [snackng](https://github.com/xgreymx/snackng) - 为 Angular 设计的玻璃质感 Toast 通知组件，零 UI 依赖，支持 CSS 变量主题。
 - [toastify-all](https://github.com/VeereshPoojari/toastify-all) - 适用于所有 JavaScript 框架和平台的通用、现代化 Toast 通知引擎。
 - [ngx-toastf](https://github.com/darioegb/ngx-toast) - 一个轻量级、以独立组件优先的 Angular Toast 通知服务，无需任何模板标记或 `ViewContainerRef`。
 - [ngx-alertifying](https://github.com/Salromag/ngx-alertifying) - 可定制、响应式的 Angular 警报组件，在不同设备和场景下提供美观且可访问的反馈。
+- [ngx-popify](https://github.com/fgilmet/ngx-popify) - 使用响应式信号构建的 Angular 16+ toast 通知，可通过视图组件轻松集成。
 - [OneSignal](https://documentation.onesignal.com/docs/angular-setup) - 通过 [onesignal-ngx](https://github.com/OneSignal/onesignal-ngx) 将 OneSignal 集成到 Angular 应用中，用于推送和应用内消息。
 :::
 
@@ -1704,8 +1704,8 @@ pageClass: container-page container-columns
 - [ngx-cdk-lightbox](https://github.com/miskith/ngx-cdk-lightbox/tree/master/projects/ngx-cdk-lightbox) - 基于 CDK 的定制解决方案，用于在 Angular 中渲染带灯箱功能的图片画廊。
 - [ngx-carousel-modern](https://github.com/Aizaz-ul-haq/ngx-carousel-modern) - 一个现代、可定制的 Angular 16+ 轮播组件，支持独立应用和基于 NgModule 的应用。
 - [whirli-ng](https://github.com/babbage42/whirli-ng) - Angular 轮播组件，支持拖拽、循环、虚拟幻灯片、投影内容、缩略图、SSR 友好的响应式布局、外部控件和丰富的事件 API。
-- [@vinlos/ngx-gallery](https://github.com/vinlos/ngx-gallery) - 一个简单的 Angular 原生画廊组件。
 - [fslightbox-angular](https://github.com/banthagroup/fslightbox-angular) - [Fullscreen Lightbox](https://fslightbox.com/) 的 Angular 版本。
+- [@vinlos/ngx-gallery](https://github.com/vinlos/ngx-gallery) - 一个简单的 Angular 原生画廊组件。
 - [egjs-flicking](https://naver.github.io/egjs-flicking/docs/quick-start) - Flicking Angular 快速入门。
 :::
 
@@ -1756,10 +1756,10 @@ pageClass: container-page container-columns
 - [ng-helpers](https://github.com/Jaspero/ng-helpers) - 一组有用的 Angular 组件、指令和管道。
 - [ngx-mutation-observer](https://github.com/fidian/ngx-mutation-observer) - 获取 Angular 8+ 中 DOM 元素被修改时触发的事件。
 - [ng-gd](https://github.com/luisalejandrofigueredo/ng-gd) - 一种管理 canvas 元素的简单方式，支持鼠标或平板事件。
-- [ngx-signal-combinators](https://github.com/alessiopelliccione/ngx-signal-combinators) - 用于 Angular 信号的可组合布尔辅助函数，实现更简洁的响应式模板逻辑。
 - [viewport-truth](https://github.com/AntonVoronezh/viewport-truth) - 一个以 VisualViewport 为先的微型存储，用于获取准确的 CSS 像素视口大小，可检测虚拟键盘、减少调整大小/滚动抖动，并支持跨框架的 SSR。
 - [ngx-fade](https://github.com/omnedia/ngx-fade) - 使用 Intersection Observer API 实现平滑淡入滑动视口过渡的 Angular 组件。
 - [ngx-mentions](https://github.com/m1z23r/ngx-mentions) - 基于信号的提及包装器，在 contenteditable 元素内使用不可编辑的原子 DOM 药丸。
+- [ngx-signal-combinators](https://github.com/alessiopelliccione/ngx-signal-combinators) - 用于 Angular 信号的可组合布尔辅助函数，实现更简洁的响应式模板逻辑。
 :::
 
 ::: masonry
@@ -1818,7 +1818,6 @@ pageClass: container-page container-columns
 - [ngx-fabric-wrapper](https://github.com/zefoy/ngx-fabric-wrapper) - [Fabric](http://fabricjs.com/) 的 Angular 封装库。
 - [ngx-tagify](https://github.com/Brakebein/ngx-tagify) - 封装 [Tagify](https://github.com/yaireo/tagify/) 的 Angular 库。
 - [ngx-grapesjs](https://github.com/Developer-Plexscape/ngx-grapesjs) - [GrapesJS](https://grapesjs.com) 的 Angular 封装库。
-- [cytoscape-angular](https://github.com/michaelbushe/cytoscape-angular) - 一个生产就绪的 Angular 库，使用 [Cytoscape.js](https://js.cytoscape.org/) 提供复杂的图形可视化能力。
 - [ngx-chessground](https://github.com/topce/ngx-chessground) - [Chessground](https://github.com/lichess-org/chessground) 的 Angular 包装器。
 - [ngx-pendo](https://github.com/yociduo/ngx-pendo) - 在 Angular 中加载 Pendo 的简单封装。
 - [ng-number-flow](https://github.com/phalla-doll/ng-number-flow) - 围绕 [number-flow](https://github.com/barvian/number-flow) 的 Angular 包装器——一个可访问的动画数字组件。
@@ -1834,7 +1833,6 @@ pageClass: container-page container-columns
 - [ngx-sentry](https://github.com/DSI-HUG/ngx-sentry) - [Sentry JavaScript SDK](https://github.com/getsentry/sentry-javascript) 的 Angular 封装。
 - [zag-angular](https://github.com/makuko/zag-angular) - [zag](https://github.com/chakra-ui/zag) 的 Angular 封装。
 - [ngx-webdatarocks](https://github.com/WebDataRocks/ngx-webdatarocks) - [WebDataRocks](https://www.webdatarocks.com/) 的 Angular 封装。按照此[示例](https://github.com/WebDataRocks/pivot-angular)集成 WebDataRocks 网页报表工具。
-- [angular-calendly](https://github.com/tolutronics/angular-calendly) - 一个现代 Angular 库，提供用于嵌入 [Calendly](https://calendly.com/) 调度组件的独立组件。
 - [ngx-three-globe](https://github.com/omnedia/ngx-three-globe) - 使用 `Three.js` 构建的交互式 3D 地球可视化 Angular 库。
 - [ngx-viz](https://github.com/vedph/ngx-viz) - 简单的 Angular [viz.js](https://viz-js.com/) 封装，用于渲染 [DOT 图](https://graphviz.org/doc/info/lang.html)。
 - [atlas-editor](https://github.com/sumanthnagireddi/atlas-editor) - 动态加载基于 React 的 Atlaskit 编辑器和侧边导航 Web 组件的 Angular 包装器。
@@ -1844,13 +1842,15 @@ pageClass: container-page container-columns
 - [ngx-boomerangjs](https://github.com/mcvendrell/ngx-boomerangjs) - [boomerangjs](https://github.com/akamai/boomerang) 的 Angular 21+ 包装器，通过 Angular 的依赖注入系统提供自动脚本加载和真实用户监控（RUM）支持。
 - [ngx-d3](https://github.com/simonegosetto/ngx-d3) - 受 [d3-ng2-service](https://github.com/tomwanzek/d3-ng2-service) 启发的 Angular 应用 [D3](https://d3js.org/) 封装服务。
 - [ngx-kel-agent](https://github.com/k0swe/ngx-kel-agent) - 用于 Angular 应用与 [kel-agent](https://github.com/k0swe/kel-agent) 集成的客户端库。
-- [ngx-neoline](https://github.com/smartargs/ngx-neoline) - [NeoLine](https://tutorial.neoline.io/) N3 dAPI 的 Angular 封装，可检测提供程序、等待 READY 并暴露类型化方法。
 - [ngx-pixel-code](https://github.com/Dev-AlienX/ngx-pixel-code/tree/main/ngx-pixel-code) - 独立的 Angular `highlight.js` 封装，支持动态主题加载和自定义样式。
 - [ngx-simple-text-diff](https://github.com/jjtortosa/ngx-simple-text-diff) - 使用 [diff](https://www.npmjs.com/package/diff) 库显示文本差异的 Angular 库。
-- [ngx-virtual-select](https://github.com/zinetnorf/ngx-virtual-select) - 在 Angular 中集成 [Virtual Select](https://github.com/sa-si-dev/virtual-select) 的组件。
 - [ngx-apexgantt](https://github.com/apexcharts/ngx-apexgantt) - [ApexGantt](https://github.com/apexcharts/apexgantt) 的 Angular 包装器，这是一个基于 SVG 创建甘特图的 JavaScript 库。
 - [ngx-linkifyjs](https://github.com/code-name-jack/ngx-linkifyjs) - Angular [Linkify](https://github.com/nfrasser/linkifyjs) 封装，用于自动检测 URL、电子邮件、话题标签和提及，并将其转换为 HTML 链接。
+- [angular-calendly](https://github.com/tolutronics/angular-calendly) - 一个现代 Angular 库，提供用于嵌入 [Calendly](https://calendly.com/) 调度组件的独立组件。
+- [cytoscape-angular](https://github.com/michaelbushe/cytoscape-angular) - 一个生产就绪的 Angular 库，使用 [Cytoscape.js](https://js.cytoscape.org/) 提供复杂的图形可视化能力。
 - [@interopio/ng](https://www.npmjs.com/package/@interopio/ng) - [IO Connect](https://interop.io/) Angular 包装器，用于简化项目中 IO Connect 库的初始化和使用。
+- [ngx-neoline](https://github.com/smartargs/ngx-neoline) - [NeoLine](https://tutorial.neoline.io/) N3 dAPI 的 Angular 封装，可检测提供程序、等待 READY 并暴露类型化方法。
+- [ngx-virtual-select](https://github.com/zinetnorf/ngx-virtual-select) - 在 Angular 中集成 [Virtual Select](https://github.com/sa-si-dev/virtual-select) 的组件。
 :::
 
 ::: masonry
@@ -1987,7 +1987,6 @@ pageClass: container-page container-columns
 - [ngx-gooey](https://github.com/wadie/ngx-gooey) - Angular 的粘性效果，用于形状融合/元球效果。
 - [levita](https://github.com/Jeromearsene/levita) - 轻量级 3D 倾斜与视差效果，支持加速度计。
 - [ngx-parallax-stars](https://github.com/DerStimmler/ngx-parallax-stars) - Angular 库，用于创建带有视差效果的美丽星星。
-- [ngx-waterbox](https://github.com/vwochnik/ngx-waterbox) - 一个等距水盒组件。
 - [@craftedcode-dev/ngx-analog-clock](https://github.com/craftedcode-dev/ngx-analog-clock) - 适用于 Angular 应用的模拟时钟组件，支持时区、自定义主题和丰富的样式选项。
 - [ng-snowfall](https://github.com/Leksip/ng-snowfall) - 一个交互式 Angular 降雪组件，雪花响应鼠标移动以产生逼真的风效果。
 - [@DerStimmler/ngx-analog-clock](https://github.com/DerStimmler/ngx-analog-clock) - 可自定义的模拟时钟，适用于您的 Angular 应用。
@@ -1997,6 +1996,7 @@ pageClass: container-page container-columns
 - [ngx-globe](https://github.com/omnedia/ngx-globe) - 一个简单的组件库，用于创建带有动画地球的容器。
 - [ngx-neon-underline](https://github.com/omnedia/ngx-neon-underline) - 一个 Angular 库，为您的组件提供发光的霓虹下划线效果。
 - [ngx-lamp](https://github.com/omnedia/ngx-lamp) - 一个简单的组件库，用于创建灯具。
+- [ngx-waterbox](https://github.com/vwochnik/ngx-waterbox) - 一个等距水盒组件。
 :::
 
 ::: masonry
@@ -2066,10 +2066,10 @@ pageClass: container-page container-columns
 ::: masonry
 ## 练习
 - [angular-fundamental-lessons](https://github.com/MarkTechson/angular-fundamentals-lessons)
-- [modern-angular-exercises](https://github.com/kobi-hari-courses/modern-angular-exercises) - 涵盖多个 Angular 主题的练习，包括解决方案和解决方案视频。
 - [Angular Challenges](https://angular-challenges.vercel.app/) - 一个包含 60 多个 Angular、Nx、RxJS、NgRx 和 TypeScript 挑战的仓库，旨在提升实际技能。
 - [Codelabs](https://codelabs.developers.google.com/?text=angular) - Google Developers Codelabs 提供引导式、动手实践的教程，用于构建应用或添加新功能。
 - [rxjs-fruits](https://www.rxjs-fruits.com/subscribe) - 涵盖 RxJS 中一系列操作符的交互式课程。
+- [modern-angular-exercises](https://github.com/kobi-hari-courses/modern-angular-exercises) - 涵盖多个 Angular 主题的练习，包括解决方案和解决方案视频。
 - [TutorialSearch](https://tutorialsearch.io/browse/programming-languages/angular-interview) - 免费跨平台搜索引擎，索引来自 Udemy、Skillshare、Pluralsight 等主要学习平台的 50,000 多个教程，涵盖 45 多个类别。
 - [Angular HTTP Cancellation Lab](https://frontendatlas.com/angular/trivia/angular-http-what-actually-cancels-request) - 免费交互式实验，比较请求取消与忽略过期响应。
 :::
@@ -2094,11 +2094,9 @@ pageClass: container-page container-columns
 ::: masonry
 ## 功能开关
 - [ngx-feature-toggle](https://github.com/willmendesneto/ngx-feature-toggle) - 使用此 Angular 指令简化功能开关的管理。
-- [@configcat/js-sdk](https://github.com/configcat/js-sdk) - ConfigCat 的 JavaScript SDK 为你的应用提供了对 [ConfigCat](https://configcat.com/) 的简单集成。
 - [ngx-feature-proxy](https://github.com/zenkiet/ngx-feature-proxy) - 使用 Unleash 的 Angular 功能标志库；以最少设置实现响应式且类型安全的标志管理。
 - [flagrm](https://github.com/dino-cosic/flagrm) - 使用你的 AI 编码代理安全地移除功能开关。
 - [Toggly](https://github.com/ops-ai/Toggly.FeatureManagement) - 用于 [Toggly](https://toggly.io/) 功能开关的 Angular SDK。
-- [featurit-sdk-angular](https://github.com/featurit/featurit-sdk-angular) - [FeaturIT](https://featurit.com/) 功能标志管理平台的 JavaScript 客户端的 Angular 封装。
 - [@rollgate/sdk-angular](https://github.com/rollgate/sdks/tree/main/packages/sdk-angular) - 用于 [Rollgate](https://rollgate.io) 的 Angular SDK，这是一个支持定时发布和渐进式发布的功能标志平台。
 - [flagtide](https://github.com/adiyy2001/flagtide) - 一个自托管的功能标志服务，基于 Quarkus 后端构建，通过 WebSockets 向 Angular SDK 推送实时更新，以实现服务器一致的本地评估。
 - [@configcat-labs/feature-flags-in-angular-sample-app](https://github.com/configcat-labs/feature-flags-in-angular-sample-app) - 使用 ConfigCat 的示例应用。
@@ -2109,6 +2107,8 @@ pageClass: container-page container-columns
 - [@openfeature/go-feature-flag-web-provider](https://www.npmjs.com/package/@openfeature/go-feature-flag-web-provider) - [GO Feature Flag](https://gofeatureflag.org/) 提供程序允许你通过 `@openfeature/web-sdk` [连接](https://gofeatureflag.org/docs/sdk/client_providers/openfeature_angular) 到你的 GO Feature Flag 实例。
 - [Flagsmith](https://www.flagsmith.com/) - 通过功能标志管理，更快交付并控制发布。
 - [@statsig/angular-bindings](https://www.npmjs.com/package/@statsig/angular-bindings) - [Statsig](https://www.statsig.com/) Angular 绑定包提供了一个 `StatsigService`，可注入到你的组件中。更多详情请参阅 [Statsig 文档](https://docs.statsig.com/client/javascript-sdk/Angular/)。
+- [@configcat/js-sdk](https://github.com/configcat/js-sdk) - ConfigCat 的 JavaScript SDK 为你的应用提供了对 [ConfigCat](https://configcat.com/) 的简单集成。
+- [featurit-sdk-angular](https://github.com/featurit/featurit-sdk-angular) - [FeaturIT](https://featurit.com/) 功能标志管理平台的 JavaScript 客户端的 Angular 封装。
 :::
 
 ::: masonry
@@ -2181,8 +2181,6 @@ pageClass: container-page container-columns
 - [ngx-diff](https://github.com/rars/ngx-diff) - 用于显示文本差异的 Angular 组件库。
 - [ooxml](https://github.com/ChristopherVR/ooxml) - 一个客户端 TypeScript 库和 Angular 编辑器，可完全在浏览器中打开、编辑、验证和保存 Office 及有限的 Visio 文档。
 - [ngx-json-treeview](https://github.com/MichaelDoyle/ngx-json-treeview) - 一个可折叠的 Angular JSON 树视图。
-- [ngx-omniview](https://github.com/binapani-edu/ngx-omniview) - 一个 Angular 一体化内容查看器，仅使用单个组件即可无缝显示原始字符串输入，如纯文本、HTML、Markdown、LaTeX、MathJax、JSON 等。
-- [ngx-voyage](https://github.com/mschn/ngx-voyage) - 适用于 Angular 和 PrimeNG 的文件资源管理器。
 - [ngx-gist](https://github.com/ProAngular/ngx-gist) - 一个 Angular Material 和 highlightjs 样式的显示框，用于 GitHub gist 和本地代码片段。
 - [ngx-json-schema-viewer](https://github.com/jy95/ngx-json-schema-viewer) - Angular 中的 JSON Schema 查看器。
 - [ngx-serial-console](https://github.com/binuud/ngx-serial-console) - 用于监控串行设备输出的 Angular 组件和服务。
@@ -2191,6 +2189,8 @@ pageClass: container-page container-columns
 - [ngx-file-peek](https://github.com/valtonngara/ngx-file-peek) - 一个 Angular 独立组件库，可从任何 URL 或存储源将真实文件内容渲染为缩略图。
 - [file-preview-viewer](https://github.com/patelsumit5192/file-preview-viewer) - 适用于 Web、React、Angular 和 Vue 的通用客户端文件预览库。
 - [ngx-json-diff-viewer](https://www.npmjs.com/package/ngx-json-diff-viewer) - Angular 组件，用于直观显示两个 JSON 对象之间的差异。
+- [ngx-omniview](https://github.com/binapani-edu/ngx-omniview) - 一个 Angular 一体化内容查看器，仅使用单个组件即可无缝显示原始字符串输入，如纯文本、HTML、Markdown、LaTeX、MathJax、JSON 等。
+- [ngx-voyage](https://github.com/mschn/ngx-voyage) - 适用于 Angular 和 PrimeNG 的文件资源管理器。
 :::
 
 ::: masonry
@@ -2227,10 +2227,10 @@ pageClass: container-page container-columns
 - [ngx-transforms](https://github.com/mofirojean/ngx-transforms) - 90+ 个独立、可摇树优化的管道，用于字符串、数字、日期、数组、对象等。
 - [ng-dompurify](https://github.com/taiga-family/ng-dompurify) - 使用 [DOMPurify](https://github.com/cure53/DOMPurify) 的 Angular 净化器/管道，支持完整配置。
 - [memoize-pipe](https://github.com/ngx-rock/memoize-pipe) - 用于在 Angular 模板中记忆化计算的通用管道。
-- [ngx-smart-pipes](https://github.com/Kavshree/-bjkavyashree-ngx-smart-pipes) - 一个轻量级、可摇树优化的独立 Angular 管道集合，专为实际使用场景设计。
 - [ngx-dynamic-search](https://github.com/mustafaer/ngx-dynamic-search) - 专为复杂嵌套对象和数组的动态深度搜索过滤而设计的 Angular 管道。
 - [ngx-name-capitalize](https://github.com/gabo2151/ngx-name-capitalize) - 用于名称大写化的 Angular 管道，可格式化复合姓氏、语言助词、连字符名称、撇号和 Unicode 字符。
 - [@unirate/angular](https://github.com/UniRate-API/angular-unirate) - 使用 UniRate API 的 Angular 16+ 汇率管道和服务。
+- [ngx-smart-pipes](https://github.com/Kavshree/-bjkavyashree-ngx-smart-pipes) - 一个轻量级、可摇树优化的独立 Angular 管道集合，专为实际使用场景设计。
 :::
 
 ::: masonry

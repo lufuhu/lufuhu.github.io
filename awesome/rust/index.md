@@ -25,13 +25,11 @@ pageClass: container-page container-columns
 - [glzr-io/glazewm](https://github.com/glzr-io/glazewm) - 一个受 i3wm 启发的 Windows 平铺窗口管理器，支持 YAML 配置、多显示器支持和键盘驱动命令
 - [Rio](https://github.com/raphamorim/rio) - 由 WebGPU 驱动的硬件加速 GPU 终端模拟器，专注于在桌面和浏览器中运行。
 - [cloudflare/boringtun](https://github.com/cloudflare/boringtun) - 一个用户空间 WireGuard VPN 实现
-- [shuttle](https://github.com/shuttle-hq/shuttle) - 无服务器平台。
 - [mayocream/koharu](https://github.com/mayocream/koharu) - 一个基于 ML 的漫画翻译器，具有自动气泡检测、OCR、修复和 LLM 翻译功能，使用 Candle 和 Tauri 构建
 - [innernet](https://github.com/tonarino/innernet) - 一个底层使用 Wireguard 的覆盖或私有网状网络
 - [mirrord](https://github.com/metalbear-co/mirrord) - 连接你的本地进程和云环境，并在云环境中运行本地代码
 - [Ryot](https://github.com/ignisda/ryot) - 自托管应用，用于跟踪媒体消费、健身等。
 - [rx](https://github.com/cloudhead/rx) - 受 Vi 启发的现代像素艺术编辑器。
-- [WinterJS](https://github.com/wasmerio/winterjs) - 一个基于 SpiderMonkey 和 Axum 构建的安全 JavaScript 运行时
 - [defguard](https://github.com/defguard/defguard) - 企业级开源 SSO 和 WireGuard VPN，支持真正的 2FA/MFA
 - [habitat](https://github.com/habitat-sh/habitat) - 一个由 Chef 创建的工具，用于构建、部署和管理应用。
 - [GCWing/BitFun](https://github.com/GCWing/BitFun) - 一个跨平台的桌面 AI 代理，具有 Rust 运行时，可在真实仓库中工作，并能驱动浏览器、终端和桌面应用
@@ -56,9 +54,7 @@ pageClass: container-page container-columns
 - [Tura-AI/tura](https://github.com/Tura-AI/tura) - 用于终端、桌面 GUI 和命令行工作流的本地编码代理，具有持久任务状态和基于证据的验证。
 - [unxsist/jet-pilot](https://github.com/unxsist/jet-pilot) - 使用 Tauri 构建的开源 Kubernetes 桌面客户端，提供多集群视图、资源图、结构化日志以及内置的 kubectl 终端
 - [Saga Reader](https://github.com/sopaco/saga-reader) - 由 AI 驱动的极速且极轻量的互联网阅读器。支持获取搜索引擎信息和 RSS。
-- [Mega](https://github.com/web3infra-foundation/mega) - 一个支持 Git 的 monorepo 和单体代码库管理系统，同时也是 Google Piper 的非官方开源实现。
 - [arimxyer/models](https://github.com/arimxyer/models) - 一个用于浏览 AI 模型、基准测试和编码代理的 TUI
-- [kytan](https://github.com/changlan/kytan) - 高性能点对点 VPN
 - [UpVPN](https://github.com/upvpn/upvpn-app) - 基于 Tauri 构建的 WireGuard VPN 客户端，支持 macOS、Linux 和 Windows。
 - [vproxy](https://github.com/0x676e67/vproxy) - 高性能 HTTP/HTTPS/SOCKS5 代理服务器。
 - [provrb/OBDium](https://github.com/provrb/obdium) - 基于 Tauri 的跨平台车辆诊断应用。通过 ELM327 适配器连接车辆，读取故障码、实时 OBD-II 数据、I/M 就绪测试等。
@@ -87,8 +83,12 @@ pageClass: container-page container-columns
 - [HaseebKhalid1507/SynapsCLI](https://github.com/HaseebKhalid1507/SynapsCLI) - 一个终端原生的 AI 代理运行时，具备 ratatui TUI、并行子代理、MCP 服务器以及支持任意语言的插件。
 - [Arti](https://gitlab.torproject.org/tpo/core/arti) - Tor 的一个实现。（目前，它还是一个不太完整的客户端。但敬请期待！）
 - [hickory-dns](https://crates.io/crates/hickory-dns) - 一个 DNS 服务器
+- [kytan](https://github.com/changlan/kytan) - 高性能点对点 VPN
 - [MaidSafe](https://github.com/maidsafe) - 一个去中心化平台。
+- [Mega](https://github.com/web3infra-foundation/mega) - 一个支持 Git 的 monorepo 和单体代码库管理系统，同时也是 Google Piper 的非官方开源实现。
 - [Pijul](https://pijul.org) - 基于补丁的分布式版本控制系统。
+- [shuttle](https://github.com/shuttle-hq/shuttle) - 无服务器平台。
+- [WinterJS](https://github.com/wasmerio/winterjs) - 一个基于 SpiderMonkey 和 Axum 构建的安全 JavaScript 运行时
 :::
 
 ::: masonry
@@ -174,7 +174,6 @@ pageClass: container-page container-columns
 - [Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy) - 纯 Rust 实现的 WebGPU 推理引擎，提供 OpenAI 兼容 API 并原生支持 GGUF。
 - [autumnai/leaf](https://github.com/autumnai/leaf) - 开放机器智能框架。已废弃项目。最新分支为 [juice](https://github.com/fff-rs/juice)。
 - [LaurentMazare/tch-rs](https://github.com/LaurentMazare/tch-rs) - PyTorch 的绑定。
-- [tensorflow/rust](https://github.com/tensorflow/rust) - TensorFlow 的绑定。
 - [rust-ml/linfa](https://github.com/rust-ml/linfa) - 机器学习框架。
 - [openai/harmony](https://github.com/openai/harmony) - 用于 gpt-oss 的 harmony 响应格式渲染器。
 - [guillaume-be/rust-bert](https://github.com/guillaume-be/rust-bert) - 即用型 NLP 流水线和语言模型
@@ -204,7 +203,6 @@ pageClass: container-page container-columns
 - [blackportal-ai/nebula](https://github.com/blackportal-ai/nebula) - 机器学习数据集和模型的包管理器。 ![build](https://img.shields.io/github/actions/workflow/status/blackportal-ai/nebula/core.yml?branch=master)
 - [tenequm/pond](https://github.com/tenequm/pond) - 跨十二种编码代理客户端的 AI 代理会话无损存储与搜索，基于 Lance 构建于本地目录或 S3 存储桶之上，通过 CLI、HTTP、MCP 和只读 SQL 提供 BM25 和可选向量检索。
 - [ramsyana/RustTensor](https://github.com/ramsyana/RustTensor) - 一个以学习为导向的高性能张量计算库，使用 Rust 从零构建，支持自动微分和 CPU/CUDA 后端。
-- [m-decoster/RsGenetic](https://github.com/m-decoster/RsGenetic) - 遗传算法库。处于维护模式。
 - [Gilfeather/furnace](https://github.com/Gilfeather/furnace) - 基于 Burn 构建的纯 Rust ONNX 模型推理服务器
 - [Mottl/lightgb3-rs](https://github.com/Mottl/lightgbm3-rs) - LightGBM 的绑定。
 - [Mattbusel/tokio-prompt-orchestrator](https://github.com/Mattbusel/tokio-prompt-orchestrator) - 用于服务 LLM 请求的 Tokio 管道，在 Anthropic、OpenAI、llama.cpp 或 vLLM 前提供去重、熔断、重试、速率限制和死信队列。
@@ -214,7 +212,9 @@ pageClass: container-page container-columns
 - [bigduu/Bamboo-agent](https://github.com/bigduu/Bamboo-agent) - 本地优先的 AI 智能体框架和运行时——持久内存、内置工具、技能、MCP、子智能体、工作流和计划，统一通过 HTTP + WebSocket API 提供。可作为 crate 嵌入，也可作为服务器运行。
 - [ave-sergeev/tictonix](https://github.com/Ave-Sergeev/Tictonix) - 一个提供将令牌转换为嵌入向量以及编码其位置能力的库。
 - [sipemu/anofox-regression](https://github.com/sipemu/anofox-regression) - 统计回归模型（OLS、Elastic Net、GLM、Quantile 和 Isotonic），提供类似 R 的推断（p 值、置信区间和预测区间），并支持 Wasm。
+- [m-decoster/RsGenetic](https://github.com/m-decoster/RsGenetic) - 遗传算法库。处于维护模式。
 - [gemini-client-api](https://crates.io/crates/gemini-client-api) - 用于调用 Google Gemini API 的库。自动上下文管理、模式生成、函数调用等。
+- [tensorflow/rust](https://github.com/tensorflow/rust) - TensorFlow 的绑定。
 :::
 
 ::: masonry
@@ -267,7 +267,6 @@ pageClass: container-page container-columns
 - [wrestic](https://github.com/alvaro17f/wrestic) - 一个 restic 的封装。
 - [Eoin-McMahon/Blindfold](https://github.com/Eoin-McMahon/Blindfold) - 一款简单易用的 CLI 工具，用于快速生成 `.gitignore` 文件。
 - [tareqmy/gitwig](https://github.com/tareqmy/gitwig) - 一个可用鼠标操作的 Git TUI 和多仓库仪表盘。
-- [Water-Run/treepp](https://github.com/Water-Run/treepp) - 一个基于 Rust 的原生 Windows `tree` 替代品，在成功运行时具有差异级别的输入/输出兼容性，并包含关键排除和 `.gitignore` 支持等更多功能，性能提升数倍。
 - [dcapal](https://github.com/dcapal/dcapal) - DcaPal 是一个免费、无需注册的在线工具，通过美元成本平均投资帮助您保持投资组合平衡。
 - [Thoth](https://github.com/anitnilay20/thoth) - 一款高性能、功能丰富的桌面应用，用于查看和浏览 JSON 与 NDJSON 文件，支持基于 WASM 的插件。
 - [MoonProxyHQ/moonproxy-desktop](https://github.com/MoonProxyHQ/moonproxy-desktop) - FRP（frpc）的跨平台 GUI 桌面客户端，让非技术用户一键将本地服务暴露到公共互联网。
@@ -277,6 +276,7 @@ pageClass: container-page container-columns
 - [fosk/emplace](https://codeberg.org/fosk/emplace) - 在多台机器上同步已安装的软件包
 - [sundegan/JsonStudio](https://github.com/sundegan/JsonStudio) - 使用 Rust 和 Tauri 构建的本地优先桌面 JSON 工作区，用于格式化、编辑、比较、转换、验证和日志提取。
 - [vamolessa/verco](https://git.sr.ht/~lessa/verco) - 一个专注于键盘快捷键的简单 Git/Hg TUI 客户端。
+- [Water-Run/treepp](https://github.com/Water-Run/treepp) - 一个基于 Rust 的原生 Windows `tree` 替代品，在成功运行时具有差异级别的输入/输出兼容性，并包含关键排除和 `.gitignore` 支持等更多功能，性能提升数倍。
 :::
 
 ::: masonry
@@ -287,7 +287,6 @@ pageClass: container-page container-columns
 - [iced-rs/iced](https://github.com/iced-rs/iced) - 一个跨平台 GUI 库，注重简洁性和类型安全，灵感来自 Elm。
 - [emilk/egui](https://github.com/emilk/egui) - 简单、快速且高度可移植的即时模式 GUI 库。egui 可在 Web、原生环境以及你喜欢的游戏引擎中运行。
 - [slint-ui/slint](https://github.com/slint-ui/slint) - [slint](https://crates.io/crates/slint) - [Slint](https://slint.dev/) 是一个用于高效开发嵌入式设备和桌面应用程序流畅图形用户界面的工具包。
-- [longbridge/gpui-component](https://github.com/longbridge/gpui-component) - 用于使用 GPUI 构建出色桌面应用的 UI 组件。
 - [Nuklear](https://github.com/Immediate-Mode-UI/Nuklear)
 - [libui](https://github.com/andlabs/libui)
 - [makepad/makepad](https://github.com/makepad/makepad) - Makepad 是一个创意软件开发平台，可编译为 wasm/webGL、osx/metal、windows/dx11、linux/opengl。
@@ -327,6 +326,7 @@ pageClass: container-page container-columns
 - [Flutter](https://flutter.dev/)
 - [GTK+](https://www.gtk.org/)
 - [IUP](http://webserver2.tecgraf.puc-rio.br/iup/)
+- [longbridge/gpui-component](https://github.com/longbridge/gpui-component) - 用于使用 GPUI 构建出色桌面应用的 UI 组件。
 - [Qt](https://doc.qt.io)
 - [rust-qt](https://github.com/rust-qt) - Rust 的 Qt 绑定
 - [Sciter](https://sciter.com/)
@@ -409,11 +409,11 @@ pageClass: container-page container-columns
 - [enroute-sh/enroute](https://github.com/enroute-sh/enroute) - 基于对象存储的可编程 git 基础设施
 - [reflex-search/reflex](https://github.com/reflex-search/reflex) - 面向 AI 编码代理的本地优先全文代码搜索引擎。基于三元组索引，查询时间低于 100ms，支持 MCP 服务器模式，通过 tree-sitter 支持 18 种语言
 - [git-time-machine](https://github.com/dinakars777/git-time-machine) - 用于撤销 git 错误的可视化 git reflog TUI
-- [firelock-ai/kin](https://github.com/firelock-ai/kin) - 一个面向人类和 AI 代理的图原生代码仓库。Kin 帮助你和你的 AI 代理在做出更改之前了解代码更改可能影响的内容。
 - [FerrLabs/FerrFlow](https://github.com/FerrLabs/FerrFlow) - 由 Conventional Commits 驱动的语义化版本、变更日志和标签发布，支持 monorepo 和 16 种版本文件格式
 - [FerrLabs/LFSX](https://github.com/FerrLabs/LFSX) - 自托管 Git LFS 服务器，跨仓库去重对象，压缩并可选加密静态数据，支持文件锁定，并将权限委托给 GitHub、GitLab、Gitea 或 Forgejo
 - [clippy](https://crates.io/crates/clippy) - Rust 代码检查
 - [delta](https://crates.io/crates/git-delta) - 用于 git 和 diff 输出的语法高亮器
+- [firelock-ai/kin](https://github.com/firelock-ai/kin) - 一个面向人类和 AI 代理的图原生代码仓库。Kin 帮助你和你的 AI 代理在做出更改之前了解代码更改可能影响的内容。
 - [VT Code](https://crates.io/crates/vtcode) - 终端编码代理，将现代 TUI 与基于 tree-sitter 和 ast-grep 的深度语义代码理解相结合。
 :::
 
@@ -585,7 +585,6 @@ pageClass: container-page container-columns
 - [mmstick/tv-renamer](https://github.com/mmstick/tv-renamer) - 一个电视剧集重命名应用，带有可选的 GTK3 前端。
 - [ynqa/logu](https://github.com/ynqa/logu) - 从（流式）非结构化日志消息中提取模式
 - [bolivian-peru/os-moda](https://github.com/bolivian-peru/os-moda) - NixOS 发行版，其中 AI 代理通过 91 个类型化 MCP 工具拥有 root 权限。9 个 Rust 守护进程（系统桥接、带自动回滚的原子 SafeSwitch 部署、哈希链审计账本、AES-256-GCM 加密钱包、Noise_XX + ML-KEM-768 P2P 网格、本地 STT/TTS、MCP 服务器生命周期、系统学习、域名白名单出口代理）通过 Unix 套接字通信。
-- [mmstick/concurr](https://github.com/mmstick/concurr) - 具有客户端-服务器架构的 GNU Parallel 替代品
 - [buster/rrun](https://github.com/buster/rrun) - Linux 命令启动器，类似于 gmrun
 - [LambdaBytes/sping](https://github.com/LambdaBytes/sping) - 跨平台 ICMP/TCP 连通性诊断，支持网络上下文、多目标监控和结构化 JSON 输出。
 - [mxseev/logram](https://github.com/mxseev/logram) - 将日志文件的更新推送到 Telegram
@@ -604,6 +603,7 @@ pageClass: container-page container-columns
 - [MenkeTechnologies/fusevm](https://crates.io/crates/fusevm) - 一个多语言虚拟机与 JIT
 - [MenkeTechnologies/temprs](https://crates.io/crates/temprs) - 一个带栈机制的临时文件管理器
 - [MenkeTechnologies/zshrs](https://crates.io/crates/zshrs) - 一个带 JIT 的 zsh 超集 UNIX shell
+- [mmstick/concurr](https://github.com/mmstick/concurr) - 具有客户端-服务器架构的 GNU Parallel 替代品
 :::
 
 ::: masonry
@@ -805,7 +805,6 @@ pageClass: container-page container-columns
 - [rust-lang/futures-rs](https://github.com/rust-lang/futures-rs) - 零成本 futures
 - [Xudong-Huang/may](https://github.com/Xudong-Huang/may) - 栈式协程库
 - [tqwewe/kameo](https://github.com/tqwewe/kameo) - 基于 Tokio 构建的容错异步 Actor。
-- [dagrs](https://github.com/dagrs-dev/dagrs) - 高性能异步任务编程框架，遵循基于流编程（Flow based Programming）的概念。
 - [zonyitoo/coio-rs](https://github.com/zonyitoo/coio-rs) - 一个带有工作窃取调度器的协程 IO 库
 - [dpc/mioco](https://github.com/dpc/mioco) - 可扩展、基于协程的异步 IO 处理库
 - [TeaEntityLab/fpRust](https://github.com/TeaEntityLab/fpRust) - 为 Rust 提供 Monad/MonadIO、Handler、Coroutine/doNotation 等函数式编程特性
@@ -813,6 +812,7 @@ pageClass: container-page container-columns
 - [t3hmrman/async-dropper](https://github.com/t3hmrman/async-dropper) - `AsyncDrop` 的实现
 - [igumnoff/gabriel2](https://github.com/igumnoff/gabriel2) - Gabriel2：基于 Tokio 的 actor 模型库。
 - [async-std](https://async.rs/) - Rust 标准库的异步版本
+- [dagrs](https://github.com/dagrs-dev/dagrs) - 高性能异步任务编程框架，遵循基于流编程（Flow based Programming）的概念。
 :::
 
 ::: masonry
@@ -892,7 +892,6 @@ pageClass: container-page container-columns
 - [datahaven-xyz/datahaven](https://github.com/datahaven-xyz/datahaven) - 由EigenLayer保障安全的AI优先去中心化存储。
 - [Sui](https://github.com/MystenLabs/sui) - 下一代智能合约平台，具有高吞吐量、低延迟，以及由 Move 编程语言驱动的面向资产的编程模型。
 - [reth](https://github.com/paradigmxyz/reth) - 模块化、贡献者友好且极速的以太坊协议实现。
-- [zcash](https://github.com/zcash/zcash) - Zcash 是“Zerocash”协议的一种实现。
 - [Anchor](https://github.com/solana-foundation/anchor) - Anchor 是用于构建安全 Solana 程序（智能合约）的领先开发框架。
 - [Grin](https://github.com/mimblewimble/grin/) - MimbleWimble 协议的演进
 - [Lighthouse](https://github.com/sigp/lighthouse) - 以太坊共识层（CL）客户端
@@ -922,8 +921,6 @@ pageClass: container-page container-columns
 - [etk](https://github.com/quilt/etk) - etk是一套用于编写、读取和分析EVM字节码的工具。
 - [ChainX](https://github.com/chainx-org/ChainX) - Polkadot 上完全去中心化的跨链加密资产管理。
 - [svm-rs](https://github.com/alloy-rs/svm-rs) - Solidity 编译器版本管理器。
-- [equilibriumco/beerus](https://github.com/equilibriumco/beerus) - Beerus 是一个无需信任的 StarkNet 轻客户端，⚡极速⚡
-- [interBTC](https://github.com/interlay/interbtc) - 无需信任且完全去中心化的比特币到 Polkadot 和 Kusama 的桥接。
 - [opensea-rs](https://github.com/gakonst/opensea-rs) - Opensea API 和合约的绑定与 CLI。
 - [dusk-network/rusk](https://github.com/dusk-network/rusk) - Dusk的参考实现，一个面向现实世界资产（RWA）和合规金融应用的、注重隐私的可扩展FMI。
 - [ethaddrgen](https://github.com/Limeth/ethaddrgen) - 自定义以太坊 vanity 地址生成器
@@ -935,6 +932,9 @@ pageClass: container-page container-columns
 - [infincia/bip39-rs](https://github.com/infincia/bip39-rs) - BIP39 的实现。
 - [HyperSync](https://github.com/enviodev/hypersync-client-rust) - Envio 的 HyperSync 客户端，一种区块链数据 API，返回过滤后的区块、交易和日志，作为 JSON-RPC 的替代方案。
 - [hdwallet](https://github.com/jjyr/hdwallet) - BIP-32 HD 钱包相关的密钥派生工具。
+- [equilibriumco/beerus](https://github.com/equilibriumco/beerus) - Beerus 是一个无需信任的 StarkNet 轻客户端，⚡极速⚡
+- [interBTC](https://github.com/interlay/interbtc) - 无需信任且完全去中心化的比特币到 Polkadot 和 Kusama 的桥接。
+- [zcash](https://github.com/zcash/zcash) - Zcash 是“Zerocash”协议的一种实现。
 :::
 
 ::: masonry
@@ -1107,7 +1107,6 @@ pageClass: container-page container-columns
 - [c410-f3r/wtx](https://github.com/c410-f3r/wtx) - 低级和高级 HTTP/2 服务器
 - [c410-f3r/wtx](https://github.com/c410-f3r/wtx) - 支持加密的客户端与服务器。
 - [trillium](https://github.com/trillium-rs/trillium) - 一个用于使用异步 Rust 构建互联网应用的可组合工具包。
-- [rookie](https://github.com/thewh1teagle/rookie) - 从任何平台上的任何浏览器加载 Cookie。![crates.io](https://img.shields.io/crates/v/rookie.svg)
 - [grego/blades](https://github.com/grego/blades) - 极快且极其简单的静态站点生成器。
 - [rerun-io/ewebsock](https://github.com/rerun-io/ewebsock) - 一个适用于 Rust 的简单 WebSocket 库，可编译为原生和 Web（WASM）。支持通过异步友好的 API 发送和接收文本/二进制消息。
 - [GildedHonour/frank_jwt](https://github.com/GildedHonour/frank_jwt) - JSON Web Token 实现。
@@ -1135,6 +1134,7 @@ pageClass: container-page container-columns
 - [branca](https://crates.io/crates/branca) - Branca 的实现，用于认证和加密的 API 令牌。
 - [pwoolcoc/soup](https://gitlab.com/pwoolcoc/soup) - 类似于 Python 的 BeautifulSoup 的库，旨在快速轻松地操作和查询 HTML 文档。
 - [pyrossh/rust-embed](https://git.sr.ht/~pyrossh/rust-embed) - 将静态资源嵌入 Rust 二进制的宏。
+- [rookie](https://github.com/thewh1teagle/rookie) - 从任何平台上的任何浏览器加载 Cookie。![crates.io](https://img.shields.io/crates/v/rookie.svg)
 - [tbot](https://gitlab.com/SnejUgal/tbot) - 轻松制作酷炫的 Telegram 机器人。
 - [WebSocket](https://datatracker.ietf.org/doc/rfc6455/)
 :::
@@ -1297,12 +1297,12 @@ pageClass: container-page container-columns
 - [drrb/java-rust-example](https://github.com/drrb/java-rust-example) - 从 Java 中使用 Rust
 - [gtk-rs/gir](https://github.com/gtk-rs/gir) - 用于从基于 GObject 的 C 库生成安全 Rust 绑定的代码生成器。
 - [anima-engine/mrusty](https://github.com/anima-engine/mrusty) - mruby 的安全 Rust 绑定
-- [Sean1708/rusty-cheddar](https://github.com/Sean1708/rusty-cheddar) - 从 Rust 源文件生成 C 头文件
 - [jcmoyer/rust-lua53](https://github.com/jcmoyer/rust-lua53) - Rust 的 Lua 5.3 绑定
 - [lilyball/rust-lua](https://github.com/lilyball/rust-lua) - Lua 5.1 的安全 Rust 绑定
 - [bennettanderson/rjni](https://github.com/benanders/rjni) - 从 Rust 中使用 Java
 - [tickbh/td_rlua](https://github.com/tickbh/td_rlua) - Rust 的零成本高层 lua 5.3 包装器
 - [trevyn/librclone](https://github.com/trevyn/librclone) - librclone C 库的 Rust 绑定。
+- [Sean1708/rusty-cheddar](https://github.com/Sean1708/rusty-cheddar) - 从 Rust 源文件生成 C 头文件
 - [rust-cpp](https://crates.io/crates/cpp) - 直接在 Rust 中嵌入 C++ 代码。
 - [j4rs](https://crates.io/crates/j4rs) - 从 Rust 中使用 Java
 - [jni](https://crates.io/crates/jni) - 从 Java 中使用 Rust
@@ -1343,7 +1343,6 @@ pageClass: container-page container-columns
 - [0xdea/haruspex](https://github.com/0xdea/haruspex) - 漏洞研究助手，从 IDA Hex-Rays 反编译器中提取伪代码。
 - [entropic-security/xgadget](https://github.com/entropic-security/xgadget) - 快速、并行、跨变体的 ROP/JOP 小工具搜索。
 - [0xdea/augur](https://github.com/0xdea/augur) - 逆向工程助手，从二进制文件中提取字符串和相关伪代码。
-- [santhreal/keyhog](https://github.com/santhreal/keyhog) - 检测源代码树、Git 历史、归档和远程源中的泄露凭据和 API 密钥，并实时验证发现的秘密。
 - [rbenaley/Vauban](https://github.com/rbenaley/Vauban) - 用于 SSH、RDP、工业协议和 AI 代理工具调用的特权访问堡垒机。
 - [sherlock](https://github.com/jonaylor89/sherlock-rs) - 通过用户名在社交网络中搜索社交媒体账户。
 - [getprovenant/provenant](https://github.com/getprovenant/provenant) - 快速许可证、版权、包和 SBOM 扫描器，输出 CycloneDX 和 SPDX，包含完整的封闭依赖清单；支持静态和离线扫描
@@ -1352,6 +1351,7 @@ pageClass: container-page container-columns
 - [cargo-crev](https://crates.io/crates/cargo-crev) - 面向 cargo 包管理器的密码学可验证代码审查系统
 - [cargo-deny](https://crates.io/crates/cargo-deny) - Cargo 插件，帮助你管理大型依赖图。
 - [reaction](https://framagit.org/ppom/reaction) - 扫描日志并采取行动：fail2ban 的替代方案
+- [santhreal/keyhog](https://github.com/santhreal/keyhog) - 检测源代码树、Git 历史、归档和远程源中的泄露凭据和 API 密钥，并实时验证发现的秘密。
 :::
 
 ::: masonry
@@ -1383,7 +1383,6 @@ pageClass: container-page container-columns
 - [defguard/wireguard-rs](https://github.com/DefGuard/wireguard-rs) - 一个跨平台库，提供统一的高级 API，用于通过原生操作系统内核和用户空间 WireGuard 协议实现来管理 WireGuard 接口
 - [remoc-rs/remoc](https://github.com/remoc-rs/remoc) - Remoc 提供类似于 Tokio 的通道（broadcast、mpsc、oneshot、watch），并支持通过任何远程传输进行 trait 调用。
 - [Covertness/coap-rs](https://github.com/Covertness/coap-rs) - 一个 [受限应用协议（CoAP）](https://datatracker.ietf.org/doc/html/rfc7252) 库。
-- [b23r0/rust-raknet](https://github.com/b23r0/rust-raknet) - RakNet 协议实现
 - [restsend/rsipstack](https://github.com/restsend/rsipstack) - 符合 RFC 3261 的 SIP 协议栈
 - [candrew/netsim](https://github.com/canndrew/netsim) - 用于网络模拟和测试的库
 - [mattnenterprise/rust-ftp](https://github.com/mattnenterprise/rust-ftp) - 一个 [FTP](https://en.wikipedia.org/wiki/File_Transfer_Protocol) 客户端
@@ -1397,6 +1396,7 @@ pageClass: container-page container-columns
 - [kweonminsung/bind9_rndc_rust](https://github.com/kweonminsung/bind9_rndc_rust) - 用于 Rust 的 BIND9 RNDC 协议实现
 - [deboa](https://crates.io/crates/deboa) - 基于 hyper 的友好 HTTP 客户端，带有多个附加功能、序列化格式和宏。[![Crates.io](https://img.shields.io/crates/v/deboa)]
 - [neachdainn/nng-rs](https://gitlab.com/neachdainn/nng-rs) - [Nng（nanomsg v2）](https://nng.nanomsg.org/index.html) 绑定
+- [b23r0/rust-raknet](https://github.com/b23r0/rust-raknet) - RakNet 协议实现
 - [Thrussh](https://pijul.org/thrussh) - 一个基于 [libsodium](https://doc.libsodium.org/) 的 SSH 库
 :::
 
@@ -1450,11 +1450,11 @@ pageClass: container-page container-columns
 - [gl-rs](https://github.com/rust-windowing/gl-rs) - 一个 OpenGL 函数指针加载器
 - [PistonDevelopers/glfw-rs](https://github.com/PistonDevelopers/glfw-rs) - GLFW3 绑定和惯用包装器
 - [gastongouron/ironpress](https://github.com/gastongouron/ironpress) - 纯 Rust 实现的 HTML/CSS/Markdown 转 PDF 转换器，内置布局引擎，无需浏览器或系统依赖。
-- [rustybuzz](https://github.com/harfbuzz/rustybuzz) - 一个增量式 harfbuzz 移植
 - [redox-os/rusttype](https://github.com/redox-os/rusttype) - FreeType 等库的替代品
 - [kaj/rust-pdf](https://github.com/kaj/rust-pdf) - 用纯 Rust 生成 PDF 文件
 - [fullbleed-engine/fullbleed-official](https://github.com/fullbleed-engine/fullbleed-official) - 面向打印的 HTML/CSS 转 PDF 引擎，支持可复用模板、可变数据生成及 Python 绑定。
 - [bastibense/libharu_ng](https://github.com/bastibense/libharu_ng) - 从你的 Rust 应用轻松生成 PDF。
+- [rustybuzz](https://github.com/harfbuzz/rustybuzz) - 一个增量式 harfbuzz 移植
 - [glutin](https://crates.io/crates/glutin) - [GLFW](https://www.glfw.org/) 的替代品
 - [Vulkan](https://www.vulkan.org/)
 - [erupt](https://gitlab.com/Friz64/erupt)
@@ -1563,10 +1563,10 @@ pageClass: container-page container-columns
 
 ::: masonry
 ## MLOps
-- [TensorZero](https://github.com/tensorzero/tensorzero) - 面向 LLM 的数据与学习飞轮，统一推理、可观测性、优化和实验 ![TensorZero 构建状态](https://img.shields.io/github/check-runs/tensorzero/tensorzero/main)
 - [cocoindex](https://github.com/cocoindex-io/cocoindex) - 用于为 AI 代理构建新鲜上下文的 ETL 框架，支持增量处理。
 - [Uteke](https://github.com/codecoradev/uteke) - 面向 AI 代理的离线优先语义记忆引擎。单二进制、零依赖、原生 MCP。
 - [api7/aisix](https://github.com/api7/aisix) - 面向 LLM 和 AI 代理的开源 AI 网关：一个兼容 OpenAI 的 API，外加一个原生 Anthropic Messages API，位于 OpenAI、Anthropic、Gemini、Bedrock、Azure OpenAI 及其他兼容 OpenAI 的端点之前，并带有 MCP 和 A2A 网关、语义路由、护栏和语义缓存。
+- [TensorZero](https://github.com/tensorzero/tensorzero) - 面向 LLM 的数据与学习飞轮，统一推理、可观测性、优化和实验 ![TensorZero 构建状态](https://img.shields.io/github/check-runs/tensorzero/tensorzero/main)
 :::
 
 ::: masonry
@@ -1643,12 +1643,12 @@ pageClass: container-page container-columns
 - [stalwartlabs/mail-parser](https://github.com/stalwartlabs/mail-parser) - 一个快速且健壮的电子邮件解析库，支持完整 MIME
 - [stalwartlabs/mail-send](https://github.com/stalwartlabs/mail-send) - 支持 DKIM 的邮件构建器和 SMTP 客户端库
 - [staktrace/mailparse](https://github.com/staktrace/mailparse) - 一个用于解析真实世界电子邮件文件的库
-- [mailtutan/mailtutan](https://github.com/mailtutan/mailtutan) - 用于测试和开发环境的 SMTP 服务器。
 - [jdrouet/catapulte](https://github.com/jdrouet/catapulte) - 一个使用 [MRML](https://github.com/jdrouet/mrml) 模板发送电子邮件的微服务。
 - [jdrouet/jolimail](https://github.com/jdrouet/jolimail) - 一个用于构建 [MRML](https://github.com/jdrouet/mrml) 模板的 Web 应用。
 - [stalwartlabs/mail-auth](https://github.com/stalwartlabs/mail-auth) - DKIM、ARC、SPF 和 DMARC 消息认证库
 - [gsquire/sendgrid-rs](https://github.com/gsquire/sendgrid-rs) - SendGrid API 库
 - [duesee/imap-codec](https://github.com/duesee/imap-codec) - 可靠且完整的 IMAP 编解码器
+- [mailtutan/mailtutan](https://github.com/mailtutan/mailtutan) - 用于测试和开发环境的 SMTP 服务器。
 :::
 
 ::: masonry
@@ -1682,7 +1682,6 @@ pageClass: container-page container-columns
 - [SylphxAI/anymd](https://github.com/SylphxAI/anymd) - 将任何文件（PDF、DOCX、PPTX、XLSX、EPUB、HTML/URL、图片、音视频）转换为干净的 Markdown，供 AI 代理使用；提供 CLI 和 MCP 服务器。
 - [sstadick/hck](https://github.com/sstadick/hck) - 更快、功能更全的 `cut` 替代品
 - [micahkepe/jsongrep](https://github.com/micahkepe/jsongrep) - 一个快速搜索工具，支持 JSON、YAML、TOML 及其他序列化格式，具有直观的路径查询语法。
-- [ruplacer](https://github.com/your-tools/ruplacer) - 在源文件中查找并替换文本。
 - [vishaltelangre/ff](https://github.com/vishaltelangre/ff) - 按名称查找文件（ff）！
 - [brevity1swos/rgx](https://github.com/brevity1swos/rgx) - 终端正则表达式调试器，支持实时匹配、逐步调试、3 种引擎、代码生成和实时流过滤。
 - [whitfin/runiq](https://github.com/whitfin/runiq) - 一种从无序输入中过滤重复行的高效方法。
@@ -1693,6 +1692,7 @@ pageClass: container-page container-columns
 - [artob/readmer](https://github.com/artob/readmer) - Readmer 使用 Liquid 或 Jinja2 模板编写 `README.md` 文件。
 - [loki_text](https://github.com/roquess/loki_text) - 字符串操作库，支持模式搜索、文本转换以及多种字符串搜索算法（KMP、Boyer-Moore、Aho-Corasick 等）
 - [ripgrep](https://crates.io/crates/ripgrep) - 结合了 The Silver Searcher 的易用性与 grep 的原始速度
+- [ruplacer](https://github.com/your-tools/ruplacer) - 在源文件中查找并替换文本。
 - [sd](https://crates.io/crates/sd) - 直观的查找与替换 CLI。
 - [xsv](https://crates.io/crates/xsv) - 一个快速的 CSV 命令行工具（切片、索引、选择、搜索、采样等）
 :::
@@ -2061,7 +2061,6 @@ pageClass: container-page container-columns
 - [mitsuhiko/insta](https://github.com/mitsuhiko/insta) - 一个 Rust 快照测试库。
 - [rust-fuzz/afl.rs](https://github.com/rust-fuzz/afl.rs) - 一个 Rust 模糊测试器，使用 [AFL](https://lcamtuf.coredump.cx/afl/)
 - [asomers/mockall](https://github.com/asomers/mockall) - 一个强大的模拟对象库。
-- [synth](https://github.com/shuttle-hq/synth/) - 以声明方式生成数据库数据。
 - [cargo-mutants](https://github.com/sourcefrog/cargo-mutants) - 通过注入变异来发现测试不充分的代码，无需修改源代码。
 - [trust](https://github.com/japaric/trust) - 一个 Travis CI 和 AppVeyor 模板，用于在 5 种架构上测试你的 Rust crate，并为 Linux、macOS 和 Windows 发布二进制版本
 - [fake-rs](https://github.com/cksac/fake-rs) - 一个用于生成假数据的库
@@ -2093,6 +2092,7 @@ pageClass: container-page container-columns
 - [speculate](https://crates.io/crates/speculate) - 一个受 RSpec 启发的极简测试框架
 - [mockiato](https://crates.io/crates/mockiato) - 一个严格但友好的 Rust 2018 不稳定版模拟库
 - [mockito](https://crates.io/crates/mockito) - HTTP 模拟
+- [synth](https://github.com/shuttle-hq/synth/) - 以声明方式生成数据库数据。
 - [proptest](https://crates.io/crates/proptest) - 受 Python 的 [Hypothesis](https://hypothesis.works/) 框架启发的属性测试框架
 - [quickcheck](https://crates.io/crates/quickcheck) - [QuickCheck](https://wiki.haskell.org/Introduction_to_QuickCheck1) 的 Rust 实现
 :::

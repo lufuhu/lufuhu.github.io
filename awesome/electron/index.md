@@ -15,18 +15,18 @@ pageClass: container-page container-columns
 - [Etcher](https://github.com/resin-io/etcher) - 将操作系统镜像写入 SD 卡和 USB 驱动器。
 - [Netron](https://github.com/lutzroeder/netron) - 深度学习和机器学习模型可视化工具。
 - [Beekeeper Studio](https://github.com/beekeeper-studio/beekeeper-studio) - 跨平台 SQL 编辑器和数据库管理器。
-- [Notable](https://github.com/fabiospampinato/notable) - 基于 Markdown 的笔记记录。
+- [Notable](https://github.com/fabiospampinato/notable) - 基于 Markdown 的笔记。
 - [Wave Terminal](https://github.com/wavetermdev/waveterm) - 集成 AI 的开源终端。
 - [Kap](https://github.com/wulkano/kap) - 支持 GIF 的屏幕录制器。
 - [Nuclear](https://github.com/nukeop/nuclear) - 从免费源流式播放的音乐播放器。
 - [Mailspring](https://github.com/Foundry376/Mailspring) - 可扩展的电子邮件客户端。（Nylas Mail 的分支）
 - [Boostnote](https://github.com/BoostIO/Boostnote) - 面向开发者的 Markdown 笔记和代码片段应用。
-- [Signal Desktop](https://github.com/signalapp/Signal-Desktop) - Signal 移动应用的配套桌面应用。
+- [Signal Desktop](https://github.com/signalapp/Signal-Desktop) - Signal 移动应用的桌面伴侣应用。
 - [KeeWeb](https://github.com/keeweb/keeweb) - 非官方 KeePass 应用。
 - [Heroic Games Launcher](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher) - Epic 游戏启动器的替代品。
 - [Medis](https://github.com/luin/medis) - Redis 数据库管理。
 - [Light Table](https://github.com/LightTable/LightTable) - 即时反馈的代码编辑器。
-- [WebTorrent](https://github.com/feross/webtorrent-app) - 流媒体种子客户端。
+- [WebTorrent](https://github.com/feross/webtorrent-app) - 流式种子下载客户端。
 - [Stacer](https://github.com/oguzhaninan/Stacer) - Ubuntu 系统优化工具。
 - [Min](https://github.com/minbrowser/min) - 极简网页浏览器。
 - [Cerebro](https://github.com/KELiON/cerebro) - 带内联预览的启动器。
@@ -61,7 +61,7 @@ pageClass: container-page container-columns
 - [Graviton Editor](https://github.com/Graviton-Code-Editor/Graviton-App) - 跨平台代码编辑器。
 - [Wire](https://github.com/wireapp/wire-desktop) - 消息和通话应用。
 - [Buka](https://github.com/oguzhaninan/Buka) - 电子书管理。
-- [Tockler](https://github.com/MayGo/tockler) - 时间跟踪。
+- [Tockler](https://github.com/MayGo/tockler) - 记录你的时间。
 - [Gmail Desktop](https://github.com/timche/gmail-desktop) - 非官方 Gmail 应用。
 - [PikaTorrent](https://github.com/G-Ray/pikatorrent) - BitTorrent 客户端。
 - [linked](https://github.com/lostdesign/linked) - 每日日志。
@@ -96,7 +96,7 @@ pageClass: container-page container-columns
 
 ::: masonry
 ## 使用 Electron
-- [nativefier](https://github.com/jiahaog/nativefier) - 创建任何网站的应用。
+- [nativefier](https://github.com/jiahaog/nativefier) - 为任何网站创建应用。
 - [Reactotron](https://github.com/reactotron/reactotron) - 检查你的 React 和 React Native 应用。
 - [electron-pdf](https://github.com/fraserxu/electron-pdf) - 在命令行中从 URL、HTML 或 Markdown 文件生成 PDF。
 - [electron-mocha](https://github.com/jprichardson/electron-mocha) - 在 Electron 中运行 Mocha 测试。
@@ -111,7 +111,7 @@ pageClass: container-page container-columns
 - [angular-electron](https://github.com/maximegris/angular-electron) - 使用 Angular、Electron、TypeScript、SASS 和热重载快速启动。
 - [electron-boilerplate](https://github.com/szwacz/electron-boilerplate) - 综合性样板，甚至能生成安装程序——作者 [szwacz](https://github.com/szwacz)。
 - [vite-electron-builder](https://github.com/cawa-93/vite-electron-builder) - 基于 Vite 的 Electron 应用安全样板。支持 TypeScript + Vue/React/Angular/Svelte/Vanilla。
-- [secure-electron-template](https://github.com/reZach/secure-electron-template) - 基于 React、Redux、Webpack 和 i18next 的注重安全的样板。
+- [secure-electron-template](https://github.com/reZach/secure-electron-template) - 专注于安全性的样板，用于创建基于 React、Redux、Webpack 和 i18next 的应用。
 - [electron-boilerplate](https://github.com/sindresorhus/electron-boilerplate) - 用于快速创建应用的样板——作者 [sindresorhus](http://github.com/sindresorhus)。
 - [bozon](https://github.com/railsware/bozon) - 搭建、运行、测试并打包你的应用。
 - [generator-electron](https://github.com/sindresorhus/generator-electron) - 搭建应用样板。
@@ -120,7 +120,7 @@ pageClass: container-page container-columns
 ::: masonry
 ## 适用于 Electron
 - [RxDB](https://github.com/pubkey/rxdb) - 实时 NoSQL 数据库。
-- [got](https://github.com/sindresorhus/got) - 简化 HTTP 请求。
+- [got](https://github.com/sindresorhus/got) - 简化的 HTTP 请求。
 - [electron-builder](https://github.com/electron-userland/electron-builder) - 创建安装程序。
 - [NeDB](https://github.com/louischatriot/nedb) - 嵌入式持久化或内存数据库。
 - [electron-vite](https://github.com/alex8088/electron-vite) - 与 Vite 集成的快速易用构建工具。
@@ -128,16 +128,16 @@ pageClass: container-page container-columns
 - [electron-release-server](https://github.com/ArekSredzki/electron-release-server) - 自带前端和自动更新支持的自托管发布服务器。
 - [debugtron](https://github.com/pd4d10/debugtron) - 调试生产环境中的 Electron 应用。
 - [electron-context-menu](https://github.com/sindresorhus/electron-context-menu) - 可扩展的上下文菜单。
-- [electron-log](https://github.com/megahertz/electron-log) - 简单日志记录。
+- [electron-log](https://github.com/megahertz/electron-log) - 简单的日志记录。
 - [electron-util](https://github.com/sindresorhus/electron-util) - 用于开发应用和模块的实用工具。
 - [electron-devtools-installer](https://github.com/GPMDP/electron-devtools-installer) - 从 Chrome 网上应用店安装 DevTools 扩展。
 - [electron-dl](https://github.com/sindresorhus/electron-dl) - 简化文件下载。
-- [electron-rebuild](https://github.com/electron/electron-rebuild) - 针对当前安装的 Electron 版本重建原生 Node.js 模块。
+- [electron-rebuild](https://github.com/electron/electron-rebuild) - 针对当前安装的 Electron 版本重新构建原生 Node.js 模块。
 - [electronegativity](https://github.com/doyensec/electronegativity) - 识别错误配置和安全反模式。
 - [adblocker-electron](https://github.com/cliqz-oss/adblocker/tree/master/packages/adblocker-electron) - 屏蔽广告和跟踪器。
 - [ember-electron](https://github.com/felixrieseberg/ember-electron) - 构建、测试并打包 Ember 应用。
 - [electron-debug](https://github.com/sindresorhus/electron-debug) - 添加有用的调试功能。
-- [electron-better-ipc](https://github.com/sindresorhus/electron-better-ipc) - 简化 IPC 通信。
+- [electron-better-ipc](https://github.com/sindresorhus/electron-better-ipc) - 简化的 IPC 通信。
 - [electron-osx-sign](https://github.com/electron-userland/electron-osx-sign) - macOS 应用的代码签名。
 - [electron-reloader](https://github.com/sindresorhus/electron-reloader) - 开发期间简单自动重载。
 - [electron-serve](https://github.com/sindresorhus/electron-serve) - 静态文件服务（对路由很有用，如 `react-router`）。
@@ -186,41 +186,41 @@ pageClass: container-page container-columns
 :::
 
 ::: masonry
-## 闭源。
+## 闭源
 - [Rosefinch](https://rosefinchapp.com) - 存储并运行 SQL 查询。
 - [Nota](https://nota.md) - 专为本地 Markdown 文件设计的专业写作应用。
 - [GitKraken](http://www.gitkraken.com) - Git 客户端。
 - [1Clipboard](http://1clipboard.io) - 通用剪贴板管理器。
 - [Postman](https://www.getpostman.com) - 创建并发送 HTTP 请求。
-- [Slack](https://medium.com/ben-and-dion/how-slack-built-a-well-loved-product-going-against-peter-thiel-and-native-app-fashion-2abbbe5a022f) - 桌面版本。
+- [Slack](https://medium.com/ben-and-dion/how-slack-built-a-well-loved-product-going-against-peter-thiel-and-native-app-fashion-2abbbe5a022f) - 桌面版。
 - [Avocode](http://avocode.com) - 分享设计并协作。
 - [Prepros](https://prepros.io) - 编译几乎任何预处理语言，并实时刷新浏览器。
 - [Stremio](http://www.strem.io) - 媒体中心。
 - [Typetalk](http://www.typetalk.in) - 通过即时通讯与团队分享和讨论想法。
 - [Pingendo](http://pingendo.com) - Bootstrap 原型设计。
-- [Spreaker Studio](https://www.spreaker.com/download) - 音频录制和广播。
-- [MockingBot](https://mockingbot.com) - 用于设计应用的原型工具。
+- [Spreaker Studio](https://www.spreaker.com/download) - 音频录制与广播。
+- [MockingBot](https://mockingbot.com) - 用于设计应用的原型设计工具。
 - [Caret](http://caret.io) - Markdown 编辑器。
 - [Remember](https://rememberapp.co.kr) - 名片管理。*(韩语)*
-- [MongoDB Compass](https://www.mongodb.com/products/compass) - MongoDB 官方应用。
+- [MongoDB Compass](https://www.mongodb.com/products/compass) - 官方 MongoDB 应用。
 - [Freeter](https://freeter.io) - 自由职业者和创意人士的组织工具。
-- [WhatsApp](https://www.whatsapp.com/download/) - WhatsApp 官方应用。
+- [WhatsApp](https://www.whatsapp.com/download/) - 官方 WhatsApp 应用。
 - [CatLight](https://catlight.io) - 构建状态通知器。
 - [Discord](https://discord.com) - 语音和文本聊天。
 - [Cocos Creator](http://cocos2d-x.org/products#creator) - 用于创建 Cocos2D-x 网页和原生游戏的游戏编辑器。
-- [Inkdrop](https://www.inkdrop.info) - 面向开发者的 Markdown 笔记本。
+- [Inkdrop](https://www.inkdrop.info) - 面向黑客的 Markdown 笔记本。
 - [Exodus](https://www.exodus.io) - 安全地管理、交换比特币和以太坊等区块链资产。
-- [Hackolade](http://hackolade.com) - NoSQL 和多模型数据库的数据建模。
+- [Hackolade](http://hackolade.com) - 面向 NoSQL 和多模型数据库的数据建模。
 - [CashNotify](https://cashnotify.com) - 从菜单栏监控你的 Stripe 账户。
 - [Mockoon](https://mockoon.com) - 秒级模拟服务器。
-- [Twitch](https://app.twitch.tv) - Twitch 官方应用。
+- [Twitch](https://app.twitch.tv) - 官方 Twitch 应用。
 - [Fenêtre](https://fenêt.re) - 适用于 Mac 的画中画功能。
 - [Cleavr](https://cleavr.io) - 配置服务器并部署 Web 应用。
-- [Brandy](https://getbrandy.io) - 菜单栏的品牌资产管理器。
-- [Cacher](https://www.cacher.io) - 基于云、支持团队的代码片段管理器，支持 Gist 同步。
+- [Brandy](https://getbrandy.io) - 菜单栏中的品牌资产管理器。
+- [Cacher](https://www.cacher.io) - 基于云、支持团队协作的代码片段管理器，支持 Gist 同步。
 - [MusicPlus](https://musicplus.io) - 适用于 macOS 和 Windows 的免费音乐应用。
 - [Mingo](https://mingo.io) - MongoDB GUI。
-- [Moon Modeler](https://datensen.com) - 用于 MongoDB、Mongoose 和 MariaDB 的模式设计工具。
+- [Moon Modeler](https://datensen.com) - 面向 MongoDB、Mongoose 和 MariaDB 的 Schema 设计工具。
 - [Notion](https://notion.so) - 集笔记、任务、维基和数据库于一体的工作空间。
 - [FATpick](https://www.fatpick.com) - 吉他谱查看器，可随演奏实时评分。
 - [Taskade](https://www.taskade.com) - 面向分布式团队的实时组织和协作工具，支持任务、笔记和聊天。
@@ -228,7 +228,7 @@ pageClass: container-page container-columns
 - [Dynobase](https://dynobase.dev) - AWS DynamoDB 图形界面工具。
 - [Lotus](https://getlotus.app) - 轻松跟进 GitHub 通知，无压力。
 - [RunJS](https://runjs.app) - JavaScript 和 TypeScript 的游乐场。
-- [OpenSFTP](https://opensftp.com) - 集成的 SSH 和 SFTP 工作区客户端。
+- [OpenSFTP](https://opensftp.com) - 集成 SSH 和 SFTP 的工作区客户端。
 - [Obsidian](https://obsidian.md) - 可扩展的 Markdown 笔记与知识管理。
 :::
 

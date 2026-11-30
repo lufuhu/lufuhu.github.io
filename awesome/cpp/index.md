@@ -11,16 +11,16 @@ pageClass: container-page container-columns
 - [free-programming-books](https://github.com/vhf/free-programming-books) - 免费编程书籍列表。
 - [papers-we-love](https://github.com/papers-we-love/papers-we-love) - 计算机科学社区供阅读和讨论的论文。
 - [Awesome interview questions](https://github.com/MaximAbramchuck/awesome-interviews) - 最流行技术（包括 C 和 C++）的面试问题列表集合。
-- [Projects](https://github.com/karan/Projects) - 任何人都可以用任何编程语言解决的实用项目列表。
+- [Projects](https://github.com/karan/Projects) - 任何人均可用任何编程语言解决的实用项目列表。
 - [awesome-awesomeness](https://github.com/bayandin/awesome-awesomeness) - 精选的 awesome 列表合集。
 - [awesome-algorithms](https://github.com/tayllan/awesome-algorithms) - 精选的学习和/或练习算法的好去处。
-- [awesome-static-analysis](https://github.com/mre/awesome-static-analysis) - 适用于所有编程语言的静态分析工具精选列表。
+- [awesome-static-analysis](https://github.com/mre/awesome-static-analysis) - 面向所有编程语言的静态分析工具精选列表。
 - [Awesome Modern C++](https://github.com/rigtorp/awesome-modern-cpp) - 现代 C++ 资源集合。
 - [Awesome C](https://github.com/oz123/awesome-c) - 1
 - [lists](https://github.com/jnv/lists) - GitHub 上精选的（awesome）列表集合。
 - [nothings/single_file_libs](https://github.com/nothings/single_file_libs) - zap： - 单文件 C/C++ 库列表。
 - [awesome-talks](https://github.com/JanVanRyswyck/awesome-talks) - 大量截屏视频、用户组聚会和会议演讲的录制。
-- [algorithms_and_data_structures](https://github.com/mandliya/algorithms_and_data_structures) - C++ 中算法和数据结构的实现。
+- [algorithms_and_data_structures](https://github.com/mandliya/algorithms_and_data_structures) - C++ 中算法与数据结构的实现。
 - [algorithms](https://github.com/xtaci/algorithms) - C++ 中的算法与数据结构。
 - [C++ links](https://github.com/MattPD/cpplinks) - C++ 资源分类列表。
 - [awesome-hpp](https://github.com/p-ranav/awesome-hpp) - 精选的仅头文件 C++ 库列表。
@@ -28,8 +28,8 @@ pageClass: container-page container-columns
 - [c-algorithms](https://github.com/fragglet/c-algorithms) - C 算法库。
 - [AwesomePerfCpp](https://github.com/fenbf/AwesomePerfCpp) - 精选的 C/C++ 性能优化资源列表。
 - [30 Seconds of C++](https://github.com/Bhupesh-V/30-seconds-of-cpp)
-- [awesome-ld-preload](https://github.com/gaul/awesome-ld-preload) - 与 LD_PRELOAD 相关的资源精选列表。
-- [cpp_functional_programming](https://github.com/graninas/cpp_functional_programming) - C++ 函数式编程的材料和链接列表。
+- [awesome-ld-preload](https://github.com/gaul/awesome-ld-preload) - 与 LD_PRELOAD 相关的精选资源列表。
+- [cpp_functional_programming](https://github.com/graninas/cpp_functional_programming) - C++ 函数式编程的材料与链接列表。
 - [Awesome C++](https://cpp.libhunt.com/) - LibHunt 的镜像。
 - [Inqlude](https://inqlude.org/) - Qt 库存档。
 :::
@@ -87,28 +87,28 @@ pageClass: container-page container-columns
 - [IBM VisualAge](https://www-03.ibm.com/software/products/en/visgen) - 来自 IBM 的一系列计算机集成开发环境。
 - [juCi++](https://gitlab.com/cppit/jucipp) - 跨平台、轻量级的 C++ IDE，集成 libclang。[MIT]
 - [KDevelop](https://www.kdevelop.org/) - 一个免费、开源的 IDE。
-- [Microsoft Visual Studio](https://www.visualstudio.com/) - 来自微软的 IDE。
+- [Microsoft Visual Studio](https://www.visualstudio.com/) - 微软出品的 IDE。
 - [NetBeans](https://netbeans.org/) - 一个主要用于 Java 开发，但也支持其他语言（尤其是 PHP、C/C++ 和 HTML5）的 IDE。
-- [Xcode](https://developer.apple.com/xcode/) - 由苹果开发。
+- [Xcode](https://developer.apple.com/xcode/) - 由 Apple 开发。
 - [C Playground - Online C Programming IDE](https://programiz.pro/ide/c) - 一个在线 IDE，用于练习 C 编程，可以在线编写、编辑和运行代码。
 :::
 
 ::: masonry
 ## 游戏引擎
 - [Godot](https://github.com/godotengine/godot) - 一个功能完备、开源、MIT 许可的游戏引擎。[MIT]
-- [raylib](https://github.com/raysan5/raylib) - 一个简单易用的库，让游戏编程变得愉快。[zlib/libpng] [网站](https://www.raylib.com/)
+- [raylib](https://github.com/raysan5/raylib) - 一个简单易用的库，用于享受视频游戏编程。[zlib/libpng] [网站](https://www.raylib.com/)
 - [EnTT](https://github.com/skypjack/entt) - 游戏遇上现代 C++。[MIT]
-- [Hazel Game Engine](https://github.com/TheCherno/Hazel) - Hazel 主要是一个面向 Windows 的早期交互式应用和渲染引擎。[Apache-2.0 许可证]
+- [Hazel Game Engine](https://github.com/TheCherno/Hazel) - Hazel 主要是一个面向 Windows 的早期交互应用和渲染引擎。[Apache-2.0 许可]
 - [o3de](https://github.com/o3de/o3de) - 一个基于 Amazon Lumberyard 的开源、实时、多平台 3D 引擎。[Apache2] [网站](https://o3de.org/)
-- [Panda3D](https://github.com/panda3d/panda3d) - 一个游戏引擎，为 Python 和 C++ 程序提供 3D 渲染和游戏开发的框架。[修改版 BSD] [网站](https://www.panda3d.org/)
+- [Panda3D](https://github.com/panda3d/panda3d) - 一个游戏引擎，一个用于 Python 和 C++ 程序的 3D 渲染和游戏开发框架。[修改版 BSD] [网站](https://www.panda3d.org/)
 - [GamePlay](https://github.com/gameplay3d/GamePlay) - 一个跨平台的原生 C++ 游戏框架，用于创建 2D/3D 移动和桌面游戏。[Apache2]
-- [PixelGameEngine](https://github.com/OneLoneCoder/olcPixelGameEngine) - olcPixelGameEngine 的官方发行版，该工具用于 javidx9 的 YouTube 视频和项目。[OLC3]
+- [PixelGameEngine](https://github.com/OneLoneCoder/olcPixelGameEngine) - olcPixelGameEngine 的官方发行版，一个用于 javidx9 的 YouTube 视频和项目的工具。[OLC3]
 - [Spring](https://github.com/spring/spring) - 一个强大的免费跨平台 RTS 游戏引擎。[GPLv2/GPLv3] [网站](https://springrts.com/)
 - [Halley](https://github.com/amzeratul/halley) - 一个用 C++14 编写的轻量级游戏引擎，带有“真正的”实体组件系统。[Apache 2.0]
 - [OpenXRay](https://github.com/OpenXRay/xray-16) - 一个社区修改的 X-Ray 引擎，用于 S.T.A.L.K.E.R. 游戏系列。[修改版 BSD/仅限非商业]
 - [Polycode](https://github.com/ivansafrin/Polycode) - 一个用于 C++ 创意编码的跨平台框架（带 Lua 绑定）。[MIT]
 - [KlayGE](https://github.com/gongminmin/KlayGE) - 一个基于插件架构的跨平台开源游戏引擎。[GPLv2] [网站](https://www.klayge.org/)
-- [Torque3D](https://github.com/TorqueGameEngines/Torque3D) - 一个开源的 C++ 引擎，专为 3D 游戏开发而构建。[MIT] [网站](https://torque3d.org/torque3d)
+- [Torque3D](https://github.com/TorqueGameEngines/Torque3D) - 一个开源 C++ 引擎，专为 3D 游戏开发而构建。[MIT] [网站](https://torque3d.org/torque3d)
 - [ezEngine](https://github.com/ezEngine/ezEngine) - 一个免费、开源的 C++ 游戏引擎。其理念是模块化和灵活，以便适应许多不同的用例。[MIT] [网站](https://ezengine.net/)
 - [Acid](https://github.com/Equilibrium-Games/Acid) - 一个高速的 C++17 Vulkan 游戏引擎。[MIT]
 - [Corange](https://github.com/orangeduck/Corange) - 一个用纯 C、SDL 和 OpenGL 编写的游戏引擎。[BSD]
@@ -123,7 +123,7 @@ pageClass: container-page container-columns
 - [quakeforge](https://github.com/quakeforge/quakeforge) - 原始 Quake 引擎代码的活跃维护分支，拥有 20 多年的开发历史。[GPL-2.0]
 - [crown](https://github.com/dbartolini/crown) - Crown 是一个通用的数据驱动游戏引擎，以正统 C++ 从零编写，秉持极简和数据导向的设计理念。[MIT]
 - [Allegro](https://liballeg.org/) - 一个跨平台库，主要面向视频游戏和多媒体编程。[zlib]
-- [Cocos2d-x](https://www.cocos2d-x.org/) - 一个用于构建 2D 游戏、交互式书籍、演示和其他图形应用的多平台框架。[MIT]
+- [Cocos2d-x](https://www.cocos2d-x.org/) - 一个用于构建 2D 游戏、互动书籍、演示和其他图形应用的多平台框架。[MIT]
 - [delta3d](https://sourceforge.net/projects/delta3d/) - 一个强大的仿真平台。[LGPL2]
 - [Oxygine](https://oxygine.org/) - 一个跨平台 2D C++ 游戏引擎。[MIT]
 - [Urho3D](https://urho3d.github.io/) - 一个免费轻量、跨平台的 2D 和 3D 游戏引擎，用 C++ 实现。深受 OGRE 和 Horde3D 启发。[MIT]
@@ -132,13 +132,13 @@ pageClass: container-page container-columns
 ::: masonry
 ## 机器学习
 - [OpenCV](https://github.com/Itseez/opencv) - zap： - 开源计算机视觉库。[BSD] [网站](https://opencv.org/)
-- [FAISS](https://github.com/facebookresearch/faiss) - 用于高效相似度搜索和稠密向量聚类的库。[MIT]
+- [FAISS](https://github.com/facebookresearch/faiss) - 用于稠密向量高效相似度搜索和聚类的库。[MIT]
 - [Caffe](https://github.com/BVLC/caffe) - 一个用于神经网络的快速框架。[BSD]
 - [xgboost](https://github.com/dmlc/xgboost) - 可扩展、可移植、分布式的梯度提升（GBDT、GBRT或GBM）库，支持Python、R、Java、Scala、C++等。可在单机、Hadoop、Spark、Flink和DataFlow上运行。[Apache2]
 - [darknet](https://github.com/pjreddie/darknet) - 用 C 和 CUDA 编写的开源神经网络框架。[PublicDomain] [网站](https://pjreddie.com/darknet/)
 - [ncnn](https://github.com/Tencent/ncnn) - 针对移动平台优化的高性能神经网络推理计算框架。[BSD]
 - [ONNX runtime](https://github.com/microsoft/onnxruntime) - 用于训练和推理ONNX模型的C和C++库。ONNX是一种标准，AI模型可以转换为该标准，无论它们是用哪个库训练的。[MIT] [网站](https://onnxruntime.ai/)
-- [ggml](https://github.com/ggerganov/ggml) - 支持16位和4位量化功能的机器学习张量库。[MIT]
+- [ggml](https://github.com/ggerganov/ggml) - 支持 16 位和 4 位量化的机器学习张量库。[MIT]
 - [Dlib](https://github.com/davisking/dlib) - zap：一个现代 C++11 机器学习、计算机视觉、数值优化和深度学习工具包。[Boost] [网站](https://dlib.net/)
 - [catboost](https://github.com/catboost/catboost) - 一个快速、可扩展、高性能的基于决策树的梯度提升库。[Apache2]
 - [CCV](https://github.com/liuliu/ccv) - 基于 C 的/缓存的/核心计算机视觉库，一个现代计算机视觉库。[BSD]
@@ -146,18 +146,18 @@ pageClass: container-page container-columns
 - [flashlight](https://github.com/facebookresearch/flashlight) - 来自Facebook AI Research的快速、灵活的机器学习库，完全用C++编写，基于ArrayFire张量库。[BSD-3-Clause] [网站](https://fl.readthedocs.io/en/latest/)
 - [libsvm](https://github.com/cjlin1/libsvm) - 一个简单、易用、高效的支持向量机库。[BSD-3-Clause] [网站](https://www.csie.ntu.edu.tw/~cjlin/libsvm/)
 - [USearch](https://github.com/unum-cloud/usearch) - 用于向量和字符串的快速搜索和聚类库。[Apache2]
-- [SHOGUN](https://github.com/shogun-toolbox/shogun) - Shogun机器学习工具箱。[GPLv3]
+- [SHOGUN](https://github.com/shogun-toolbox/shogun) - Shogun 机器学习工具箱。[GPLv3]
 - [m2cgen](https://github.com/BayesWitnesses/m2cgen) - 一个CLI工具，用于将训练好的经典机器学习模型转译为零依赖的原生C代码。[MIT]
 - [TensorComprehensions](https://github.com/facebookresearch/TensorComprehensions) - 一个功能完整的C++库，用于自动合成高性能机器学习内核。[Apache-2.0]
 - [FANN](https://github.com/libfann/fann) - 用C语言编写的快速人工神经网络库。[LGPL]
-- [VLFeat](https://github.com/vlfeat/vlfeat) - VLFeat开源库实现了流行的计算机视觉算法，专门用于图像理解和局部特征提取与匹配。[BSD-2-Clause] [网站](https://www.vlfeat.org/)
+- [VLFeat](https://github.com/vlfeat/vlfeat) - VLFeat 开源库实现了流行的计算机视觉算法，专注于图像理解以及局部特征提取和匹配。[BSD-2-Clause] [网站](https://www.vlfeat.org/)
 - [RNNLIB](https://github.com/szcom/rnnlib) - RNNLIB是一个用于序列学习问题的循环神经网络库。[GPLv3]
 - [kann](https://github.com/attractivechaos/kann) - 一个轻量级的C语言人工神经网络库。[MIT]
 - [MeTA](https://github.com/meta-toolkit/meta) - 一个现代C++数据科学工具包。[MIT]
 - [Minerva](https://github.com/dmlc/minerva) - 一个快速且灵活的深度学习系统。[Apache2]
 - [oneDAL](https://github.com/oneapi-src/oneDAL) - 一个强大的机器学习库，有助于加速大数据分析。[Apache]
 - [Fido](https://github.com/FidoProject/Fido) - 面向嵌入式电子和机器人技术的高度模块化C++机器学习库。[MIT] [网站](https://fidoproject.github.io/)
-- [Recommender](https://github.com/GHamrouni/Recommender) - 用于产品推荐/建议的C库，使用协同过滤（CF）。[BSD]
+- [Recommender](https://github.com/GHamrouni/Recommender) - 使用协同过滤（CF）进行产品推荐/建议的 C 库。[BSD]
 - [sofia-ml](https://code.google.com/p/sofia-ml/) - 一套用于机器学习的快速增量算法。[Apache2]
 :::
 
@@ -167,34 +167,34 @@ pageClass: container-page container-columns
 - [imgui](https://github.com/ocornut/imgui) - 具有最小依赖的即时模式图形用户界面。[MIT]
 - [Slint](https://github.com/slint-ui/slint) - 适用于桌面和嵌入式的轻量级GUI工具包。[GPL/免费/专有] [网站](https://slint.dev/)
 - [nuklear](https://github.com/Immediate-Mode-UI/Nuklear) - 一个单头文件的ANSI C GUI库。[公共领域]
-- [libui](https://github.com/andlabs/libui) - 用C语言编写的简单且可移植（但并非不灵活）的GUI库，使用每个所支持平台的原生GUI技术。[MIT]
+- [libui](https://github.com/andlabs/libui) - 简单且可移植（但并非不灵活）的 C 语言 GUI 库，使用所支持的每个平台的原生 GUI 技术。[MIT]
 - [GuiLite](https://github.com/idea4good/GuiLite) - 适用于所有平台的最小头文件GUI库（5千行代码）。[Apache-2.0]
 - [implot](https://github.com/epezent/implot) - 用于imgui的即时模式绘图小部件。[MIT]
-- [WebUI](https://github.com/webui-dev/webui) - 使用任意Web浏览器作为GUI，后端使用您偏好的语言，前端使用HTML5。[MIT] [网站](https://webui.me/)
+- [WebUI](https://github.com/webui-dev/webui) - 使用任意 Web 浏览器作为 GUI，后端使用您偏好的语言，前端使用 HTML5。[MIT] [网站](https://webui.me/)
 - [RmlUi](https://github.com/mikke89/RmlUi) - 演进的HTML/CSS用户界面库。libRocket的分支。[MIT]
-- [LCUI](https://github.com/lc-soft/LCUI) - 一个用于使用C、XML和CSS构建用户界面的小型C库。[MIT]
-- [Elements](https://github.com/cycfi/elements) - 轻量级、细粒度、分辨率无关、模块化的GUI库。[MIT]
-- [Yue](https://github.com/yue/yue) - 用于创建原生跨平台GUI应用的库。[LGPLv2]
-- [GacUI](https://github.com/vczh-libraries/GacUI) - GPU加速的C++用户界面，具备所见即所得开发工具、XML支持、内置数据绑定和MVVM特性。[Ms-PL]
-- [nana](https://github.com/cnjinhao/nana) - Nana是一个以现代C++风格进行GUI编程的跨平台库。[Boost]
+- [LCUI](https://github.com/lc-soft/LCUI) - 一个用于使用 C、XML 和 CSS 构建用户界面的小型 C 库。[MIT]
+- [Elements](https://github.com/cycfi/elements) - 轻量级、细粒度、分辨率无关、模块化的 GUI 库。[MIT]
+- [Yue](https://github.com/yue/yue) - 用于创建原生跨平台 GUI 应用的库。[LGPLv2]
+- [GacUI](https://github.com/vczh-libraries/GacUI) - GPU 加速的 C++ 用户界面，具备所见即所得开发工具、XML 支持、内置数据绑定和 MVVM 特性。[Ms-PL]
+- [nana](https://github.com/cnjinhao/nana) - Nana 是一个以现代 C++ 风格进行 GUI 编程的跨平台库。[Boost]
 - [NanoGui](https://github.com/mitsuba-renderer/nanogui) - 用于OpenGL 3.x或更高版本的极简跨平台小部件库。[BSD]
 - [Boden](https://github.com/AshampooSystems/boden) - 原生、移动、跨平台 GUI 框架。[GPL/LGPL/专有] [网站](https://www.boden.io)
-- [TGUI](https://github.com/texus/TGUI) - 跨平台的现代C++ GUI。[Zlib] [网站](https://tgui.eu/)
-- [Saucer](https://github.com/saucer/saucer) - 一个现代、跨平台的C++ webview库。[MIT]
-- [MyGUI](https://github.com/MyGUI/mygui) - 快速、灵活且简单的GUI。[MIT]
+- [TGUI](https://github.com/texus/TGUI) - 跨平台的现代 C++ GUI。[Zlib] [网站](https://tgui.eu/)
+- [Saucer](https://github.com/saucer/saucer) - 一个现代、跨平台的 C++ webview 库。[MIT]
+- [MyGUI](https://github.com/MyGUI/mygui) - 快速、灵活且简单的 GUI。[MIT]
 - [NAppGUI](https://github.com/frang75/nappgui_src) - 用于使用ANSI-C构建跨平台桌面应用的SDK。[MIT] [网站](https://nappgui.com/en/home/web/home.html)
-- [Brisk](https://github.com/brisklib/brisk) - 跨平台 C++20 GUI 框架。支持 MVVM、响应式特性。可扩展、加速 GPU 渲染。[GPL/专有] [网站](https://brisklib.com)
-- [wxCharts](https://github.com/wxIshiko/wxCharts) - 用于在wxWidgets应用中创建图表的库。[MIT] [网站](https://www.wxishiko.com/wxCharts/)
+- [Brisk](https://github.com/brisklib/brisk) - 跨平台 C++20 GUI 框架。MVVM、响应式能力。可扩展、加速 GPU 渲染。[GPL/专有] [网站](https://brisklib.com)
+- [wxCharts](https://github.com/wxIshiko/wxCharts) - 用于在 wxWidgets 应用中创建图表的库。[MIT] [网站](https://www.wxishiko.com/wxCharts/)
 - [CEGUI](https://cegui.org.uk/) - 灵活、跨平台的 GUI 库。
-- [FLTK](https://www.fltk.org/index.php) - 快速、轻量、跨平台的C++ GUI工具包。[LGPL2]
+- [FLTK](https://www.fltk.org/index.php) - 快速、轻量、跨平台的 C++ GUI 工具包。[LGPL2]
 - [FOX Toolkit](https://fox-toolkit.org) - 一个开源、跨平台的小部件工具包。[LGPL]
 - [GTK+](https://www.gtk.org/) - 用于创建图形用户界面的多平台工具包。[LGPL]
-- [gtkmm](https://www.gtkmm.org/en/) - 流行GUI库GTK+的官方C++接口。[LGPL]
+- [gtkmm](https://www.gtkmm.org/en/) - 流行 GUI 库 GTK+ 的官方 C++ 接口。[LGPL]
 - [iup](https://www.tecgraf.puc-rio.br/iup) - 用于构建图形用户界面的多平台工具包。[MIT]
 - [QCustomPlot](https://qcustomplot.com/) - 无额外依赖的Qt绘图小部件。[GPLv3]
 - [Qwt](https://qwt.sourceforge.net/) - 用于技术应用的Qt小部件。[基于LGPL的自有许可]
 - [QwtPlot3D](https://qwtplot3d.sourceforge.net/) - 一个功能丰富的基于Qt/OpenGL的C++编程库，主要提供一系列3D小部件。[zlib]
-- [Sciter](https://sciter.com/) - Sciter是一个可嵌入的HTML/CSS/脚本引擎，旨在用作现代桌面应用的UI层。[免费/商业]
+- [Sciter](https://sciter.com/) - Sciter 是一个可嵌入的 HTML/CSS/脚本引擎，旨在用作现代桌面应用的 UI 层。[免费/商业]
 - [wxWidgets](https://wxwidgets.org/) - 一个C++库，让开发者能够使用单一代码库为Windows、Mac OS X、Linux及其他平台创建应用。[自有LGPL]
 :::
 
@@ -203,15 +203,15 @@ pageClass: container-page container-columns
 > 优秀的 C 或 C++ 相关视频。
 - [List of C or C++ YouTube Videos](https://github.com/fffaraz/awesome-cpp/blob/master/videos.md)
 - [Awesome C Programming Tutorials in Hi Def [HD]](https://www.youtube.com/playlist?list=PLCB9F975ECF01953C) - 面向初学者和新程序员的 C 语言编程教程合集。
-- [C++](https://www.youtube.com/playlist?list=PL2F919ADECA5E39A6) - 由 VoidRealms 制作。
-- [C++ Qt Programming](https://www.youtube.com/playlist?list=PL2D1942A4688E9D63) - 由 VoidRealms 制作。
+- [C++](https://www.youtube.com/playlist?list=PL2F919ADECA5E39A6) - 作者：VoidRealms。
+- [C++ Qt Programming](https://www.youtube.com/playlist?list=PL2D1942A4688E9D63) - 作者：VoidRealms。
 - [C++ Programming Tutorials Playlist](https://www.youtube.com/playlist?list=PLAE85DE8440AA6B83) - TheNewBoston 官方 Bucky 的 C++ 编程教程播放列表。
 - [C++ Programming Tutorials from thenewboston](https://www.youtube.com/playlist?list=PLF541C2C1F671AEF6) - 这些是 thenewboston 的全部 C++ 编程教程。
 - [C++ GUI with Qt Playlist](https://www.youtube.com/playlist?list=PLD0D54219E5F2544D) - thenewboston 的 C++ GUI 与 Qt 教程官方播放列表。
-- [Caleb Curry's C Programming Tutorials](https://www.youtube.com/playlist?list=PL_c9BZzLwBRKKqOc9TJz1pP0ASrxLMtp2) - 一个包含 C 语言编程教程的综合播放列表。
-- [C Programming Tutorials](https://www.youtube.com/playlist?list=PL78280D6BE6F05D34) - TheNewBoston 的所有 C 语言编程教程都在这里。
+- [Caleb Curry's C Programming Tutorials](https://www.youtube.com/playlist?list=PL_c9BZzLwBRKKqOc9TJz1pP0ASrxLMtp2) - 一个包含 C 编程教程的全合一播放列表。
+- [C Programming Tutorials](https://www.youtube.com/playlist?list=PL78280D6BE6F05D34) - TheNewBoston 的所有 C 编程教程都在这里。
 - [Bo Qian's playlist](https://www.youtube.com/user/BoQianTheProgrammer/playlists) - Boost 库、C++ 标准库、现代 C++、高级 C++、高级 STL 等。
-- [The Cherno's C++ Playlist](https://www.youtube.com/playlist?list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb) - 由 The Cherno 制作的详尽 C++ 教程系列。
+- [The Cherno's C++ Playlist](https://www.youtube.com/playlist?list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb) - The Cherno 的全面 C++ 教程系列。
 - [Code for Yourself C++ Playlist](https://www.youtube.com/playlist?list=PLwhKb0RIaIS1sJkejUmWj-0lk7v_xgCuT) - 一门完整的 C++ 课程，涵盖从基础到软件设计的全部内容。
 :::
 
@@ -223,13 +223,13 @@ pageClass: container-page container-columns
 - [nanopb](https://github.com/nanopb/nanopb) - 用 ANSI C 实现的小型 Protocol Buffers 库。[Zlib]
 - [cereal](https://github.com/USCiLab/cereal) - 一个用于序列化的 C++11 库。[BSD]
 - [SimpleBinaryEncoding](https://github.com/real-logic/simple-binary-encoding) - 用于低延迟应用的二进制格式应用消息编码与解码。[Apache2]
-- [MessagePack](https://github.com/msgpack/msgpack-c) - 高效的二进制序列化格式，"像 JSON"，适用于 C 和 C++。[Apache2] [网站](https://msgpack.org/)
-- [protobuf-c](https://github.com/protobuf-c/protobuf-c) - 用 C 语言实现的 Protocol Buffers。[BSD]
+- [MessagePack](https://github.com/msgpack/msgpack-c) - 高效的二进制序列化格式，"类 JSON"，适用于 C 和 C++。[Apache2] [网站](https://msgpack.org/)
+- [protobuf-c](https://github.com/protobuf-c/protobuf-c) - C 语言实现的 Protocol Buffers。[BSD]
 - [fbthrift](https://github.com/facebook/fbthrift) - Facebook 的 Apache Thrift 分支，包含序列化库和 RPC 框架。[Apache-2.0]
 - [Bond](https://github.com/Microsoft/bond) - 一个用于处理模式化数据的开源跨平台框架。[MIT]
 - [cista](https://github.com/felixguendling/cista) - 一个用于零拷贝高性能（反）序列化的 C++17 库。[MIT]
 - [mrpt-serialization](https://github.com/mrpt/mrpt/) - 带版本控制的二进制或文本格式序列化。[BSD] [网站](https://docs.mrpt.org/reference/latest/group_mrpt_serialization_grp.html)
-- [upb](https://github.com/protocolbuffers/upb) - 用 C 语言实现的一个小型 protobuf 库。[BSD]
+- [upb](https://github.com/protocolbuffers/upb) - C 语言实现的小型 protobuf 库。[BSD]
 - [iguana](https://github.com/qicosmos/iguana) - 一个用 C++20 和 C++17 开发的现代、通用且易用的序列化引擎。[Apache2]
 - [Bitsery](https://github.com/fraillt/bitsery) - 仅头文件的 C++ 二进制序列化库。[MIT]
 - [zpp_bits](https://github.com/eyalz800/zpp_bits) - 实际上是最快的现代 **S**erialization 库。看看[这个视频](https://www.youtube.com/watch?v=G7-GQhCw8eE&ab_channel=CppCon)。
@@ -247,7 +247,7 @@ pageClass: container-page container-columns
 ## JSON
 - [json](https://github.com/nlohmann/json) - zap： - 现代C++的JSON。[MIT] [网站](https://json.nlohmann.me)
 - [simdjson](https://github.com/lemire/simdjson) - 极速 JSON 库，每秒可解析数 GB 的 JSON 数据。[Apache-2.0]
-- [RapidJSON](https://github.com/miloyip/rapidjson) - zap：一个用于 C++ 的快速 JSON 解析器/生成器，提供 SAX/DOM 两种风格 API。[MIT] [网站](https://rapidjson.org)
+- [RapidJSON](https://github.com/miloyip/rapidjson) - zap：一个支持 SAX/DOM 风格 API 的快速 C++ JSON 解析器/生成器。[MIT] [网站](https://rapidjson.org)
 - [cJSON](https://github.com/DaveGamble/cJSON) - ANSI C中的超轻量JSON解析器。[MIT]
 - [JsonCpp](https://github.com/open-source-parsers/jsoncpp) - 一个用于与JSON交互的C++库。[MIT]
 - [UltraJSON](https://github.com/ultrajson/ultrajson) - 用 C 编写的超快 JSON 解码器和编码器。[BSD-3-Clause]
@@ -260,14 +260,14 @@ pageClass: container-page container-columns
 - [LIBUCL](https://github.com/vstakhov/libucl) - zap： - 通用配置库解析器。[BSD-2-Clause]
 - [parson](https://github.com/kgabis/parson) - Parson 是一个用 C 编写的轻量级 JSON 库。[MIT]
 - [json-parser](https://github.com/udp/json-parser) - 用可移植ANSI C编写的极低占用JSON解析器。[BSD]
-- [PicoJSON](https://github.com/kazuho/picojson) - 一个仅头文件的 C++ JSON 解析器和序列化器。[BSD]
-- [Sonic-Cpp](https://github.com/bytedance/sonic-cpp) - 一个由 SIMD 加速的快速 JSON 序列化和反序列化库。[Apache-2.0]
+- [PicoJSON](https://github.com/kazuho/picojson) - 一个仅头文件的 C++ JSON 解析器与序列化器。[BSD]
+- [Sonic-Cpp](https://github.com/bytedance/sonic-cpp) - 一个由 SIMD 加速的快速 JSON 序列化与反序列化库。[Apache-2.0]
 - [jsoncons](https://github.com/danielaparker/jsoncons) - 一个C++仅头文件库，用于JSON和类似JSON的二进制格式，支持JSONPointer、JSONPatch、JSONPath和JMESPath。[Boost]
 - [json.h](https://github.com/sheredom/json.h) - 一个简单的单头文件/单源文件解决方案，用于在C和C++中解析JSON。[Unlicense]
 - [json.cpp](https://github.com/jart/json.cpp) - 一个巴洛克风格的C++ JSON解析/序列化库。[Apache-2.0]
 - [frozen](https://github.com/cesanta/frozen) - 用于C/C++的JSON解析器和生成器。[GPL & GPL2]
 - [taoJSON](https://github.com/taocpp/json) - 零依赖的 C++ 仅头文件 JSON 库。[MIT]
-- [sajson](https://github.com/chadaustin/sajson) - 适用于 C++11 的轻量级、超高性能 JSON 解析器。[MIT]
+- [sajson](https://github.com/chadaustin/sajson) - 适用于 C++11 的轻量级、高性能 JSON 解析器。[MIT]
 - [DAW JSON Link](https://github.com/beached/daw_json_link) - C++中快速、便捷的JSON序列化和解析。[BSL-1.0]
 - [json-struct](https://github.com/jorgen/json_struct) - 高性能、单头文件JSON解析器，可解析到C++结构体及反向解析。[MIT]
 - [qt-json](https://github.com/gaudecker/qt-json) - 一个用于将 JSON 数据解析为 QVariant 层次结构及反向转换的简单类。[GPLv3]
@@ -284,7 +284,7 @@ pageClass: container-page container-columns
 - [jbson](https://github.com/chrismanning/jbson) - jbson是一个用于在C++14中构建和迭代BSON数据及JSON文档的库。[Boost]
 - [jsonParse](https://github.com/liufeigit/jsonParse) - 一个ANSI C中的简单JSON解析器。[MIT]
 - [libjson](https://sourceforge.net/projects/libjson/) - 轻量级JSON库。[?]
-- [ujson](https://bitbucket.org/awangk/ujson) - µjson 是一个小巧的、C++11、UTF-8 的 JSON 库。[MIT]
+- [ujson](https://bitbucket.org/awangk/ujson) - µjson 是一个小巧的、C++11、UTF-8 JSON 库。[MIT]
 :::
 
 ::: masonry
@@ -301,7 +301,7 @@ pageClass: container-page container-columns
 ::: masonry
 ## 进程间通信
 - [gRPC](https://github.com/grpc/grpc) - 一个高性能、开源、通用的RPC框架。[BSD] [网站](https://www.grpc.io/)
-- [bRPC](https://github.com/apache/brpc) - bRPC是一个使用C++语言的工业级RPC框架，常用于搜索、存储、机器学习、广告、推荐等高性能系统。[Apache2] [网站](https://brpc.apache.org/)
+- [bRPC](https://github.com/apache/brpc) - bRPC 是一个使用 C++ 语言编写的工业级 RPC 框架，常用于搜索、存储、机器学习、广告、推荐等高性能系统。[Apache2] [网站](https://brpc.apache.org/)
 - [Cap'n Proto](https://github.com/capnproto/capnproto) - 快速数据交换格式与基于能力的RPC系统。[MIT] [网站](https://capnproto.org/)
 - [nanomsg](https://github.com/nanomsg/nanomsg) - 多种“可扩展协议”的简单高性能实现。[MIT] [网站](https://nanomsg.org/)
 - [nng](https://github.com/nanomsg/nng) - nanomsg下一代版本，一个轻量级无代理消息库。[MIT] [网站](https://nanomsg.github.io/nng/)
@@ -310,10 +310,10 @@ pageClass: container-page container-columns
 - [SRPC](https://github.com/sogou/srpc) - 一个轻量级RPC系统，支持多种协议和OpenTelemetry。[Apache2]
 - [rpclib](https://github.com/rpclib/rpclib) - 一个现代C++ msgpack-RPC服务器和客户端库。[MIT]
 - [libjson-rpc-cpp](https://github.com/cinemast/libjson-rpc-cpp) - 用于C++服务器和客户端的JSON-RPC框架。[MIT]
-- [Boost.Interprocess](https://github.com/boostorg/interprocess) - 仅头文件的Boost库，支持内核级共享内存和内存映射文件，并内置同步机制（信号量、互斥锁等）。[Boost] [网站](https://boost.org/libs/interprocess)
+- [Boost.Interprocess](https://github.com/boostorg/interprocess) - 仅头文件的 Boost 库，支持内核级共享内存和内存映射文件，并内置同步机制（信号量、互斥锁等）。[Boost] [网站](https://boost.org/libs/interprocess)
 - [simple-rpc-cpp](https://github.com/pearu/simple-rpc-cpp) - 一个简单的C/C++函数RPC包装器生成器。[BSD]
 - [eCAL](https://github.com/continental/ecal) - 发布/订阅、客户端/服务器，支持C++/Python/C#，多种消息协议（protobuf、capnproto等）。[Apache2] [网站](https://www.ecal.io/)
-- [Apache Thrift](https://thrift.apache.org/) - 高效的跨语言IPC/RPC，适用于C++、Java、Python、PHP、C#等多种语言。最初由Facebook开发。[Apache2]
+- [Apache Thrift](https://thrift.apache.org/) - 高效的跨语言 IPC/RPC，适用于 C++、Java、Python、PHP、C# 等多种语言。最初由 Facebook 开发。[Apache2]
 - [WAMP](https://wamp.ws/) - 提供RPC和发布/订阅消息模式。（多种实现，多种语言）
 - [xmlrpc-c](https://xmlrpc-c.sourceforge.net/) - 一个基于XML和HTTP的轻量级RPC库。[BSD]
 :::
@@ -324,10 +324,10 @@ pageClass: container-page container-columns
 - [Google Mock](https://github.com/google/googletest/blob/master/googlemock/README.md) - 用于编写和使用 C++ 模拟类的库。[BSD]
 - [Google Test](https://github.com/google/googletest) - Google C++ 测试框架。[BSD]
 - [Catch2](https://github.com/catchorg/Catch2) - 现代、C++ 原生的测试框架，支持单元测试、TDD 和 BDD。[Boost]
-- [benchmark](https://github.com/google/benchmark) - Google 提供的小型微基准测试支持库。[Apache2]
+- [benchmark](https://github.com/google/benchmark) - Google 提供的小型微基准支持库。[Apache2]
 - [doctest](https://github.com/onqtam/doctest) - 最轻量且功能丰富的 C++ 单头文件测试框架。[MIT]
 - [Unity](https://github.com/ThrowTheSwitch/Unity) - C语言的简单单元测试。[MIT]
-- [backward-cpp](https://github.com/bombela/backward-cpp) - 适用于 C++ 的优雅堆栈跟踪美化打印库。[MIT]
+- [backward-cpp](https://github.com/bombela/backward-cpp) - 适用于 C++ 的漂亮堆栈跟踪美化打印器。[MIT]
 - [heaptrack](https://github.com/KDE/heaptrack) - 一个Linux堆内存分析器。[LGPL-2.1]
 - [Remotery](https://github.com/Celtoys/Remotery) - 带Web查看器的单C文件性能分析器。[Apache2]
 - [dbg-macro](https://github.com/sharkdp/dbg-macro) - 用于 C++ 的 dbg(…) 宏。[MIT]
@@ -340,19 +340,19 @@ pageClass: container-page container-columns
 - [DebugViewPP](https://github.com/CobaltFusion/DebugViewPP) - 调试日志查看器。[Boost]
 - [check](https://github.com/libcheck/check) - Check 是 C 语言的单元测试框架。[LGPL-2.1] [网站](https://libcheck.github.io/check/)
 - [utest.h](https://github.com/sheredom/utest.h) - 单头文件单元测试框架，适用于C和C++。[Unlicense]
-- [fff](https://github.com/meekrosoft/fff) - 用于创建 C 语言伪函数的微框架。[MIT]
+- [fff](https://github.com/meekrosoft/fff) - 用于创建伪 C 函数的微框架。[MIT]
 - [Celero](https://github.com/DigitalInBlue/Celero) - C++ 基准测试框架。[Apache2]
 - [IceCream-Cpp](https://github.com/renatoGarcia/icecream-cpp) - 再也不要用 cout/printf 调试了。[MIT]
 - [libassert](https://github.com/jeremy-rifkin/libassert) - 最过度设计的 C++ 断言库。[MIT]
-- [MinUnit](https://github.com/siu/minunit) - 一个极简的C语言单元测试框架，自包含在单个头文件中。[MIT]
-- [UnitTest++](https://github.com/unittest-cpp/unittest-cpp) - 一个轻量级C++单元测试框架。[MIT/X Consortium license]
+- [MinUnit](https://github.com/siu/minunit) - 一个极简的 C 单元测试框架，自包含于单个头文件中。[MIT]
+- [UnitTest++](https://github.com/unittest-cpp/unittest-cpp) - 一个轻量级 C++ 单元测试框架。[MIT/X Consortium 许可证]
 - [Touca](https://github.com/trytouca/trytouca) - 开源回归测试系统，可自行托管。[Apache2] [网站](https://touca.io/)
 - [cpp-dump](https://github.com/philip82148/cpp-dump) - 用于调试目的的 C++ 库，可打印任何变量，甚至用户自定义类型。[MIT]
-- [Nonius](https://github.com/libnonius/nonius) - 一个C++微基准测试框架。[CC]
+- [Nonius](https://github.com/libnonius/nonius) - 一个 C++ 微基准测试框架。[CC]
 - [CppBenchmark](https://github.com/chronoxor/CppBenchmark) - C++ 性能基准测试框架，测量精度达纳秒级。[MIT]
 - [utl::profiler](https://github.com/DmitriBogdanov/UTL/blob/master/docs/module_profiler.md) - C++17的单头文件性能分析器。[MIT]
-- [snitch](https://github.com/cschreib/snitch) - 轻量级C++20测试框架。[Boost]
-- [libtap](https://github.com/zorgnax/libtap) - 用 C 语言编写测试。[GPL2]
+- [snitch](https://github.com/cschreib/snitch) - 轻量级 C++20 测试框架。[Boost]
+- [libtap](https://github.com/zorgnax/libtap) - 用 C 编写测试。[GPL2]
 - [Boost.Test](https://github.com/boostorg/test) - Boost 测试库。[Boost] [网站](https://boost.org/libs/test)
 - [Hippomocks](https://github.com/dascandy/hippomocks) - 单头文件模拟框架。[LGPL-2.1]
 - [ig-debugheap](https://github.com/deplinenoise/ig-debugheap) - 多平台调试堆，用于追踪内存错误。[BSD]
@@ -365,20 +365,20 @@ pageClass: container-page container-columns
 - [CppUnit](https://www.freedesktop.org/wiki/Software/cppunit/) - JUnit 的 C++ 移植版。[LGPL2]
 - [CTest](https://cmake.org/cmake/help/v2.8.8/ctest.html) - CMake 测试驱动程序。[BSD]
 - [Deleaker](https://www.deleaker.com) - 资源泄漏检测工具，包括内存、GDI 和句柄泄漏。
-- [VLD](https://kinddragon.github.io/vld//) - Visual Leak Detector。一个免费、健壮、开源的Visual C++内存泄漏检测系统。
+- [VLD](https://kinddragon.github.io/vld//) - Visual Leak Detector。一个免费、健壮、开源的 Visual C++ 内存泄漏检测系统。
 :::
 
 ::: masonry
 ## 数据库
-> 数据库库、SQL服务器、ODBC驱动程序和工具
+> 数据库库、SQL 服务器、ODBC 驱动程序和工具
 - [LevelDB](https://github.com/google/leveldb) - 由 Google 编写的一个快速键值存储库，提供从字符串键到字符串值的有序映射。[BSD]
 - [RocksDB](https://github.com/facebook/rocksdb) - 来自 Facebook 的嵌入式键值存储，用于快速存储。[BSD]
 - [Zvec](https://github.com/alibaba/zvec) - 一个轻量级、极速的进程内向量数据库。[Apache2] [网站](https://zvec.org/)
-- [Hiredis](https://github.com/redis/hiredis) - 一个极简的Redis数据库C客户端库。[BSD]
+- [Hiredis](https://github.com/redis/hiredis) - 一个极简的 Redis 数据库 C 客户端库。[BSD]
 - [Infinity](https://github.com/infiniflow/infinity) - 为LLM应用构建的AI原生数据库，提供极快的向量和全文搜索。[Apache2]
 - [Kvrocks](https://github.com/apache/incubator-kvrocks) - 一个分布式键值 NoSQL 数据库，使用 RocksDB 作为存储引擎，兼容 Redis 协议。[Apache2]
 - [Velox](https://github.com/facebookincubator/velox) - 一个 C++ 向量化数据库加速库，旨在优化查询引擎和数据处理系统。[Apache-2.0] [网站](https://velox-lib.io/)
-- [Kuzu](https://github.com/kuzudb/kuzu) - 可嵌入的属性图数据库管理系统，专为查询速度和可扩展性而构建。实现Cypher。[MIT]
+- [Kuzu](https://github.com/kuzudb/kuzu) - 可嵌入的属性图数据库管理系统，专为查询速度和可扩展性而构建。实现 Cypher。[MIT]
 - [SQLiteC++](https://github.com/SRombauts/SQLiteCpp) - SQLiteC++（SQLiteCpp）是一个智能且易于使用的 C++ SQLite3 封装。[MIT]
 - [sqlite_orm](https://github.com/fnc12/sqlite_orm) - 适用于现代 C++ 的轻量级仅头文件 SQLite ORM 库。[AGPL + 付费 MIT]
 - [sqlpp11](https://github.com/rbock/sqlpp11) - 一个类型安全的嵌入式领域特定语言，用于 C++ 中的 SQL 查询和结果。[BSD-2-Clause]
@@ -401,10 +401,10 @@ pageClass: container-page container-columns
 - [NuDB](https://github.com/cppalliance/NuDB) - 一个快速、仅追加的键值存储，专为 SSD 设计。[Boost]
 - [SlothDB](https://github.com/SouravRoy-ETL/slothdb) - 一个嵌入式 SQL 数据库，可在任何地方运行：笔记本电脑、服务器和浏览器中。[MIT] [网站](https://slothdb.org/)
 - [nanodbc](https://github.com/nanodbc/nanodbc) - 原生 C ODBC API 的一个小型 C++ 封装。[MIT]
-- [ClickHouse](https://github.com/ClickHouse/clickhouse-cpp) - ClickHouse数据库管理系统的C++客户端。[Apache2]
+- [ClickHouse](https://github.com/ClickHouse/clickhouse-cpp) - ClickHouse DBMS 的 C++ 客户端。[Apache2]
 - [TinyORM](https://github.com/silverqx/TinyORM) - 现代 C++ ORM 库。[MIT] [网站](https://www.tinyorm.org/)
 - [MongoDB Libbson](https://github.com/mongodb/libbson) - 一个 BSON 工具库。[Apache2]
-- [Doltlite](https://github.com/dolthub/doltlite) - 版本控制的SQLite。[PublicDomain/Apache2]
+- [Doltlite](https://github.com/dolthub/doltlite) - 版本控制的 SQLite。[PublicDomain/Apache2]
 - [LMDB++](https://github.com/bendiken/lmdbxx) - LMDB 嵌入式数据库库的 C++11 封装。[PublicDomain]
 - [CrossDB](https://github.com/crossdb-org/crossdb) - 超高性能轻量级嵌入式和服务端OLTP关系数据库管理系统。[MPL-2.0] [网站](https://crossdb.org/)
 - [sqlgen](https://github.com/getml/sqlgen) - 基于反射的 ORM 和 SQL 查询生成器，适用于 C++-20，类似于 Python 的 SQLAlchemy/SQLModel 或 Rust 的 Diesel。[MIT]
@@ -413,7 +413,7 @@ pageClass: container-page container-columns
 - [constexpr-sql](https://github.com/mkitzan/constexpr-sql) - 一个编译时 SQL 查询解析器和执行器，使用 C++17 实现。[MIT]
 - [mgclient](https://github.com/memgraph/mgclient) - C/C++ Memgraph 客户端。[Apache2]
 - [TigerBeetleDB C++ client (Community)](https://github.com/kassane/tigerbeetle-cpp) - TigerBeetle 是一个金融会计数据库，专为关键任务的安全性和性能而设计，以推动金融服务的未来。[BSL-1.0]
-- [DuckDB](https://duckdb.org/) - 进程内SQL OLAP数据库管理系统。[MIT] [网站](https://duckdb.org/)
+- [DuckDB](https://duckdb.org/) - 进程内 SQL OLAP 数据库管理系统。[MIT] [网站](https://duckdb.org/)
 - [LMDB](https://www.symas.com/lmdb) - 具有完整 ACID 语义的极速嵌入式键值存储。[OpenLDAP]
 - [MySQL++](https://www.tangentsoft.net/mysql++/) - MySQL C API 的 C++ 封装。[LGPL]
 - [ODB](https://www.codesynthesis.com/products/odb/) - 一个开源、跨平台、跨数据库的 C++ 对象关系映射（ORM）系统。[GPLv2]
@@ -423,11 +423,11 @@ pageClass: container-page container-columns
 
 ::: masonry
 ## 图像处理
-- [stb-image](https://github.com/nothings/stb/blob/master/stb_image.h) - STB单头文件图像加载库。[Public Domain]
+- [stb-image](https://github.com/nothings/stb/blob/master/stb_image.h) - STB 单头文件图像加载库。[Public Domain]
 - [Dlib](https://github.com/davisking/dlib) - zap：一个现代 C++11 机器学习、计算机视觉、数值优化和深度学习工具包。[Boost] [网站](https://dlib.net/)
-- [libfacedetection](https://github.com/ShiqiYu/libfacedetection) - 用于图像中的人脸检测的开源库。人脸检测速度可达1500FPS。[BSD]
+- [libfacedetection](https://github.com/ShiqiYu/libfacedetection) - 用于图像中的人脸检测的开源库。人脸检测速度可达 1500FPS。[BSD]
 - [QOI](https://github.com/phoboslab/qoi) - “Quite OK Image Format”，用于快速、无损图像压缩。[MIT]
-- [MozJPEG](https://github.com/mozilla/mozjpeg) - 改进的JPEG编码器。[BSD/BSD-3-Clause/ZLIB]
+- [MozJPEG](https://github.com/mozilla/mozjpeg) - 改进的 JPEG 编码器。[BSD/BSD-3-Clause/ZLIB]
 - [libjpeg-turbo](https://github.com/libjpeg-turbo/libjpeg-turbo) - 一个使用SIMD指令加速基线JPEG编码和解码的JPEG图像编解码器。[IJG & BSD-3-Clause & zlib] [网站](https://libjpeg-turbo.org/)
 - [libjxl](https://github.com/libjxl/libjxl) - JPEG XL图像格式的参考实现。[BSD-3-Clause]
 - [OpenImageIO](https://github.com/OpenImageIO/oiio) - 功能强大的图像和纹理处理库，支持多种常见的损失格式和RAW格式。[Modified BSD]
@@ -436,36 +436,36 @@ pageClass: container-page container-columns
 - [libavif](https://github.com/AOMediaCodec/libavif) - 用于编码和解码 .avif 文件的库。[BSD-2-Clause]
 - [OpenImageDenoise](https://github.com/OpenImageDenoise/oidn) - 用于光线追踪图像的高性能、高质量降噪库。[Apache-2.0] [网站](https://www.openimagedenoise.org/)
 - [Leptonica](https://github.com/DanBloomberg/leptonica) - Leptonica 是一个开源库，包含广泛用于图像处理和图像分析应用的软件。[BSD-2-Clause] [网站](https://leptonica.org/index.html)
-- [libpng](https://github.com/pnggroup/libpng) - 用于读取、创建和操作PNG（便携式网络图形）光栅图像文件的应用程序参考库。[libpng-2.0] [网站](https://libpng.sourceforge.io/)
-- [OpenJPEG](https://github.com/uclouvain/openjpeg) - 用C语言编写的开源JPEG 2000编解码器。[BSD-2-Clause]
+- [libpng](https://github.com/pnggroup/libpng) - 用于读取、创建和操作 PNG（便携式网络图形）光栅图像文件的应用程序的参考库。[libpng-2.0] [网站](https://libpng.sourceforge.io/)
+- [OpenJPEG](https://github.com/uclouvain/openjpeg) - 用 C 语言编写的开源 JPEG 2000 编解码器。[BSD-2-Clause]
 - [fpng](https://github.com/richgel999/fpng) - 超快的 C++ .PNG 写入/读取库。[Unlicense]
 - [GD](https://github.com/libgd/libgd) - GD 图形库，常用于 PHP 中的图像加载/处理和缩略图生成。[自定义宽松许可，需在用户文档中提及] [网站](https://libgd.github.io/)
-- [libspng](https://github.com/randy408/libspng) - 简单、现代的libpng替代品。[BSD-2] [网站](https://libspng.org/)
+- [libspng](https://github.com/randy408/libspng) - 简单、现代的 libpng 替代品。[BSD-2] [网站](https://libspng.org/)
 - [Video++](https://github.com/matt-42/vpp) - 一个C++14高性能视频和图像处理库。[MIT]
 - [avir](https://github.com/avaneev/avir) - 高质量 Pro HDR 图像缩放器和快速 SIMD Lanczos 缩放器。[MIT]
-- [VIGRA](https://github.com/ukoethe/vigra) - 用于图像分析的通用C++计算机视觉库。[MIT X11]
-- [Jpegli](https://github.com/google/jpegli) - 改进的 JPEG 编码器和解码器实现。[BSD-3-Clause]
+- [VIGRA](https://github.com/ukoethe/vigra) - 用于图像分析的通用 C++ 计算机视觉库。[MIT X11]
+- [Jpegli](https://github.com/google/jpegli) - 一个改进的 JPEG 编码器和解码器实现。[BSD-3-Clause]
 - [SAIL](https://github.com/happy-sea-fox/sail) - 易于使用的跨平台图像解码库，支持可插拔图像编解码器。[MIT]
 - [PlutoFilter](https://github.com/sammycage/plutofilter) - 一个单头文件、零分配的图像滤镜库，使用C语言。[MIT]
 - [Boost.GIL](https://github.com/boostorg/gil) - 通用图像库。[Boost] [网站](https://boost.org/libs/gil)
 - [TinyDNG](https://github.com/syoyo/tinydng) - 仅头文件的C++微型DNG/TIFF加载器和写入器。[MIT]
-- [bitmap](https://github.com/ArashPartow/bitmap) - 用于读取、写入和处理BMP图像文件的C++位图库。[MIT]
+- [bitmap](https://github.com/ArashPartow/bitmap) - 用于读取、写入和处理 BMP 图像文件的 C++ 位图库。[MIT]
 - [TinyTIFF](https://github.com/jkriege2/TinyTIFF) - 轻量级TIFF读写库。[GPL-3.0]
-- [TinyEXIF](https://github.com/cdcseacave/TinyEXIF) - 用于JPEG的微型ISO兼容C++ EXIF和XMP解析库。[MIT]
+- [TinyEXIF](https://github.com/cdcseacave/TinyEXIF) - 用于 JPEG 的微型 ISO 兼容 C++ EXIF 和 XMP 解析库。[MIT]
 - [libvips](https://github.com/jcupitt/libvips) - 一个内存需求低、速度快的图像处理库。[LGPL] [网站](https://www.vips.ecs.soton.ac.uk/)
-- [BitmapPlusPLus](https://github.com/baderouaich/BitmapPlusPlus) - 简单快速的仅头文件位图 C++ 库。[MIT]
+- [BitmapPlusPLus](https://github.com/baderouaich/BitmapPlusPlus) - 简单快速的仅头文件 C++ 位图库。[MIT]
 - [FreeImageRe](https://github.com/agruzdev/FreeImageRe) - FreeImage 的分支，支持最新图像编解码器并适配现代编译器。所有原始格式和插件均保留。[GPLv2、GPLv3、FIPL]
 - [CImg](https://cimg.eu/) - 一个小型开源的 C++ 图像处理工具包。[自有 LGPL 或 GPL]
-- [CxImage](https://www.codeproject.com/Articles/1300/CxImage) - 图像处理和转换库，用于加载、保存、显示、转换 BMP、JPEG、GIF、PNG、TIFF、MNG、ICO、PCX、TGA、WMF、WBMP、JBG、J2K 图像。[zlib]
+- [CxImage](https://www.codeproject.com/Articles/1300/CxImage) - 一个图像处理和转换库，用于加载、保存、显示、转换 BMP、JPEG、GIF、PNG、TIFF、MNG、ICO、PCX、TGA、WMF、WBMP、JBG、J2K 图像。[zlib]
 - [FreeImage](https://freeimage.sourceforge.net/) - 一个开源库，支持流行的图形图像格式以及当今多媒体应用所需的其他格式。[GPL2 或 GPL3]
 - [DCMTK](https://dicom.offis.de/dcmtk.php.en) - DICOM 工具包。
 - [GDCM](https://gdcm.sourceforge.net/wiki/index.php/Main_Page) - Grassroots DICOM 库。
-- [ITK](https://www.itk.org/) - 开源的跨平台图像分析系统。[Apache2（自 ITK 4.0 起）]
+- [ITK](https://www.itk.org/) - 一个开源的跨平台图像分析系统。[Apache2 from ITK 4.0]
 - [Magick++](https://imagemagick.org/script/magick++.php) - ImageMagick的C++程序接口。[Apache2]
 - [MagickWnd](https://imagemagick.org/script/magick-wand.php) - ImageMagick的C程序接口。[Apache2]
-- [OpenCV](https://github.com/opencv) - zap： - 开源计算机视觉。[Apache2] [网站](https://opencv.org)
+- [OpenCV](https://github.com/opencv) - zap：- 开源计算机视觉。[Apache2] [网站](https://opencv.org)
 - [OpenEXR](https://www.openexr.com/) - 用于高动态范围成像的跨平台库。[Modified BSDF]
-- [tesseract-ocr](https://github.com/tesseract-ocr) - 一个OCR引擎。[Apache2]
+- [tesseract-ocr](https://github.com/tesseract-ocr) - 一个 OCR 引擎。[Apache2]
 - [VTK](https://www.vtk.org/) - 开源、免费提供的3D计算机图形、图像处理和可视化软件系统。[BSD]
 :::
 
@@ -485,7 +485,7 @@ pageClass: container-page container-columns
 - [StringZilla](https://github.com/ashvardanian/StringZilla) - 字符串库中的哥斯拉，分割、排序和洗牌大型文本数据集的速度比你说出“东京塔”还要快。[Apache-2.0]
 - [date](https://github.com/HowardHinnant/date) - 基于 C++11/14/17 <chrono> 头文件的日期和时间库。[MIT] [网站](https://howardhinnant.github.io/date/date.html)
 - [Gear-Lib](https://github.com/gozfree/gear-lib) - 用于嵌入式及网络服务开发的 POSIX C 基础库集合。[MIT]
-- [SIMD Everywhere](https://github.com/simd-everywhere/simde) - 为不支持 SIMD 指令集的系统提供 SIMD 指令集实现。[MIT]
+- [SIMD Everywhere](https://github.com/simd-everywhere/simde) - 为不原生支持 SIMD 指令集的系统提供 SIMD 指令集实现。[MIT]
 - [PEGTL](https://github.com/taocpp/PEGTL) - 解析表达式文法模板库。[MIT]
 - [fast_float](https://github.com/fastfloat/fast_float) - 快速、精确的 C++ from_chars，比 strtod 快 4 到 10 倍，是 GCC 12、Chromium、Redis、Webkit/Safari 的一部分。[Apache2/BSL-1.0/MIT]
 - [inja](https://github.com/pantor/inja) - 现代 C++ 的模板引擎。[MIT]
@@ -506,8 +506,8 @@ pageClass: container-page container-columns
 - [PolyHook](https://github.com/stevemk14ebr/PolyHook) - 一个 C++ x86/x64 钩子库。[MIT]
 - [rapidhash](https://github.com/Nicoshev/rapidhash) - 非常快速、高质量、平台无关的哈希算法。[BSD-2-Clause]
 - [palacaze/sigslot](https://github.com/palacaze/sigslot) - 一个简单、仅头文件的 C++14 信号-槽实现。[MIT]
-- [hedley](https://github.com/nemequ/hedley) - 用于平滑处理一些平台特定问题的 C/C++ 头文件。[网站](https://nemequ.github.io/hedley/)
-- [tinydir](https://github.com/cxong/tinydir) - 一个轻量、可移植且易于集成的 C 目录和文件读取器。[BSD-2-Clause]
+- [hedley](https://github.com/nemequ/hedley) - 旨在消除一些平台特定烦恼的 C/C++ 头文件。[网站](https://nemequ.github.io/hedley/)
+- [tinydir](https://github.com/cxong/tinydir) - 一个轻量级、可移植且易于集成的 C 目录和文件读取器。[BSD-2-Clause]
 - [fast_io](https://github.com/cppfastio/fast_io) - 显著加快 C++20 的输入/输出。[MIT]
 - [Pipes](https://github.com/joboccara/pipes) - C++ 中集合上表达性代码的管道。[MIT]
 - [Dragonbox](https://github.com/jk-jeon/dragonbox) - C++ 中新的浮点数转字符串转换算法的参考实现。[Apache2/BSL-1.0]
@@ -531,15 +531,15 @@ pageClass: container-page container-columns
 - [Stage](https://github.com/rtv/Stage) - 移动机器人模拟器。[GPL2]
 - [faker-cxx](https://github.com/cieslarmichal/faker-cxx) - 用于生成测试和开发用假（但真实）数据的 C++20 Faker 库。[MIT]
 - [CRCpp](https://github.com/d-bahr/CRCpp) - 易用且快速的 C++ CRC 库。[BSD-3-Clause]
-- [value-category-cheatsheet](https://github.com/jeaye/value-category-cheatsheet) - 关于左值、右值等内容的 PDF 速查表。[Jank copyleft]
-- [happly](https://github.com/nmwsharp/happly) - 用于 PLY 文件格式的 C++ 头文件解析器。轻松解析 .ply 文件！[MIT]
+- [value-category-cheatsheet](https://github.com/jeaye/value-category-cheatsheet) - 一份关于左值、右值等内容的 PDF 速查表。[Jank copyleft]
+- [happly](https://github.com/nmwsharp/happly) - 用于 PLY 文件格式的 C++ 头文件解析器。愉快地解析 .ply 文件！[MIT]
 - [fccf](https://github.com/p-ranav/fccf) - 递归搜索目录以查找匹配搜索字符串的 C/C++ 源代码的命令行工具。[MIT]
-- [RapidFuzz](https://github.com/rapidfuzz/rapidfuzz-cpp) - 使用 Levenshtein 距离在 C++ 中快速模糊字符串匹配。[MIT] [网站](https://rapidfuzz.github.io/rapidfuzz-cpp/)
+- [RapidFuzz](https://github.com/rapidfuzz/rapidfuzz-cpp) - 使用 Levenshtein 距离的 C++ 快速模糊字符串匹配。[MIT] [网站](https://rapidfuzz.github.io/rapidfuzz-cpp/)
 - [libpopcnt](https://github.com/kimwalisch/libpopcnt) - 快速的 C/C++ 位计数库。[BSD-2-Clause]
 - [cpp-lazy](https://github.com/MarcDirven/cpp-lazy) - 适用于 C++11/14/17/20 的快速简便的惰性求值库。[MIT]
 - [Spicy](https://github.com/zeek/spicy) - 用于解析协议和文件的 C++ 解析器生成器。[BSD] [网站](https://docs.zeek.org/projects/spicy/en/latest/)
 - [The RaBitQ Library](https://github.com/VectorDB-NTU/RaBitQ-Library) - 一个轻量级的 RaBitQ 算法库。[Apache-2.0] [网站](https://vectordb-ntu.github.io/RaBitQ-Library/)
-- [Hexi](https://github.com/EmberEmu/Hexi) - 仅头文件的轻量级 C++ 库，用于二进制流和序列化。[Apache-2.0/MIT]
+- [Hexi](https://github.com/EmberEmu/Hexi) - 仅头文件的轻量级 C++ 二进制流与序列化库。[Apache-2.0/MIT]
 - [KOMIHASH](https://github.com/avaneev/komihash) - 非常快速、高质量的哈希函数，支持离散增量和流式哈希。[MIT]
 - [MPH](https://github.com/qlibs/mph) - C++20 [最小] 静态完美哈希库。[MIT]
 - [minja.hpp](https://github.com/google/minja) - 一个用于 LLM 聊天模板的极简 C++ Jinja 模板引擎。[MIT]
@@ -563,15 +563,15 @@ pageClass: container-page container-columns
 - [Boost.Signals2](https://github.com/boostorg/signals2) - 托管信号与槽系统的实现。[Boost] [网站](https://boost.org/libs/signals2)
 - [access_profiler](https://github.com/arvidn/access_profiler) - 用于统计 C++ 程序中成员变量访问次数的工具。[GPL3]
 - [QtVerbalExpressions](https://github.com/VerbalExpressions/QtVerbalExpressions) - 这个 Qt 库基于 C++ VerbalExpressions 库。[MIT]
-- [xjb](https://github.com/xjb714/xjb) - 一种快速的浮点数转字符串算法。[Apache-2.0]
+- [xjb](https://github.com/xjb714/xjb) - 一个快速的浮点数转字符串算法。[Apache-2.0]
 - [libevil](https://github.com/avati/libevil) - 邪恶的许可证管理器。[GPLv3]
 - [tgbotxx](https://github.com/baderouaich/tgbotxx) - Telegram 机器人 C++ 库。[MIT]
 - [VarTypes](https://github.com/szi/vartypes) - 一个功能丰富、面向对象的框架，用于在 C++ / Qt4 中管理变量。[LGPL]
-- [American fuzzy lop](https://lcamtuf.coredump.cx/afl/) - 又名 afl-fuzz——一种疯狂的模糊测试工具，给定时间和最小示例输入即可自动发现漏洞。[Apache2]
-- [Better String](https://bstring.sourceforge.net) - C 语言字符串库的替代品，功能更强大且无缓冲区溢出问题。同时包含 C++ 封装。[BSD, GPL2]
+- [American fuzzy lop](https://lcamtuf.coredump.cx/afl/) - 又名 afl-fuzz —— 一种疯狂的模糊测试工具，给定时间和最小示例输入即可自动发现漏洞。[Apache2]
+- [Better String](https://bstring.sourceforge.net) - C 语言字符串库的替代方案，功能更强大且不存在缓冲区溢出问题，同时包含 C++ 封装。[BSD, GPL2]
 - [casacore](https://code.google.com/p/casacore/) - 源自 aips++ 的一组 C++ 核心库。[LGPL]
 - [Cheat Sheets of HackingCPP](https://hackingcpp.com/cpp/cheat_sheets.html) - 关于算法、视图、容器、随机性等的实用速查表和图表。
-- [FastFormat](https://www.fastformat.org) - 受 log4j 和 Pantheios 启发的快速、安全的 C++ 格式化库。[简化 BSD]
+- [FastFormat](https://www.fastformat.org) - 受 log4j 和 Pantheios 启发的快速、安全的 C++ 格式化库。[Simplified BSD]
 - [libusb](https://libusb.info/) - 一个通用的 USB 库，允许便携式访问 USB 设备。[LGPL2]
 - [Scintilla](https://scintilla.org/) - 一个免费的源代码编辑组件。[MIT]
 - [sigslot](https://sigslot.sourceforge.net/) - C++ 信号/槽库。[公共领域]
@@ -588,24 +588,24 @@ pageClass: container-page container-columns
 - [Tink](https://github.com/google/tink) - 一个多语言、跨平台的库，提供安全、易于正确使用且难以滥用的加密API。[Apache-2.0]
 - [mbedTLS](https://github.com/ARMmbed/mbedtls) - 一个开源、可移植、易用、可读且灵活的SSL库，前身为PolarSSL。[Apache2] [网站](https://tls.mbed.org/)
 - [Crypto++](https://github.com/weidai11/cryptopp) - 一个免费的C++密码方案类库。[Boost] [网站](https://www.cryptopp.com/)
-- [Tiny AES in C](https://github.com/kokke/tiny-AES-c) - 小巧便携的C语言AES128/192/256实现。[PublicDomain]
+- [Tiny AES in C](https://github.com/kokke/tiny-AES-c) - 小巧便携的 C 语言 AES128/192/256 实现。[PublicDomain]
 - [s2n](https://github.com/awslabs/s2n) - TLS/SSL协议的一种实现。[Apache]
-- [crypto-algorithms](https://github.com/B-Con/crypto-algorithms) - 标准加密算法（AES、SHA等）的C语言基本实现。[PublicDomain]
+- [crypto-algorithms](https://github.com/B-Con/crypto-algorithms) - 标准加密算法（AES、SHA 等）的 C 语言基础实现。[PublicDomain]
 - [Themis](https://github.com/cossacklabs/themis) - 用于轻松实现数据安全的加密库，提供对称和非对称加密、具有前向保密的安全套接字，适用于移动和服务器平台。[Apache2]
 - [LibTomCrypt](https://github.com/libtom/libtomcrypt) - 一个相当全面、模块化且可移植的加密工具包。[WTFPL]
 - [micro-ecc](https://github.com/kmackay/micro-ecc) - 适用于8位、32位和64位处理器的小型快速ECDH和ECDSA实现。[BSD-2-Clause]
-- [sha1collisiondetection](https://github.com/cr-marcstevens/sha1collisiondetection) - 用于检测文件中SHA-1碰撞的库和命令行工具。[MIT]
-- [stduuid](https://github.com/mariusbancila/stduuid) - 一个C++17跨平台的UUID实现。[MIT]
+- [sha1collisiondetection](https://github.com/cr-marcstevens/sha1collisiondetection) - 用于检测文件中 SHA-1 冲突的库和命令行工具。[MIT]
+- [stduuid](https://github.com/mariusbancila/stduuid) - 一个 C++17 跨平台 UUID 实现。[MIT]
 - [libhydrogen](https://github.com/jedisct1/libhydrogen) - 一个轻量、安全、易用的加密库，适用于资源受限环境。[ISC]
 - [tiny-ECDH-c](https://github.com/kokke/tiny-ECDH-c) - C语言中ECDH密钥协商协议的小型可移植实现。[PublicDomain]
-- [Qt-Secret](https://github.com/QuasarApp/Qt-Secret) - 基于Qt的C++项目简单加密库。[LGPL]
-- [digestpp](https://github.com/kerukuro/digestpp) - C++11头文件-only消息摘要（哈希）库。[PublicDomain]
+- [Qt-Secret](https://github.com/QuasarApp/Qt-Secret) - 基于 Qt 的简单加密库，适用于 C++ 项目。[LGPL]
+- [digestpp](https://github.com/kerukuro/digestpp) - C++11 头文件版消息摘要（哈希）库。[PublicDomain]
 - [retter](https://github.com/MaciejCzyzewski/retter) - 一组与加密相关的哈希函数、密码、工具、库和材料。
 - [HEhub](https://github.com/primihub/HEhub) - 一个用于同态加密及其应用的库。[Apache2]
 - [aes-stream](https://github.com/jedisct1/aes-stream) - 一个基于AES的快速流密码C语言实现。[ISC]
 - [Bcrypt](https://bcrypt.sourceforge.net/) - 一个跨平台文件加密工具。加密文件在所有支持的操作系统和处理器上可移植。[BSD]
 - [BeeCrypt](https://beecrypt.sourceforge.net/) - 一个可移植且快速的密码学库。[LGPLv2.1+]
-- [BoringSSL](https://boringssl.googlesource.com/boringssl) - OpenSSL的一个分支，旨在满足Google的需求。[Apache2]
+- [BoringSSL](https://boringssl.googlesource.com/boringssl) - OpenSSL 的一个分支，旨在满足 Google 的需求。[Apache2]
 - [Botan](https://botan.randombit.net/) - 一个C++密码学库。[BSD-2]
 - [GnuPG](https://www.gnupg.org/) - OpenPGP标准的完整且免费实现。[GPL]
 - [GnuTLS](https://www.gnutls.org/) - 一个实现SSL、TLS和DTLS协议的安全通信库。[LGPL2.1]
@@ -673,28 +673,28 @@ pageClass: container-page container-columns
 - [glog](https://github.com/google/glog) - Google 日志模块的 C++ 实现。
 - [Quill](https://github.com/odygrd/quill) - 异步跨平台低延迟日志库。[MIT]
 - [plog](https://github.com/SergiusTheBest/plog) - 可移植且简单的 C++ 日志，代码少于 1000 行。[MPL2]
-- [loguru](https://github.com/emilk/loguru) - 一个轻量级的 C++ 日志库。[PublicDomain]
+- [loguru](https://github.com/emilk/loguru) - 一个轻量级 C++ 日志库。[PublicDomain]
 - [log4cplus](https://github.com/log4cplus/log4cplus) - 一个易于使用的 C++ 日志 API，提供线程安全、灵活且任意细粒度的日志管理和配置控制。[BSD & Apache2]
 - [fmtlog](https://github.com/MengRao/fmtlog) - 一个性能卓越的 fmtlib 风格日志库，延迟以纳秒计。[MIT]
-- [G3log](https://github.com/KjellKod/g3log) - 具有动态接收器的异步日志器。[PublicDomain]
+- [G3log](https://github.com/KjellKod/g3log) - 支持动态接收器的异步日志器。[PublicDomain]
 - [BqLog](https://github.com/Tencent/BqLog) - 一个轻量级、高性能的日志系统，用于“王者荣耀”等项目。[Apache-2.0]
 - [reckless](https://github.com/mattiasflodin/reckless) - 低延迟、高吞吐量的异步 C++ 日志库。[MIT]
 - [lwlog](https://github.com/ChristianPanov/lwlog) - 非常快速的同步和异步 C++17 日志库。[MIT]
-- [Boost.Log](https://github.com/boostorg/log) - 设计为非常模块化和可扩展。[Boost] [网站](https://boost.org/libs/log)
+- [Boost.Log](https://github.com/boostorg/log) - 设计为高度模块化和可扩展。[Boost] [网站](https://boost.org/libs/log)
 - [Blackhole](https://github.com/3Hren/blackhole) - 基于属性的日志框架，设计为快速、模块化且高度可定制。[MIT]
 - [ng-log](https://github.com/ng-log/ng-log) - 用于应用程序级日志的 C++14 库。[BSD-3-Clause]
 - [haclog](https://github.com/MuggleWei/haclog) - 一个极快的纯 C 日志库。[MIT]
 - [logfault](https://github.com/jgaa/logfault) - 一个简单、优雅且高效的 C++ 仅头文件日志库。[MIT]
-- [Abseil Logging](https://abseil.io/docs/cpp/guides/logging) - Abseil 日志库提供向 stderr、文件或其他接收器写入日志消息的功能。[Apache-2.0]
+- [Abseil Logging](https://abseil.io/docs/cpp/guides/logging) - Abseil 日志库提供了将日志消息写入 stderr、文件或其他接收器的功能。[Apache-2.0]
 - [Log4cpp](https://log4cpp.sourceforge.net/) - 一个 C++ 类库，用于灵活地记录到文件、syslog、IDSA 和其他目标。[LGPL]
 - [templog](https://www.templog.org/) - 一个非常小巧轻量的 C++ 库，可用于向 C++ 应用程序添加日志功能。[Boost]
-- [P7Baical](https://baical.net/p7.html) - 一个开源跨平台库，用于以极少的 CPU 和内存使用量高速发送遥测和跟踪数据。[LGPL]
+- [P7Baical](https://baical.net/p7.html) - 一个开源跨平台库，用于以极低的 CPU 和内存占用高速发送遥测和跟踪数据。[LGPL]
 :::
 
 ::: masonry
 ## 压缩
 > 压缩和归档库
-- [zstd](https://github.com/facebook/zstd) - Zstandard - 快速实时压缩算法。由Facebook开发。[BSD]
+- [zstd](https://github.com/facebook/zstd) - Zstandard - 快速实时压缩算法。由 Facebook 开发。[BSD]
 - [Brotli](https://github.com/google/brotli) - Brotli 压缩格式。由 Google 开发。[MIT]
 - [LZ4](https://github.com/lz4/lz4) - 极速压缩算法。[BSD] [网站](https://www.lz4.org/)
 - [libarchive](https://github.com/libarchive/libarchive) - 多格式归档和压缩库。[New BSD] [网站](https://www.libarchive.org/)
@@ -715,10 +715,10 @@ pageClass: container-page container-columns
 - [LZAV](https://github.com/avaneev/lzav) - 快速内存数据压缩算法。[MIT]
 - [FastLZ](https://github.com/ariya/FastLZ) - 小巧且可移植的字节对齐 LZ77 压缩。[MIT]
 - [ZXC](https://github.com/hellobertrand/zxc) - 高性能非对称无损压缩。[BSD-3-Clause]
-- [Rapidgzip](https://github.com/mxmlnkn/rapidgzip) - 面向现代多核机器的Gzip解压与随机访问。[Apache-2/MIT]
+- [Rapidgzip](https://github.com/mxmlnkn/rapidgzip) - 面向现代多核机器的 Gzip 解压与随机访问。[Apache-2/MIT]
 - [Kanzi](https://github.com/flanglet/kanzi-cpp) - 一个用 C++ 实现的现代、模块化、可移植且高效的无损数据压缩器。[Apache-2.0]
 - [misa77](https://github.com/welcome-to-the-sunny-side/misa77) - 以良好压缩比实现极速解压。[MIT]
-- [LZSSE-SIMDe](https://github.com/nemequ/LZSSE-SIMDe) - LZSSE压缩的可移植SIMD实现。[BSD-2-Clause]
+- [LZSSE-SIMDe](https://github.com/nemequ/LZSSE-SIMDe) - LZSSE 压缩的可移植 SIMD 实现。[BSD-2-Clause]
 - [LZMAT](https://github.com/nemequ/lzmat) - 一个极速的实时无损数据压缩库。[GPL]
 - [bzip2](https://www.bzip.org/) - 一个免费、无专利、高质量的数据压缩器。[BSD]
 - [KArchive](https://api.kde.org/karchive-index.html) - 一个用于创建、读取、写入和操作 zip 和 tar 等文件归档的库。它还通过 QIODevice 的子类提供透明的数据压缩和解压缩，使用 gzip 等格式。[LGPL]
@@ -727,7 +727,7 @@ pageClass: container-page container-columns
 - [PhysicsFS](https://icculus.org/physfs/) - 一个提供对各种归档的抽象访问的库。它旨在用于视频游戏，设计上受到 Quake 3 文件子系统的启发。[zlib]
 - [Snappy](https://google.github.io/snappy/) - 一个快速的压缩/解压器。[BSD]
 - [ZLib](https://zlib.net/) - 一个非常紧凑的数据流压缩库。[zlib]
-- [ZZIPlib](https://zziplib.sourceforge.net/) - 提供对ZIP归档的读取访问。[MPL/LGPL]
+- [ZZIPlib](https://zziplib.sourceforge.net/) - 提供对 ZIP 归档的读取访问。[MPL/LGPL]
 :::
 
 ::: masonry
@@ -737,11 +737,11 @@ pageClass: container-page container-columns
 - [Sccache](https://github.com/mozilla/sccache) - 一个快速的 C/C++ 编译器缓存，支持跨平台和云存储选项。
 - [Bear](https://github.com/rizsotto/Bear) - 一个为 clang 工具生成编译数据库的工具。[GPLv3]
 - [awesome-cmake](https://github.com/onqtam/awesome-cmake) - 一份精选的 CMake 脚本、模块和资源列表。
-- [clib](https://github.com/clibs/clib) - C 编程语言的包管理器。[MIT]
+- [clib](https://github.com/clibs/clib) - C 语言的包管理器。[MIT]
 - [cmake-examples](https://github.com/pr0g/cmake-examples) - 一个针对各种场景的有用 CMake 示例集合。[MIT]
 - [CPM](https://github.com/iauns/cpm) - 一个基于 CMake 和 Git 的 C++ 包管理器。
 - [tundra](https://github.com/deplinenoise/tundra) - 高性能代码构建系统，旨在为即使非常大的软件项目提供最佳的增量构建时间。
-- [Cget](https://github.com/pfultz2/cget) - CMake 包检索。[Boost] [网站](https://cget.readthedocs.io)
+- [Cget](https://github.com/pfultz2/cget) - CMake 包获取工具。[Boost] [网站](https://cget.readthedocs.io)
 - [boost-cmake](https://github.com/Orphis/boost-cmake) - Boost 库的 CMake 模块。[BSD-3-Clause]
 - [Sconsolidator](https://github.com/IFS-HSR/SConsolidator) - 用于 Eclipse CDT 的 Scons 构建系统集成。
 - [Bazel](https://bazel.build) - 来自 Google 的多语言、快速且可扩展的构建系统。[Apache]
@@ -787,7 +787,7 @@ pageClass: container-page container-columns
 ::: masonry
 ## 文章
 > 精彩的 C++ 相关文章。
-- [modern-cpp-features](https://github.com/AnthonyCalandra/modern-cpp-features) - 现代 C++ 语言和库特性速查表。
+- [modern-cpp-features](https://github.com/AnthonyCalandra/modern-cpp-features) - 现代 C++ 语言与库特性速查表。
 - [CppCon 2014 Presentation Materials](https://github.com/CppCon/CppCon2014) - CppCon 2014 演示材料。
 - [CppCon 2017 Presentation Materials](https://github.com/CppCon/CppCon2017) - CppCon 2017 演示材料。
 - [CppCon 2016 Presentation Materials](https://github.com/CppCon/CppCon2016) - CppCon 2016 演示材料。
@@ -798,18 +798,18 @@ pageClass: container-page container-columns
 - [C++ Compilation](https://github.com/green7ea/cpp-compilation) - C++ 编译过程的简要说明。
 - [cpp17_in_TTs](https://github.com/tvaneerd/cpp17_in_TTs) - C++17 特性描述，主要以“Tony Tables”形式呈现。
 - [CppCon 2022 Presentation Materials](https://github.com/CppCon/CppCon2022) - CppCon 2022 演示材料。
-- [C++Now 2017 Presentations](https://github.com/boostcon/cppnow_presentations_2017) - 在 C++Now 2017 上展示的演示材料。
-- [C++Now 2014 Presentations](https://github.com/boostcon/cppnow_presentations_2014) - 在 C++Now 2014 上展示的演示材料。
+- [C++Now 2017 Presentations](https://github.com/boostcon/cppnow_presentations_2017) - C++Now 2017 上展示的演示材料。
+- [C++Now 2014 Presentations](https://github.com/boostcon/cppnow_presentations_2014) - C++Now 2014 上展示的演示材料。
 - [CppCon 2023 Presentation Materials](https://github.com/CppCon/CppCon2023) - CppCon 2023 演示材料。
-- [C++Now 2015 Presentations](https://github.com/boostcon/cppnow_presentations_2015) - 在 C++Now 2015 上展示的演示材料。
-- [C++Now 2013 Presentations](https://github.com/boostcon/cppnow_presentations_2013) - 在 C++Now 2013 上展示的演示材料。
-- [C++Now 2012 Presentations](https://github.com/boostcon/cppnow_presentations_2012) - 在 C++Now 2012 上展示的演示材料。
-- [C++Now 2018 Presentations](https://github.com/boostcon/cppnow_presentations_2018) - 在 C++Now 2018 上展示的演示材料。
+- [C++Now 2015 Presentations](https://github.com/boostcon/cppnow_presentations_2015) - C++Now 2015 上展示的演示材料。
+- [C++Now 2013 Presentations](https://github.com/boostcon/cppnow_presentations_2013) - C++Now 2013 上展示的演示材料。
+- [C++Now 2012 Presentations](https://github.com/boostcon/cppnow_presentations_2012) - C++Now 2012 上展示的演示材料。
+- [C++Now 2018 Presentations](https://github.com/boostcon/cppnow_presentations_2018) - C++Now 2018 上展示的演示材料。
 - [CppCon 2021 Presentation Materials](https://github.com/CppCon/CppCon2021) - CppCon 2021 演示材料。
-- [C++Now 2019 Presentations](https://github.com/boostcon/cppnow_presentations_2019) - 在 C++Now 2019 上展示的演示材料。
+- [C++Now 2019 Presentations](https://github.com/boostcon/cppnow_presentations_2019) - C++Now 2019 上展示的演示材料。
 - [C++Now 2023 Presentations](https://github.com/boostcon/cppnow_presentations_2023) - C++Now 2023 演示材料。
-- [C++Now 2016 Presentations](https://github.com/boostcon/cppnow_presentations_2016) - 在 C++Now 2016 上展示的演示材料。
-- [C++Now 2021 Presentations](https://github.com/boostcon/cppnow_presentations_2021) - 在 C++Now 2021 上展示的演示材料。
+- [C++Now 2016 Presentations](https://github.com/boostcon/cppnow_presentations_2016) - C++Now 2016 上展示的演示材料。
+- [C++Now 2021 Presentations](https://github.com/boostcon/cppnow_presentations_2021) - C++Now 2021 上展示的演示材料。
 - [C++Now 2022 Presentations](https://github.com/boostcon/cppnow_presentations_2022) - C++Now 2022 演示材料。
 - [All C++20 core language features with examples](https://oleksandrkvl.github.io/2021/04/02/cpp-20-overview.html) - 所有 C++20 核心语言特性参考，附示例。
 - [Memory Footprint of GUI Toolkits](https://szibele.com/memory-footprint-of-gui-toolkits/) - 各种 GUI 工具包内存占用对比。
@@ -831,7 +831,7 @@ pageClass: container-page container-columns
 - [H2O](https://github.com/h2o/h2o) - 一个优化的 HTTP 服务器，支持 HTTP/1.x 和 HTTP/2，也可作为库使用。[MIT]
 - [ZeroMQ](https://github.com/zeromq/libzmq) - 高速、模块化的异步通信库。 [LGPL3/MPL2] [网站](https://zeromq.org/)
 - [GameNetworkingSockets](https://github.com/ValveSoftware/GameNetworkingSockets) - Valve 开发的基于 UDP 的可靠与不可靠消息传输。面向连接的 API（类似 TCP）。 [BSD-3-Clause]
-- [Proxygen](https://github.com/facebook/proxygen) - Facebook 的 C++ HTTP 库集合，包括一个易于使用的 HTTP 服务器。[BSD]
+- [Proxygen](https://github.com/facebook/proxygen) - Facebook 的 C++ HTTP 库集合，包括一个易用的 HTTP 服务器。[BSD]
 - [C++ REST SDK](https://github.com/Microsoft/cpprestsdk) - C++ REST SDK（以前称为 Casablanca）。[Apache2]
 - [WebSocket++](https://github.com/zaphoyd/websocketpp) - 基于 C++/Boost Asio 的 WebSocket 客户端/服务器库。 [BSD]
 - [cpr](https://github.com/whoshuu/cpr) - 一个现代 C++ HTTP 请求库，接口简单而强大，模仿 Python Requests 模块。[MIT] [网站](https://docs.libcpr.org)
@@ -850,7 +850,7 @@ pageClass: container-page container-columns
 - [c-ares](https://github.com/c-ares/c-ares) - 用于异步 DNS 请求的 C 库。[MIT]
 - [mTCP](https://github.com/mtcp-stack/mtcp) - 面向多核系统的高度可扩展用户级 TCP 协议栈。[修改版 BSD]
 - [PicoHTTPParser](https://github.com/h2o/picohttpparser) - 一个微小、原始、快速的 HTTP 请求/响应解析器。[MIT]
-- [Onion](https://github.com/davidmoreno/onion) - 用 C 编写的 HTTP 服务器库，设计轻量且易于使用。[Apache2/GPL2]
+- [Onion](https://github.com/davidmoreno/onion) - 用 C 编写的 HTTP 服务器库，设计轻量且易用。[Apache2/GPL2]
 - [Restbed](https://github.com/corvusoft/restbed) - C++11 异步 RESTful 框架。[AGPL]
 - [ada](https://github.com/ada-url/ada) - 用现代 C++ 编写的符合 WHATWG 规范的快速 URL 解析器。[Apache-2.0/MIT]
 - [libquic](https://github.com/devsisters/libquic) - 从 Chromium 的 QUIC 实现中提取的 QUIC 协议库。[BSD]
@@ -858,7 +858,7 @@ pageClass: container-page container-columns
 - [CppServer](https://github.com/chronoxor/CppServer) - 超快、低延迟的异步套接字服务器与客户端 C++ 库，支持 TCP、SSL、UDP、HTTP、HTTPS、WebSocket 协议，并解决 10K 连接问题。[MIT]
 - [Boost.Asio](https://github.com/boostorg/asio) - zap：- 用于网络和底层 I/O 编程的跨平台 C++ 库。[Boost] [网站](https://boost.org/libs/asio)
 - [restclient-cpp](https://github.com/mrtazz/restclient-cpp) - 简单的 C++ REST 客户端，封装 libcurl 用于 HTTP 请求。[MIT]
-- [OpenDDS](https://github.com/objectcomputing/OpenDDS) - 对象管理组织（OMG）数据分发服务（DDS）的开源 C++ 实现。[Apache2]
+- [OpenDDS](https://github.com/objectcomputing/OpenDDS) - 对象管理组（OMG）数据分发服务（DDS）的开源 C++ 实现。[Apache2]
 - [TQUIC](https://github.com/tencent/tquic) - 一个高性能、轻量级、跨平台的 QUIC 库，提供 C 和 C++ 接口。 [Apache2]
 - [UCall](https://github.com/unum-cloud/ucall) - 基于 io_uring 的高性能 SIMD 加速 RPC 库。 [Apache2]
 - [Restinio](https://github.com/Stiffstream/restinio) - 仅头文件的 C++14 库，提供嵌入式 HTTP/Websocket 服务器。[BSD]
@@ -870,7 +870,7 @@ pageClass: container-page container-columns
 - [Zyre](https://github.com/zeromq/zyre) - 用于对等应用的局域网集群。 [MPL2]
 - [MQTT-C](https://github.com/LiamBindle/MQTT-C) - 一个可移植的 MQTT C 客户端，适用于嵌入式系统和 PC。[MIT] [网站](https://liambindle.ca/MQTT-C)
 - [Seasocks](https://github.com/mattgodbolt/seasocks) - 简单、小巧、可嵌入的 C++ Web 服务器，支持 WebSockets。[BSD]
-- [WAFer](https://github.com/riolet/WAFer) - 基于 C 语言的超轻量软件平台，用于可扩展的服务器端和网络应用。可以看作是面向 C 程序员的 node.js。 [GPL2]
+- [WAFer](https://github.com/riolet/WAFer) - 基于 C 语言的超轻量软件平台，用于可扩展的服务器端和网络应用。可视为 C 程序员的 node.js。 [GPL2]
 - [tlse](https://github.com/eduardsui/tlse) - 单文件 C 语言 TLS 1.2/1.3 实现，使用 tomcrypt 作为加密库 [BSD-2-Clause]
 - [curlcpp](https://github.com/JosephP91/curlcpp) - 一个面向对象的 C++ CURL（libcurl）封装。[MIT]
 - [Tufão](https://github.com/vinipsmaker/tufao) - 基于 Qt 的 C++ 异步 Web 框架。 [LGPL2]
@@ -880,7 +880,7 @@ pageClass: container-page container-columns
 - [easyhttpcpp](https://github.com/sony/easyhttpcpp) - 索尼开发的跨平台 HTTP 客户端库，提供缓存功能。 [MIT]
 - [Breep](https://github.com/Organic-Code/Breep) - 基于事件的高层 C++14 点对点库。[EUPL-1.1（OSI 批准）]
 - [cpp-netlib/uri](https://github.com/cpp-netlib/uri) - C++ 的 URI 解析/构建库，兼容 RFC 3986 和 RFC 3987。[Boost]
-- [wspp](https://github.com/pinwhell/wspp) - 零依赖、单头文件的现代 WebSocket 客户端与服务器，支持 ws/wss 协议。 [MIT]
+- [wspp](https://github.com/pinwhell/wspp) - 零依赖、单头文件的现代 WebSocket 客户端与服务器，支持 ws/wss。 [MIT]
 - [cofetch](https://github.com/SSARCandy/cofetch) - 基于 libcurl 的 multi 接口和 ASIO 构建的可链式异步 HTTP 客户端。从单一实现支持回调、协程和 future。[MIT]
 - [ACE](https://www.dre.vanderbilt.edu/~schmidt/ACE.html) - C++ 面向对象网络编程工具包。[?MIT?]
 - [AGENT++](https://www.agentpp.com/api/cpp/agent_pp.html) - C++ 框架，提供完整的三语 SNMP v1/2c/3 协议引擎和调度器，用于开发 SNMP 代理。[Apache-2.0]
@@ -900,8 +900,8 @@ pageClass: container-page container-columns
 - [ChakraCore](https://github.com/Microsoft/ChakraCore) - 微软开发的 JavaScript 引擎，可嵌入 nodejs。[MIT]
 - [JerryScript](https://github.com/jerryscript-project/jerryscript) - 面向物联网的超轻量级 JavaScript 引擎。[Apache-2.0] [网站](https://jerryscript.net/)
 - [SWIG](https://github.com/swig/swig) - 一个封装/接口生成器，可将你的 C++ 代码链接到 JavaScript、Perl、PHP、Python、Tcl 和 Ruby。[GPL/输出不受许可] [网站](https://www.swig.org/)
-- [Duktape](https://github.com/svaarala/duktape) - 一个占用空间小的可嵌入 JavaScript 引擎。[MIT] [网站](https://duktape.org)
-- [MicroQuickJS](https://github.com/bellard/mquickjs) - MicroQuickJS（即 MQuickJS）是一款面向嵌入式系统的 JavaScript 引擎。[MIT]
+- [Duktape](https://github.com/svaarala/duktape) - 一个体积紧凑的可嵌入 JavaScript 引擎。[MIT] [网站](https://duktape.org)
+- [MicroQuickJS](https://github.com/bellard/mquickjs) - MicroQuickJS（简称 MQuickJS）是一款面向嵌入式系统的 JavaScript 引擎。[MIT]
 - [Luau](https://github.com/luau-lang/luau) - 一种源自 Lua 的快速、小巧、安全、渐进类型的可嵌入脚本语言。[MIT] [网站](https://luau.org/)
 - [sol2](https://github.com/ThePhD/sol2) - 一个具有高级特性和顶级性能的 C++ <-> Lua API 封装器。[MIT]
 - [JavaCpp](https://github.com/bytedeco/javacpp) - 连接 Java 与原生 C++ 的缺失桥梁。[Apache2]
@@ -916,7 +916,7 @@ pageClass: container-page container-columns
 - [LuaBridge](https://github.com/vinniefalco/LuaBridge) - 一个轻量、无依赖的 Lua 绑定 C++ 库。[MIT]
 - [V7](https://github.com/cesanta/v7) - 一个嵌入式 JavaScript 引擎。[GPL2]
 - [PHP-CPP](https://github.com/CopernicaMarketingSoftware/PHP-CPP) - 用于使用 C++ 构建 PHP 扩展的库。[Apache2] [网站](https://www.php-cpp.com/)
-- [hobbes](https://github.com/Morgan-Stanley/hobbes) - 来自摩根士丹利的语言和嵌入式 JIT 编译器。[Apache-2.0]
+- [hobbes](https://github.com/Morgan-Stanley/hobbes) - 来自摩根士丹利的语言及嵌入式 JIT 编译器。[Apache-2.0]
 - [cppimport](https://github.com/tbenthompson/cppimport) - 直接从 Python 导入 C++ 文件！[MIT]
 - [v8pp](https://github.com/pmed/v8pp) - 仅头文件库，将 C++ 类和函数暴露到 V8 中，以便在 JavaScript 代码中使用。[BOOST] [网站](https://pmed.github.io/v8pp/)
 - [Boost.Python](https://github.com/boostorg/python) - 一个 C++ 库，实现 C++ 与 Python 编程语言之间的无缝互操作。[Boost] [网站](https://boost.org/libs/python)
@@ -929,55 +929,55 @@ pageClass: container-page container-columns
 - [QuickJS](https://bellard.org/quickjs/) - 一个小型且可嵌入的 JavaScript 引擎。[MIT]
 - [SIP](https://riverbankcomputing.com/software/sip/intro) - 用于 Python v2 和 v3 的 C 或 C++ 绑定生成器。[GPL]
 - [V8](https://v8.dev) - 谷歌开发的快速 JavaScript 引擎，可嵌入任何 C++ 应用程序。[BSD]
-- [MuJS](https://codeberg.org/ccxvii/mujs) - 一个用 C 编写的可嵌入 JavaScript 解释器。[ISC] [网站](https://mujs.com)
+- [MuJS](https://codeberg.org/ccxvii/mujs) - 用 C 编写的可嵌入 JavaScript 解释器。[ISC] [网站](https://mujs.com)
 :::
 
 ::: masonry
 ## 图形
 - [bgfx](https://github.com/bkaradzic/bgfx) - 一个跨平台渲染库。[BSD]
-- [GLFW](https://github.com/glfw/glfw) - 一个简单、跨平台的OpenGL管理库。[zlib/libpng]
+- [GLFW](https://github.com/glfw/glfw) - 一个简单、跨平台的 OpenGL 管理库。[zlib/libpng]
 - [assimp](https://github.com/assimp/assimp) - 开放资产导入库（assimp）是一个跨平台的3D模型导入库，旨在为不同的3D资产文件格式提供通用API。[BSD-3-Clause] [网站](https://www.assimp.org)
-- [Skia](https://github.com/google/skia) - 完整的 2D 图形库，用于绘制文本、几何图形和图像。[BSD] [网站](https://skia.org/)
+- [Skia](https://github.com/google/skia) - 一个完整的 2D 图形库，用于绘制文本、几何图形和图像。[BSD] [网站](https://skia.org/)
 - [NanoVG](https://github.com/memononen/nanovg) - 基于 OpenGL 的抗锯齿 2D 矢量绘图库，用于 UI 和可视化。[Zlib]
 - [magnum](https://github.com/mosra/magnum) - 轻量级模块化 C++11/C++14 图形中间件，用于游戏和数据可视化。[MIT] [网站](https://magnum.graphics)
 - [libigl](https://github.com/libigl/libigl) - 简单的 C++ 几何处理库。[MPL2]
 - [urho3d](https://github.com/urho3d/Urho3D) - 跨平台渲染和游戏引擎。[多种不同许可，主要为 MIT]
-- [Diligent Engine](https://github.com/DiligentGraphics/DiligentEngine) - 一个现代跨平台底层3D图形库。[Apache2]
-- [OpenSubdiv](https://github.com/PixarAnimationStudios/OpenSubdiv) - 皮克斯的库，用于在 CPU 和 GPU 上评估和渲染细分曲面。[修改版 Apache2]
-- [Yocto/GL](https://github.com/xelatihy/yocto-gl) - 用于数据驱动物理图形的小型 C++ 库。[MIT]
-- [DirectXTK](https://github.com/Microsoft/DirectXTK) - 用于在C++中编写DirectX 11.x代码的辅助类集合。[MIT]
-- [LLGL](https://github.com/LukasBanana/LLGL) - 低级图形库（LLGL）是现代图形 API 的薄抽象层。[BSD-3-Clause]
+- [Diligent Engine](https://github.com/DiligentGraphics/DiligentEngine) - 一个现代跨平台底层 3D 图形库。[Apache2]
+- [OpenSubdiv](https://github.com/PixarAnimationStudios/OpenSubdiv) - Pixar 的库，用于在 CPU 和 GPU 上评估和渲染细分曲面。[Modified Apache2]
+- [Yocto/GL](https://github.com/xelatihy/yocto-gl) - 用于数据驱动的基于物理的图形的小型 C++ 库。[MIT]
+- [DirectXTK](https://github.com/Microsoft/DirectXTK) - 用于在 C++ 中编写 DirectX 11.x 代码的辅助类集合。[MIT]
+- [LLGL](https://github.com/LukasBanana/LLGL) - Low Level Graphics Library (LLGL) 是现代图形 API 的薄抽象层。[BSD-3-Clause]
 - [olive.c](https://github.com/tsoding/olive.c) - 简单的 2D 图形库。[MIT]
-- [Blend2D](https://github.com/blend2d/blend2d) - 由JIT编译器驱动的2D矢量图形引擎。[Zlib] [网站](https://blend2d.com/)
-- [ThorVG](https://github.com/thorvg/thorvg) - 平台无关的便携库，支持绘制基于矢量的场景和动画，包括 SVG 和 Lottie。[MIT] [网站](https://www.thorvg.org/)
-- [herebedragons](https://github.com/kosua20/herebedragons) - 使用各种引擎、框架或 API 实现的基础 3D 场景。[MIT] [网站](https://simonrodriguez.fr/dragon/)
+- [Blend2D](https://github.com/blend2d/blend2d) - 由 JIT 编译器驱动的 2D 矢量图形引擎。[Zlib] [网站](https://blend2d.com/)
+- [ThorVG](https://github.com/thorvg/thorvg) - 一个平台无关的可移植库，用于绘制基于矢量的场景和动画，包括 SVG 和 Lottie。[MIT] [网站](https://www.thorvg.org/)
+- [herebedragons](https://github.com/kosua20/herebedragons) - 一个使用各种引擎、框架或 API 实现的基础 3D 场景。[MIT] [网站](https://simonrodriguez.fr/dragon/)
 - [Horde3D](https://github.com/horde3d/Horde3D) - 一个小型 3D 渲染和动画引擎。[EPL]
 - [Ion](https://github.com/google/ion) - 一套小巧高效的库，用于构建使用 3D 图形的跨平台客户端或服务器应用程序。[Apache2] [网站](https://google.github.io/ion/)
 - [TinySpline](https://github.com/msteinbeck/tinyspline) - 一个小而强大的 ANSI C 库，用于插值、变换和查询任意 NURBS、B 样条和贝塞尔曲线。[MIT]
-- [LunaSVG](https://github.com/sammycage/lunasvg) - 独立的 C++ SVG 渲染库。[MIT]
-- [MESHLIB](https://github.com/meshinspector/meshlib) - 提升 3D 数据处理效率的 SDK。[免费/商业] [网站](https://meshlib.io/)
-- [Harfang 3D](https://github.com/harfang3d/harfang3d) - 可用于C++、Python、Lua和Go的3D可视化库。基于BGFX。[GPLv3/LGPLv3/专有] [网站](https://www.harfang3d.com)
-- [Partio](https://github.com/wdas/partio) - 用于处理粒子数据的库，支持大多数常见文件格式。[修改版 BSD]
+- [LunaSVG](https://github.com/sammycage/lunasvg) - 一个独立的 C++ SVG 渲染库。[MIT]
+- [MESHLIB](https://github.com/meshinspector/meshlib) - 一个提升 3D 数据处理效率的 SDK。[免费/商业] [网站](https://meshlib.io/)
+- [Harfang 3D](https://github.com/harfang3d/harfang3d) - 可用于 C++、Python、Lua 和 Go 的 3D 可视化库。基于 BGFX。[GPLv3/LGPLv3/专有] [网站](https://www.harfang3d.com)
+- [Partio](https://github.com/wdas/partio) - 用于处理粒子数据的库，支持大多数常见文件格式。[Modified BSD]
 - [micro-gl](https://github.com/micro-gl/micro-gl) - 实时、可嵌入、仅头文件的 C++11 CPU 矢量图形库。无需标准库、FPU 和 GPU。[自定义] [网站](https://micro-gl.github.io/docs/microgl)
 - [GLFWPP](https://github.com/janekb04/glfwpp) - 一个轻薄的现代C++17头文件GLFW包装器。[MIT]
-- [C-Turtle](https://github.com/walkerje/C-Turtle) - 一个C++11头文件海龟图形库，作为CImg的包装器。[MIT]
+- [C-Turtle](https://github.com/walkerje/C-Turtle) - 一个 C++11 仅头文件的乌龟图形库，作为 CImg 的包装器。[MIT]
 - [Cairo](https://www.cairographics.org/) - 一个支持多种输出设备的2D图形库。[LGPL2或Mozilla MPL]
-- [Irrlicht](https://irrlicht.sourceforge.net/) - 用 C++ 编写的高性能实时 3D 引擎。[zlib]
+- [Irrlicht](https://irrlicht.sourceforge.net/) - 一个用 C++ 编写的高性能实时 3D 引擎。[zlib]
 - [Ogre 3D](https://github.com/OGRECave) - zap：一个面向场景、实时、灵活的 3D 渲染引擎（而非游戏引擎），用 C++ 编写。[MIT] [网站](https://www.ogre3d.org)
-- [OpenSceneGraph](https://www.openscenegraph.org/) - 开源高性能 3D 图形工具包。[OSGPL]
+- [OpenSceneGraph](https://www.openscenegraph.org/) - 一个开源高性能 3D 图形工具包。[OSGPL]
 - [OpenVDB](https://www.openvdb.org/) - 用于存储、编辑和渲染体积数据集的库和工具。[MPL2]
-- [Panda3D](https://www.panda3d.org/) - 用于 Python 和 C++ 的 3D 渲染和游戏开发框架。[BSD]
+- [Panda3D](https://www.panda3d.org/) - 一个用于 Python 和 C++ 的 3D 渲染和游戏开发框架。[BSD]
 :::
 
 ::: masonry
 ## 多媒体
-- [SDL](https://github.com/libsdl-org/SDL) - zap：- 简单直接媒体层。[zlib] [网站](https://libsdl.org)
+- [SDL](https://github.com/libsdl-org/SDL) - zap：- 简单 DirectMedia 层。[zlib] [网站](https://libsdl.org)
 - [SFML](https://github.com/SFML/SFML) - zap：- 简单快速多媒体库。[zlib] [网站](https://www.sfml-dev.org/)
 - [QtAv](https://github.com/wang-bin/QtAV) - 基于 Qt 和 FFmpeg 的多媒体播放框架，可轻松编写播放器。[LGPL] [网站](https://wang-bin.github.io/QtAV/)
 - [TagLib](https://github.com/taglib/taglib) - 用于读取和编辑多种流行音频格式元数据的库。[LGPL/MPL] [网站](https://taglib.org/)
 - [icey](https://github.com/nilstate/icey) - 实时媒体栈，以及用于 RTSP 摄取、媒体处理、信令、TURN 和浏览器交付的轻量级 libwebrtc 替代方案，使用 C++20 构建。[LGPL v2.1+]
 - [libass](https://github.com/libass/libass) - ASS/SSA 字幕格式的便携式字幕渲染器。[ISC]
-- [libav](https://github.com/libav/libav) - 用于处理多媒体内容（如音频、视频、字幕和相关元数据）的库和工具集合。[LGPL v2.1+ 及其他] [网站](https://www.libav.org/)
+- [libav](https://github.com/libav/libav) - 用于处理多媒体内容（如音频、视频、字幕及相关元数据）的库和工具集合。[LGPL v2.1+ 及其他] [网站](https://www.libav.org/)
 - [MediaInfoLib](https://github.com/MediaArea/MediaInfoLib) - 便捷统一显示视频和音频文件最相关的技术和标签数据。[BSD]
 - [GStreamer](https://gstreamer.freedesktop.org/) - 用于构建媒体处理组件图的库。[LGPL]
 - [LIVE555 Streaming Media](https://www.live555.com/liveMedia/) - 使用开放标准协议（RTP/RTCP、RTSP、SIP）的多媒体流媒体库。[LGPL]
@@ -987,7 +987,7 @@ pageClass: container-page container-columns
 ::: masonry
 ## 静态代码分析
 > 通过代码分析提升质量、减少缺陷的工具列表
-- [Infer](https://github.com/facebook/infer) - 用于 Java、C 和 Objective-C 的静态分析器。[BSD]
+- [Infer](https://github.com/facebook/infer) - 适用于 Java、C 和 Objective-C 的静态分析器。[BSD]
 - [include-what-you-use](https://github.com/include-what-you-use/include-what-you-use) - 与 clang 配合使用，分析 C 和 C++ 源文件中 include 的工具。[网站](https://include-what-you-use.org/)
 - [IKOS](https://github.com/NASA-SW-VnV/ikos) - 基于抽象解释理论的 C/C++ 静态分析器。[NOSA 1.3]
 - [CodeChecker](https://github.com/Ericsson/codechecker) - 用于 Clang Static Analyzer 和 Clang-Tidy 的分析器工具、缺陷数据库和查看器扩展。[Apache-2.0]
@@ -1007,22 +1007,22 @@ pageClass: container-page container-columns
 
 ::: masonry
 ## 物理
-> 动力学仿真引擎
-- [Bullet](https://github.com/bulletphysics/bullet3) - 一个用于游戏的3D物理引擎。[zlib] [网站](https://bulletphysics.org)
+> 动力学模拟引擎
+- [Bullet](https://github.com/bulletphysics/bullet3) - 用于游戏的 3D 物理引擎。[zlib] [网站](https://bulletphysics.org)
 - [Jolt Physics](https://github.com/jrouwe/JoltPhysics) - 一个多核友好的刚体物理与碰撞检测库。[MIT]
-- [Box2D](https://github.com/erincatto/Box2D) - 一个用于游戏的2D物理引擎。[BSD类]
-- [LiquidFun](https://github.com/google/liquidfun) - 一个用于游戏的2D物理引擎。[BSD类]
-- [Project Chrono](https://github.com/projectchrono/chrono) - 一个开源的多物理场仿真引擎。[BSD-3-Clause] [网站](https://projectchrono.org/)
+- [Box2D](https://github.com/erincatto/Box2D) - 用于游戏的 2D 物理引擎。[BSD 类]
+- [LiquidFun](https://github.com/google/liquidfun) - 用于游戏的 2D 物理引擎。[BSD 类]
+- [Project Chrono](https://github.com/projectchrono/chrono) - 一个开源多物理场仿真引擎。[BSD-3-Clause] [网站](https://projectchrono.org/)
 - [Simbody](https://github.com/simbody/simbody) - 高性能C++多体动力学/物理库，用于模拟铰接式生物力学和机械系统，如车辆、机器人和人体骨骼。[Apache2]
 - [PhysX](https://github.com/NVIDIAGameWorks/PhysX-3.4) - 由Nvidia开发的实时物理引擎中间件SDK，作为Nvidia GameWorks软件套件的一部分。[BSD-3-Clause]
 - [Chipmunk](https://github.com/slembcke/Chipmunk2D) - 一个快速且轻量的2D游戏物理库。[MIT] [网站](https://chipmunk-physics.net/)
-- [tungsten](https://github.com/tunabrain/tungsten) - 一个用C++编写的高性能基于物理的渲染器。[zlib]
+- [tungsten](https://github.com/tunabrain/tungsten) - 一个高性能的基于物理的 C++ 渲染器。[zlib]
 - [Kratos](https://github.com/KratosMultiphysics/Kratos) - 用于构建并行、多学科仿真软件的框架，注重模块化、可扩展性和高性能。[BSD] [网站](https://www.cimne.com/kratos/)
-- [SOFA](https://github.com/sofa-framework/sofa) - SOFA是一个面向实时仿真的开源框架，重点在于医学仿真。[LGPL] [网站](https://www.sofa-framework.org)
+- [SOFA](https://github.com/sofa-framework/sofa) - SOFA 是一个面向实时仿真的开源框架，重点在于医学仿真。[LGPL] [网站](https://www.sofa-framework.org)
 - [Newton Dynamics](https://github.com/MADEAPPS/newton-dynamics) - 一个用于物理环境实时仿真的集成解决方案。[zlib]
-- [Quantum++](https://github.com/vsoftco/qpp) - 一个现代C++11量子计算库。[MIT]
+- [Quantum++](https://github.com/vsoftco/qpp) - 一个现代 C++11 量子计算库。[MIT]
 - [ofxBox2d](https://github.com/vanderlin/ofxBox2d) - Box2D的openFrameworks封装。[BSD类]
-- [QuarkPhysics](https://github.com/erayzesen/QuarkPhysics) - 一个2D软体和刚体物理引擎。[MIT]
+- [QuarkPhysics](https://github.com/erayzesen/QuarkPhysics) - 一个 2D 软体和刚体物理引擎。[MIT]
 - [PlayRho](https://github.com/louis-langholtz/PlayRho) - 一个交互式物理引擎与库。[Zlib]
 - [ODE](https://www.ode.org/) - Open Dynamics Engine——一个用于模拟刚体动力学的开源高性能库。[BSD&LGPL]
 :::
@@ -1030,57 +1030,57 @@ pageClass: container-page container-columns
 ::: masonry
 ## 数学
 - [Dlib](https://github.com/davisking/dlib) - zap：一个现代 C++11 机器学习、计算机视觉、数值优化和深度学习工具包。[Boost] [网站](https://dlib.net/)
-- [GLM](https://github.com/g-truc/glm) - 仅头文件的C++数学库，与OpenGL的GLSL数学匹配并可互操作。[MIT] [网站](https://glm.g-truc.net/)
+- [GLM](https://github.com/g-truc/glm) - 仅头文件的 C++ 数学库，与 OpenGL 的 GLSL 数学匹配并可互操作。[MIT] [网站](https://glm.g-truc.net/)
 - [QuantLib](https://github.com/lballabio/quantlib) - 一个免费/开源的量化金融库。[Modified BSD] [网站](https://quantlib.org/)
-- [OpenBLAS](https://github.com/xianyi/OpenBLAS) - 基于GotoBLAS2 1.13 BSD版本的优化BLAS库。[BSD 3-clause] [网站](https://www.openblas.net/)
+- [OpenBLAS](https://github.com/xianyi/OpenBLAS) - 基于 GotoBLAS2 1.13 BSD 版本的优化 BLAS 库。[BSD 3-clause] [网站](https://www.openblas.net/)
 - [CGAL](https://github.com/CGAL/cgal) - 高效且可靠的几何算法集合。[LGPL&GPL] [网站](https://www.cgal.org/)
-- [NumCpp](https://github.com/dpilger26/NumCpp) - Python Numpy库的模板化头文件C++实现。[MIT]
-- [xtensor](https://github.com/xtensor-stack/xtensor) - 一个C++14数值分析库，支持多维数组表达式，灵感来自NumPy语法。[BSD 3-clause] [网站](https://xtensor-stack.github.io/xtensor)
+- [NumCpp](https://github.com/dpilger26/NumCpp) - Python Numpy 库的模板化头文件 C++ 实现。[MIT]
+- [xtensor](https://github.com/xtensor-stack/xtensor) - 一个用于数值分析的 C++14 库，支持多维数组表达式，灵感来自 NumPy 语法。[BSD 3-clause] [网站](https://xtensor-stack.github.io/xtensor)
 - [geogram](https://github.com/BrunoLevy/geogram) - 一个几何算法编程库。[BSD-3-Clause]
 - [autodiff](https://github.com/autodiff/autodiff) - 一个现代、快速且富有表现力的C++自动微分库。[MIT] [网站](https://autodiff.github.io)
 - [TinyExpr](https://github.com/codeplea/tinyexpr) - 一个用于从字符串解析和计算数学表达式的C库。[zlib]
-- [NumKong](https://github.com/ashvardanian/NumKong) - SIMD加速的距离、点积、矩阵运算、地理空间与几何内核，支持16种数值类型。[Apache2]（原名SimSIMD）
+- [NumKong](https://github.com/ashvardanian/NumKong) - SIMD 加速的距离、点积、矩阵运算、地理空间与几何内核，支持 16 种数值类型。[Apache2]（原名 SimSIMD）
 - [DirectXMath](https://github.com/microsoft/DirectXMath) - 一个全内联的SIMD C++线性代数库，用于游戏和图形应用。
-- [Vc](https://github.com/VcDevel/Vc) - C++的SIMD向量类。[BSD]
-- [MatX](https://github.com/NVIDIA/MatX) - 一个GPU加速的C++17数值计算库，语法类似MATLAB/Python。[BSD 3-clause]
-- [SymEngine](https://github.com/symengine/symengine) - 快速符号操作库，是SymPy核心的C++重写。[MIT]
+- [Vc](https://github.com/VcDevel/Vc) - C++ 的 SIMD 向量类。[BSD]
+- [MatX](https://github.com/NVIDIA/MatX) - 一个 GPU 加速的 C++17 数值计算库，具有类似 MATLAB/Python 的语法。[BSD 3-clause]
+- [SymEngine](https://github.com/symengine/symengine) - 快速符号操作库，是 SymPy 核心的 C++ 重写。[MIT]
 - [libdivide](https://github.com/ridiculousfish/libdivide) - 使用libdivide优化C/C++整数除法。[zlib] [网站](https://libdivide.com)
 - [linmath.h](https://github.com/datenwolf/linmath.h) - 一个精简的线性数学库，面向图形编程。[WTFPL]
 - [linalg.h](https://github.com/sgorsten/linalg) - 单头文件、公有领域、C++短向量数学库。[Unlicense]
 - [libfixmath](https://github.com/PetteriAimonen/libfixmath) - 跨平台定点数学库。[MIT]
 - [Spectra](https://github.com/yixuan/spectra) - 一个基于Eigen的大规模特征值问题C++库。[MPL2] [网站](https://spectralib.org)
 - [Fastor](https://github.com/romeric/Fastor) - 一个轻量级高性能张量代数框架，适用于现代C++。[MIT]
-- [LibTomMath](https://github.com/libtom/libtommath) - 一个完全用C编写的免费开源可移植数论多精度整数库。[PublicDomain & WTFPL] [网站](https://www.libtom.net/)
-- [Klein](https://github.com/jeremyong/klein) - 一个快速、SIMD优化的C++17几何代数库，用于点、线、面的投影、相交、连接、刚体运动等。[MIT] [网站](https://jeremyong.com/klein)
-- [MIRACL](https://github.com/CertiVox/MIRACL) - 一个多精度整数和有理数运算密码学库。[AGPL]
+- [LibTomMath](https://github.com/libtom/libtommath) - 一个完全用 C 编写的免费开源可移植数论多精度整数库。[PublicDomain & WTFPL] [网站](https://www.libtom.net/)
+- [Klein](https://github.com/jeremyong/klein) - 一个快速、SIMD 优化的 C++17 几何代数库，用于点、线、平面的投影、相交、连接、刚体运动等。[MIT] [网站](https://jeremyong.com/klein)
+- [MIRACL](https://github.com/CertiVox/MIRACL) - 一个多精度整数与有理数运算密码学库。[AGPL]
 - [CNL](https://github.com/johnmcfarlane/cnl/) - 一个C++的组合数值库。[Boost]
-- [std-simd](https://github.com/VcDevel/std-simd) - std::experimental::simd的C++可移植实现。[BSD-3-Clause]
-- [FastNoiseSIMD](https://github.com/Auburns/FastNoiseSIMD) - 一个用于SIMD加速噪声生成函数的库。[MIT]
+- [std-simd](https://github.com/VcDevel/std-simd) - std::experimental::simd 的 C++ 可移植实现。[BSD-3-Clause]
+- [FastNoiseSIMD](https://github.com/Auburns/FastNoiseSIMD) - 一个用于 SIMD 加速噪声生成函数的库。[MIT]
 - [StatsLib](https://github.com/kthohr/stats) - 一个C++头文件统计分布函数库。[Apache2] [网站](https://www.kthohr.com/statslib.html)
 - [universal](https://github.com/stillwater-sc/universal) - 一个C++14头文件库，实现任意精度posit算术。posit数系统是一种锥形浮点，比IEEE浮点更高效。Posit支持可复现的计算科学。[MIT license]
-- [XAD](https://github.com/auto-differentiation/xad) - 强大的C++自动微分。[AGPL] [网站](https://auto-differentiation.github.io/)
+- [XAD](https://github.com/auto-differentiation/xad) - 强大的 C++ 自动微分。[AGPL] [网站](https://auto-differentiation.github.io/)
 - [MATIO](https://github.com/tbeu/matio) - MATLAB MAT 文件 I/O 库。[BSD-2-Clause] [网站](https://sourceforge.net/projects/matio/)
 - [fastmod](https://github.com/lemire/fastmod) - 仅头文件的快速C/C++库，用于计算余数和模约简。[Apache-2.0]
 - [utl::random](https://github.com/DmitriBogdanov/UTL/blob/master/docs/module_random.md) - 一个C++17头文件库，实现快速随机数生成，用于蒙特卡洛模拟和游戏开发。[MIT]
-- [Boost.Multiprecision](https://github.com/boostorg/multiprecision) - 提供更高范围和精度的整数、有理数和浮点类型，C++实现，仅头文件或支持GMP/MPFR/LibTomMath后端。[Boost] [网站](https://boost.org/libs/multiprecision)
-- [wide-integer](https://github.com/ckormanyos/wide-integer) - Wide-Integer实现了uint128_t、uint256_t、uint512_t、uint1024_t等的通用C++模板。[BSL-1.0]
+- [Boost.Multiprecision](https://github.com/boostorg/multiprecision) - 在 C++ 中提供更高范围/精度的整数、有理数和浮点类型，支持仅头文件或使用 GMP/MPFR/LibTomMath 后端。[Boost] [网站](https://boost.org/libs/multiprecision)
+- [wide-integer](https://github.com/ckormanyos/wide-integer) - Wide-Integer 实现了 uint128_t、uint256_t、uint512_t、uint1024_t 等的通用 C++ 模板。[BSL-1.0]
 - [Apophenia](https://github.com/b-k/apophenia) - 用于统计和科学计算的C库。[GPL2]
 - [Wagyu](https://github.com/mapbox/wagyu) - 一个用于几何运算的通用库，支持并集、交集、差集和异或。[mapbox-wagyu original]
-- [fpsqrt](https://github.com/chmike/fpsqrt) - C语言快速定点与浮点平方根。[MIT]
+- [fpsqrt](https://github.com/chmike/fpsqrt) - C 语言的快速定点与浮点平方根。[MIT]
 - [cml](https://github.com/demianmnave/CML) - 可配置的数学库。[Boost]
 - [geo-utils-cpp](https://github.com/gistrec/geo-utils-cpp) - 仅头文件的C++17库，用于球面经纬度几何：距离、方位角、面积、点在多边形内。[Apache2]
-- [sebsjames/maths](https://github.com/sebsjames/maths) - 一个模板化的C++20数学库，强调客户端程序员的便利性和愉悦性（用于[mathplot](https://github.com/sebsjames/mathplot)）。[Apache2] [网站](https://sebsjames.github.io/maths/)
+- [sebsjames/maths](https://github.com/sebsjames/maths) - 一个模板化的 C++20 数学库，强调客户端程序员的便利性和愉悦性（用于 [mathplot](https://github.com/sebsjames/mathplot)）。[Apache2] [网站](https://sebsjames.github.io/maths/)
 - [mexce](https://github.com/imakris/mexce) - 一个单头文件、无依赖的JIT编译器，用于标量数学表达式，生成优化的x87 FPU机器码。[BSD]
-- [Armadillo](https://gitlab.com/conradsnicta/armadillo-code) - 用于线性代数和科学计算的快速C++库。[Apache2] [网站](https://arma.sourceforge.net/)
+- [Armadillo](https://gitlab.com/conradsnicta/armadillo-code) - 用于线性代数和科学计算的快速 C++ 库。[Apache2] [网站](https://arma.sourceforge.net/)
 - [blaze](https://bitbucket.org/blaze-lib/blaze) - 高性能C++数学库，用于稠密和稀疏算术。[BSD]
 - [ceres-solver](https://ceres-solver.org/) - 来自Google的C++库，用于建模和求解大型复杂非线性最小二乘问题。[BSD]
 - [Eigen](https://eigen.tuxfamily.org/) - 一个高级C++模板头文件库，用于线性代数、矩阵和向量运算、数值求解器及相关算法。[MPL2]
-- [ExprTk](https://www.partow.net/programming/exprtk/) - C++数学表达式工具包库（ExprTk）是一个易于使用、易于集成且极其高效的运行时数学表达式解析和求值引擎。[MIT]
-- [Geometric Tools](https://www.geometrictools.com) - 用于数学、图形、图像分析和物理领域计算的C++库。[Boost] [网站](https://www.geometrictools.com)
+- [ExprTk](https://www.partow.net/programming/exprtk/) - C++ 数学表达式工具包库（ExprTk）是一个易于使用、易于集成且极其高效的运行时数学表达式解析和求值引擎。[MIT]
+- [Geometric Tools](https://www.geometrictools.com) - 用于数学、图形、图像分析和物理领域计算的 C++ 库。[Boost] [网站](https://www.geometrictools.com)
 - [GMTL](https://ggt.sourceforge.net/) - 图形数学模板库是一组以通用方式实现图形原语的工具集合。[GPL2]
 - [GMP](https://gmplib.org/) - 一个用于任意精度运算的C库，支持有符号整数、有理数和浮点数。[LGPL3 & GPL2]
 - [OMath](https://github.com/orange-cpp/omath) - 跨平台现代通用数学库，使用C++23编写，适用于作弊/游戏开发。[ZLIB]
-- [muparser](https://beltoforion.de/en/muparser) - muParser是一个用C++编写的可扩展高性能数学表达式解析库。[MIT]
+- [muparser](https://beltoforion.de/en/muparser) - muParser 是一个用 C++ 编写的可扩展高性能数学表达式解析库。[MIT]
 - [lp_solve](https://sourceforge.net/projects/lpsolve) - 用于制定和求解线性规划问题的库。[LGPL] [网站](https://lpsolve.sourceforge.net)
 - [PCG-rand](https://www.pcg-random.org/) - PCG是一系列简单、快速、节省空间且统计性能良好的随机数生成算法。与许多通用RNG不同，它们也难以预测。[Apache]
 - [Versor](https://versor.mat.ucsb.edu/) - 一个（快速的）通用C++几何代数库，包括欧几里得、射影、共形、时空等。
@@ -1093,22 +1093,22 @@ pageClass: container-page container-columns
 - [oat++](https://github.com/oatpp/oatpp) - 轻量、零依赖的框架，用于创建高性能 Web 服务。[Apache-2.0] [网站](https://oatpp.io/)
 - [C++ REST SDK](https://github.com/Microsoft/cpprestsdk) - 微软项目，使用现代异步 C++ API 设计，在原生代码中实现基于云的客户端-服务器通信。[MIT]
 - [lwan](https://github.com/lpereira/lwan) - 实验性、可扩展、高性能的 HTTP 服务器。[GPL2]
-- [Crow](https://github.com/CrowCpp/Crow) - Crow 是一个用于运行 Web 服务的 C++ 微框架。它使用类似于 Python Flask 的路由。[BSD] [网站](https://crowcpp.org)
+- [Crow](https://github.com/CrowCpp/Crow) - Crow 是一个用于运行 Web 服务的 C++ 微框架，其路由方式类似于 Python 的 Flask。[BSD] [网站](https://crowcpp.org)
 - [Civetweb](https://github.com/civetweb/civetweb) - 提供易于使用、功能强大的 C/C++ 可嵌入 Web 服务器，可选支持 CGI、SSL 和 Lua。[MIT]
 - [userver](https://github.com/userver-framework/userver) - 异步 C++17 框架，具有丰富的抽象和数据库驱动，可快速、舒适地创建高效的微服务、服务和工具。[Apache-2.0] [网站](https://userver.tech/)
-- [facil.io](https://github.com/boazsegev/facil.io) - 事件驱动、高性能的 C Web 框架，支持 HTTP、WebSockets、SSE 等。[MIT] [网站](https://facil.io)
+- [facil.io](https://github.com/boazsegev/facil.io) - 事件驱动的高性能 C Web 框架，支持 HTTP、WebSockets、SSE 等。[MIT] [网站](https://facil.io)
 - [httpserver.h](https://github.com/jeremycw/httpserver.h) - 一个单头文件的 C HTTP 服务器库。[MIT]
-- [TreeFrog Framework](https://github.com/treefrogframework/treefrog-framework) - 基于 C++ 和 Qt 的高速全栈 Web 应用框架，支持 HTTP 和 WebSocket 协议（带 O/R 映射）。[BSD] [网站](https://www.treefrogframework.org/)
+- [TreeFrog Framework](https://github.com/treefrogframework/treefrog-framework) - 基于 C++ 和 Qt 的高速全栈 Web 应用框架，支持 HTTP 和 WebSocket 协议（含 O/R 映射）。[BSD] [网站](https://www.treefrogframework.org/)
 - [libhttp](https://github.com/lammertb/libhttp) - 一个跨平台的 C/C++ HTTP 和 HTTPS 库。[MIT]
 - [C++ wfrest](https://github.com/wfrest/wfrest) - C++ Web 框架 REST API。[Apache2]
-- [Cutelyst](https://github.com/cutelyst/cutelyst) - 一个基于 Qt 构建的 C++ Web 框架，采用 Catalyst（Perl）框架的简单方法。[BSD-3-Clause] [网站](https://cutelyst.org/)
+- [Cutelyst](https://github.com/cutelyst/cutelyst) - 一个基于 Qt 构建的 C++ Web 框架，采用 Catalyst（Perl）框架的简洁方法。[BSD-3-Clause] [网站](https://cutelyst.org/)
 - [QDjango](https://github.com/jlaine/qdjango/) - 一个用 C++ 编写并基于 Qt 库的 Web 框架。尽可能遵循 django 的 API，因此得名。[LGPL]
 - [aeronet](https://github.com/sjanel/aeronet) - 高性能、模块化的 C++ HTTP/1.1、HTTP/2 和 WebSocket 微服务框架，专注于性能和可扩展性。[MIT]
 - [Mach](https://github.com/machframework/mach) - 一个现代 C++20 Web 框架，专注于性能、类型安全和开发者体验。[MIT] [网站](https://machframework.dev/)。
 - [CppCMS](https://cppcms.com/) - 一个免费的高性能 Web 开发框架（非 CMS）。[LGPLv3]
 - [Kore](https://kore.io/) - 用 C 开发的超快速且灵活的 Web 服务器/框架，用于 Web 应用。[ISC]
-- [libOnion](https://www.coralbits.com/libonion/) - 轻量级库，帮助你用 C 编程语言创建 Web 服务器。[LGPLv3]
-- [Pistache](https://pistacheio.github.io/pistache/) - Pistache 是一个用纯 C++11 编写的 C++ REST 框架，无外部依赖。[Apache2]
+- [libOnion](https://www.coralbits.com/libonion/) - 轻量级库，帮助你用 C 语言创建 Web 服务器。[LGPLv3]
+- [Pistache](https://pistacheio.github.io/pistache/) - Pistache 是一个纯 C++11 编写的 C++ REST 框架，无外部依赖。[Apache2]
 - [Wt](https://www.webtoolkit.eu/wt) - 一个用于开发 Web 应用的 C++ 库。[GPL/专有]
 :::
 
@@ -1120,14 +1120,14 @@ pageClass: container-page container-columns
 - [Boehm GC](https://github.com/ivmai/bdwgc) - 用于 C 和 C++ 的保守式垃圾回收器。[类似 X11] [网站](https://www.hboehm.info/gc/)
 - [rpmalloc](https://github.com/mjansson/rpmalloc) - 用 C 实现的跨平台无锁线程缓存 16 字节对齐内存分配器。[公共领域]
 - [rpmalloc](https://github.com/rampantpixels/rpmalloc) - 公共领域跨平台无锁线程缓存 16 字节对齐内存分配器。[公共领域]
-- [memory-allocators](https://github.com/mtrebi/memory-allocators) - 自定义内存分配器，以提高动态内存分配的性能。[MIT]
+- [memory-allocators](https://github.com/mtrebi/memory-allocators) - 用于提升动态内存分配性能的自定义内存分配器。[MIT]
 - [snmalloc](https://github.com/microsoft/snmalloc) - 基于消息传递的高性能分配器。[MIT]
 - [Mesh](https://github.com/plasma-umass/Mesh) - 自动减少 C/C++ 应用程序内存占用的内存分配器。[Apache-2.0]
 - [C Smart Pointers](https://github.com/Snaipe/libcsptr) - 用于（GNU）C 编程语言的智能指针。[MIT]
 - [TLSF](https://github.com/mattconte/tlsf) - 两级分离适配内存分配器，一种通用动态内存分配器。[BSD]
 - [memory](https://github.com/foonathan/memory) - 兼容 STL 的 C++ 内存分配器库。[ZLib]
 - [Hoard](https://github.com/emeryberger/Hoard) - 适用于 Linux、Windows 和 Mac 的快速、可扩展且内存高效的 Malloc。[Apache-2.0] [网站](https://hoard.org/)
-- [tgc](https://github.com/orangeduck/tgc) - 用约 500 行代码编写的微型 C 垃圾回收器。[BSD]
+- [tgc](https://github.com/orangeduck/tgc) - 用约 500 行代码编写的 C 语言微型垃圾回收器。[BSD]
 - [buddy_alloc](https://github.com/spaskalev/buddy_alloc) - 具有有界分配成本的 C 语言单头文件伙伴内存分配器。[0BSD]
 :::
 
@@ -1151,7 +1151,7 @@ pageClass: container-page container-columns
 - [libcu++](https://github.com/NVIDIA/libcudacxx) - NVIDIA C++ 标准库，提供 C++ 标准库设施的异构实现。[Apache-2.0]
 - [marl](https://github.com/google/marl) - Marl 是一个用 C++11 编写的混合线程/纤程任务调度器。[Apache-2.0]
 - [libdill](https://github.com/sustrik/libdill/) - 在C中引入结构化并发。[MIT]
-- [atomic_queue](https://github.com/max0x7ba/atomic_queue) - 基于环形缓冲区和std::atomic的C++14多生产者多消费者无锁队列。[MIT]
+- [atomic_queue](https://github.com/max0x7ba/atomic_queue) - 基于环形缓冲区和 std::atomic 的 C++14 多生产者多消费者无锁队列。[MIT]
 - [moderngpu](https://github.com/moderngpu/moderngpu) - moderngpu 是一个用于 GPU 通用计算的生产力库。它是一个为 CUDA 编写的仅头文件的 C++ 库。该库的独特价值在于其用于解决不规则并行问题的加速原语。[FreeBSD 与版权，Sean Baxter]
 - [Boost.Compute](https://github.com/boostorg/compute) - 一个用于OpenCL的C++ GPU计算库。[Boost] [网站](https://boost.org/libs/compute)
 - [junction](https://github.com/preshing/junction) - 一个C++并发数据结构库。[BSD]
@@ -1162,14 +1162,14 @@ pageClass: container-page container-columns
 - [FiberTaskingLib](https://github.com/RichieSams/FiberTaskingLib) - 基于任务的多线程库，支持具有任意依赖关系的任务图。[Apache]
 - [cuda-api-wrappers](https://github.com/eyalroz/cuda-api-wrappers) - 轻量级、现代C++封装的CUDA GPU编程运行时API。[BSD]
 - [libfork](https://github.com/ConorWilliams/libfork) - 一个基于 C++20 协程构建的前沿、无锁、无等待、延续窃取任务库。[MPL-2.0] [网站](https://conorwilliams.github.io/libfork/)
-- [Intel Parallel STL](https://github.com/intel/parallelstl) - Intel® 为C++11及以上版本实现的C++17 STL。[Apache2]
+- [Intel Parallel STL](https://github.com/intel/parallelstl) - Intel® 为 C++11 及以上版本实现的 C++17 STL。[Apache2]
 - [VexCL](https://github.com/ddemidov/vexcl) - 一个用于 OpenCL/CUDA 的 C++ 向量表达式模板库。[MIT]
 - [Quantum](https://github.com/bloomberg/quantum) - 一个基于 [Boost.Coroutine2](https://boost.org/libs/coroutine2) 构建的强大 C++ 协程调度器框架。
-- [transwarp](https://github.com/bloomen/transwarp) - 一个仅头文件的 C++ 任务并发库。[MIT]
+- [transwarp](https://github.com/bloomen/transwarp) - 一个用于任务并发的仅头文件 C++ 库。[MIT]
 - [SObjectizer](https://github.com/Stiffstream/sobjectizer) - 在一个相当小的 C++ 框架中实现了 Actor、发布-订阅和 CSP 模型。[BSD-3-Clause]
 - [Channel](https://github.com/andreiavrammsd/cpp-channel) - 用于线程间共享数据的线程安全容器。[MIT]
 - [Intel Games Task Scheduler](https://github.com/GameTechDev/GTS-GamesTaskScheduler) - 一个专为游戏开发者需求设计的任务调度框架。[MIT]
-- [rotor](https://github.com/basiliscos/cpp-rotor) - 事件循环友好的 C++ Actor 微框架。[MIT]
+- [rotor](https://github.com/basiliscos/cpp-rotor) - 事件循环友好的 C++ actor 微框架。[MIT]
 - [Bolt](https://github.com/HSA-Libraries/Bolt) - 一个针对GPU优化的C++模板库。[Apache2]
 - [Coros](https://github.com/mtmucha/coros) - 一个易用且快速的基于协程的任务并行库。[BSL-1.0]
 - [dispenso](https://github.com/facebookincubator/dispenso) - 一个高性能C++并行编程库，支持线程池、并行for循环、future、任务图及并发容器。[MIT]
@@ -1179,7 +1179,7 @@ pageClass: container-page container-columns
 - [Kaspar-HFT](https://github.com/vincent212/kaspar-hft) - 一个C++20 actor框架和交易系统，具有同步消息传递（fast_send）、订单簿重建和队列精确重放模拟器。[MIT]
 - [nvthreads](https://github.com/HewlettPackard/nvthreads) - 一个用于在 C/C++ 中实现高效持久线程的库。[LGPL-2.1]
 - [alpaka](https://github.com/ComputationalRadiationPhysics/alpaka) - 用于并行内核加速的抽象库。[LGPLv3+]
-- [cupla](https://github.com/ComputationalRadiationPhysics/cupla) - 通过Alpaka在OpenMP、Threads、TBB等上运行CUDA/C++的C++ API。[LGPLv3+]
+- [cupla](https://github.com/ComputationalRadiationPhysics/cupla) - 通过 Alpaka 在 OpenMP、Threads、TBB 等上运行 CUDA/C++ 的 C++ API。[LGPLv3+]
 - [Intel TBB](https://www.threadingbuildingblocks.org/) - Intel® 线程构建模块。[Apache2]
 - [OpenCL](https://www.khronos.org/opencl/) - 异构系统并行编程的开放标准。
 - [OpenMP](https://openmp.org/) - OpenMP API。
@@ -1190,16 +1190,16 @@ pageClass: container-page container-columns
 
 ::: masonry
 ## 机器人学
-- [PCL](https://github.com/PointCloudLibrary/pcl) - 点云库（PCL）是一个独立的、大规模的开源项目，用于 2D/3D 图像和点云处理。[BSD] [网站](https://www.pointclouds.org/)
+- [PCL](https://github.com/PointCloudLibrary/pcl) - 点云库（Point Cloud Library）是一个独立的、大规模的开源项目，用于 2D/3D 图像和点云处理。[BSD] [网站](https://www.pointclouds.org/)
 - [Ruckig](https://github.com/pantor/ruckig) - 用于机器人和机器的实时运动生成。[MIT] [网站](https://ruckig.com)
 - [YARP (Yet Another Robot Platform)](https://github.com/robotology/yarp) - 用于通信和设备接口的库和工具包。[BSD-3-Clause] [网站](https://www.yarp.it/)
-- [FusionCore](https://github.com/manankharwar/fusioncore) - ROS 2 UKF 传感器融合库，融合 GPS、IMU 和轮式里程计，具有自适应噪声和异常值剔除功能，用于稳健的户外定位。[Apache2]
+- [FusionCore](https://github.com/manankharwar/fusioncore) - ROS 2 UKF 传感器融合库，融合 GPS、IMU 和轮式里程计，具备自适应噪声和异常值剔除功能，适用于稳健的户外定位。[Apache2]
 - [SPICE Toolkit](https://github.com/arturania/cspice) - 用于计算几何信息的库和工具包，这些信息用于规划和分析从机器人航天器获得的科学观测数据。[MIT] [网站](https://naif.jpl.nasa.gov/naif/toolkit.html)
-- [MOOS-IvP](https://moos-ivp.org) - 一组开源 C++ 模块，用于为机器人平台提供自主性，特别是自主海洋航行器。
+- [MOOS-IvP](https://moos-ivp.org) - 一组开源 C++ 模块，用于为机器人平台（尤其是自主海洋航行器）提供自主性。
 - [MRPT](https://www.mrpt.org/) - 移动机器人编程工具包。[BSD]
 - [Robotics Library (RL)](https://www.roboticslibrary.org/) - 一个自包含的 C++ 库，用于机器人运动学、运动规划和控制。[BSD]
 - [RobWork](https://gitlab.com/sdurobotics/RobWork) - 一组用于机器人系统仿真和控制的 C++ 库。[Apache2] [网站](https://www.robwork.dk/)
-- [ROS](https://wiki.ros.org/) - 机器人操作系统（ROS）提供库和工具，帮助软件开发人员创建机器人应用程序。[BSD]
+- [ROS](https://wiki.ros.org/) - 机器人操作系统（ROS）提供库和工具，帮助软件开发者创建机器人应用。[BSD]
 :::
 
 ::: masonry
@@ -1248,7 +1248,7 @@ pageClass: container-page container-columns
 - [8cc](https://github.com/rui314/8cc) - 一个小型 C 编译器。
 - [c](https://github.com/ryanmjacobs/c) - 一步编译并执行 C“脚本”！[MIT]
 - [PCC](https://github.com/IanHarvey/pcc) - 一个非常古老的 C 编译器。支持 C99。
-- [Clang](https://clang.llvm.org/) - 一个用于 LLVM 的 C 编译器。支持 C++11/14/1z C11。由 LLVM 团队开发。[NCSA]
+- [Clang](https://clang.llvm.org/) - 一个面向 LLVM 的 C 编译器。支持 C++11/14/1z C11。由 LLVM 团队开发。[NCSA]
 - [Fil-C](https://fil-c.org/) - 一个极度兼容的内存安全 C 和 C++ 实现。
 - [GCC](https://gcc.gnu.org/) - GNU 编译器集合。支持 C++11/14/1z C11 和 OpenMP。[GNU GPL3]
 - [AMD C++ Compiler](https://www.amd.com/en/developer/aocc.html) - 由 AMD 开发。
@@ -1264,15 +1264,15 @@ pageClass: container-page container-columns
 ::: masonry
 ## 正则表达式
 - [RE2](https://github.com/google/re2) - 一个基于自动机理论、通过有限状态机实现正则表达式的软件库。[BSD-3-Clause]
-- [Hyperscan](https://github.com/intel/hyperscan) - Hyperscan是Intel开发的高性能多正则表达式匹配库。支持同时匹配大量正则表达式（多达数万个）。通常用于DPI库栈中。[BSD]
-- [CTRE](https://github.com/hanickadot/compile-time-regular-expressions) - 一个编译时PCRE（几乎）兼容的正则表达式匹配器。[MIT]
+- [Hyperscan](https://github.com/intel/hyperscan) - Hyperscan 是 Intel 开发的高性能多正则表达式匹配库。支持同时匹配大量正则表达式（多达数万个）。通常用于 DPI 库栈中。[BSD]
+- [CTRE](https://github.com/hanickadot/compile-time-regular-expressions) - 一个编译时 PCRE（几乎）兼容的正则表达式匹配器。[MIT]
 - [Oniguruma](https://github.com/kkos/oniguruma) - 一个现代且灵活的正则表达式库，支持多种字符编码。[BSD]
 - [PCRE2](https://github.com/PCRE2Project/pcre2) - 一组实现……的 C 函数
 - [TRE](https://github.com/laurikari/tre) - 近似正则表达式匹配库及 agrep 命令行工具。[BSD-2-Clause]
-- [Vectorscan](https://github.com/VectorCamp/vectorscan) - 高性能正则表达式匹配库的一个可移植分支。[BSD-3-Clause]
+- [Vectorscan](https://github.com/VectorCamp/vectorscan) - 高性能正则表达式匹配库的可移植分支。[BSD-3-Clause]
 - [sregex](https://github.com/openresty/sregex) - 一个基于非回溯 NFA/DFA 的 Perl 兼容正则表达式引擎库，适用于大型数据流匹配。[BSD]
-- [SLRE](https://github.com/cesanta/slre) - 用于 C/C++ 的超轻量正则表达式引擎。[GPLv2/专有]
-- [CppVerbalExpressions](https://github.com/VerbalExpressions/CppVerbalExpressions) - 让C++正则表达式变得简单。[MIT]
+- [SLRE](https://github.com/cesanta/slre) - 适用于 C/C++ 的超轻量正则表达式引擎。[GPLv2/专有]
+- [CppVerbalExpressions](https://github.com/VerbalExpressions/CppVerbalExpressions) - 让 C++ 正则表达式变得简单。[MIT]
 - [PIRE](https://github.com/yandex/pire) - Yandex 开发的 Perl 不兼容正则表达式库。速度极快（超过 400 MB/s）。[LPGL v3.0]
 - [Pawn.Regex](https://github.com/urShadow/Pawn.Regex) - 一个 Pawn 插件，使用 C++11 std::regex 提供正则表达式支持。[MIT]
 - [PCRE](https://pcre.org/) - 一个受 Perl 正则表达式功能启发的 C 语言正则表达式库。[BSD]
@@ -1285,21 +1285,21 @@ pageClass: container-page container-columns
 - [TileDB](https://github.com/TileDB-Inc/TileDB) - 快速稠密和稀疏多维数组 DBMS。[MIT] [网站](https://tiledb.io/)
 - [Trilinos](https://github.com/trilinos/Trilinos) - 高性能偏微分方程求解器。[BSD]
 - [preCICE](https://github.com/precice/precice) - 用于分区多物理场仿真（FSI、CHT 等）的耦合库。[LGPL] [网站](https://precice.org/)
-- [AMGCL](https://github.com/ddemidov/amgcl) - 一个仅头文件的 C++ 库，用于使用代数多重网格求解大型稀疏线性系统。[MIT]
+- [AMGCL](https://github.com/ddemidov/amgcl) - 一个仅头文件的 C++ 库，用于通过代数多重网格求解大型稀疏线性系统。[MIT]
 - [Au](https://github.com/aurora-opensource/au) - 一个兼容 C++14 的物理单位库，无依赖项，并提供单文件交付选项。注重安全性、可访问性、性能和开发者体验。[Apache 2.0] [网站](https://aurora-opensource.github.io/au/main/)
 - [volesti](https://github.com/GeomScale/volesti) - 从截断分布中进行高维采样、凸优化和体积计算。
-- [FFTW](https://www.fftw.org/) - 一个用于计算一维或多维DFT的C库。[GPL]
+- [FFTW](https://www.fftw.org/) - 一个用于计算一维或多维 DFT 的 C 库。[GPL]
 - [GSL](https://www.gnu.org/software/gsl/) - GNU 科学库。[GPL]
 :::
 
 ::: masonry
 ## 文档
-- [Sphinx](https://github.com/sphinx-doc/sphinx) - Sphinx使创建智能且美观的文档变得容易。[BSD-2-Clause] [网站](https://www.sphinx-doc.org)
-- [doxygen](https://github.com/doxygen/doxygen) - zap：从带注释的C++源码生成文档的事实标准工具。[GPL2] [网站](https://www.doxygen.org)
+- [Sphinx](https://github.com/sphinx-doc/sphinx) - Sphinx 让创建智能且美观的文档变得容易。[BSD-2-Clause] [网站](https://www.sphinx-doc.org)
+- [doxygen](https://github.com/doxygen/doxygen) - zap：从带注释的 C++ 源码生成文档的事实标准工具。[GPL2] [网站](https://www.doxygen.org)
 - [Sourcey](https://github.com/sourcey/sourcey) - 静态文档生成器，消费Doxygen XML以及OpenAPI、godoc、MCP和Markdown。[AGPL-3.0] [网站](https://sourcey.com)
 - [hdoc](https://github.com/hdoc/hdoc) - 现代C++文档工具。[AGPL/专有] [网站](https://hdoc.io)
 - [doxyrest](https://github.com/vovkos/doxyrest) - 一个从Doxygen XML到reStructuredText的编译器，用于Sphinx。[MIT]
-- [Natural Docs](https://github.com/NaturalDocs/NaturalDocs) - Natural Docs是一个支持多种编程语言的开源文档生成器。[AGPL/专有] [网站](https://www.naturaldocs.org)
+- [Natural Docs](https://github.com/NaturalDocs/NaturalDocs) - Natural Docs 是一个支持多种编程语言的开源文档生成器。[AGPL/专有] [网站](https://www.naturaldocs.org)
 - [Doxide](https://github.com/lawmurray/doxide) - 现代C++的现代文档，使用YAML配置，输出Markdown。[Apache 2.0] [网站](https://doxide.org)
 :::
 
@@ -1338,29 +1338,29 @@ pageClass: container-page container-columns
 ## 反射
 - [Magic Enum](https://github.com/Neargye/magic_enum) - 仅头文件的C++17库，为枚举提供静态反射（转字符串、从字符串转换、迭代），无需任何宏或样板代码即可与任何枚举类型配合使用。[MIT]
 - [RTTR](https://github.com/rttrorg/rttr) - 一个C++11反射库。[MIT] [网站](https://www.rttr.org)
-- [Nameof](https://github.com/Neargye/nameof) - 仅头文件的C++17库，提供nameof宏和函数，用于获取变量、类型、函数、宏和枚举的简单名称。[MIT]
+- [Nameof](https://github.com/Neargye/nameof) - 仅头文件的 C++17 库，提供 nameof 宏和函数以获取变量、类型、函数、宏和枚举的简单名称。[MIT]
 - [reflect-cpp](https://github.com/getml/reflect-cpp) - 通过反射进行序列化，包括自动从结构体获取字段名称。[MIT]
-- [Better Enums](https://github.com/aantron/better-enums) - 反射枚举（转字符串、迭代）。单头文件。[BSD] [网站](https://aantron.github.io/better-enums/)
-- [CPP-Reflection](https://github.com/AustinBrunkhorst/CPP-Reflection) - 使用clang的C++反射。[MIT]
-- [visit_struct](https://github.com/cbeck88/visit_struct) - 一个用于C++结构体字段反射的微型库。[Boost]
+- [Better Enums](https://github.com/aantron/better-enums) - 反射式枚举（转字符串、迭代）。单头文件。[BSD] [网站](https://aantron.github.io/better-enums/)
+- [CPP-Reflection](https://github.com/AustinBrunkhorst/CPP-Reflection) - 使用 clang 的 C++ 反射。[MIT]
+- [visit_struct](https://github.com/cbeck88/visit_struct) - 一个用于 C++ 结构体字段反射的微型库。[Boost]
 - [meta](https://github.com/skypjack/meta) - 仅头文件、非侵入式且无宏的C++运行时反射系统。[MIT]
-- [REFLECT](https://github.com/qlibs/reflect) - C++20静态反射库。[MIT]
-- [clReflect](https://github.com/Celtoys/clReflect) - 使用clang的C++反射。[MIT]
-- [Refureku](https://github.com/jsoysouvanh/Refureku) - 一个C++17运行时反射和代码生成库。[MIT]
-- [config-loader](https://github.com/netcan/config-loader) - 一个C++17静态反射框架，从解析配置文件到原生数据结构。[MIT]
-- [CPFG](https://github.com/cpgf/cpgf) - 一个用于反射、回调和脚本绑定的C++03库。[Apache2]
-- [magic_get](https://github.com/apolukhin/magic_get) - 为用户定义类型提供类似std::tuple的方法，无需任何宏或样板代码。[Boost]
+- [REFLECT](https://github.com/qlibs/reflect) - C++20 静态反射库。[MIT]
+- [clReflect](https://github.com/Celtoys/clReflect) - 使用 clang 的 C++ 反射。[MIT]
+- [Refureku](https://github.com/jsoysouvanh/Refureku) - 一个 C++17 运行时反射和代码生成库。[MIT]
+- [config-loader](https://github.com/netcan/config-loader) - 一个 C++17 静态反射框架，从解析配置文件到原生数据结构。[MIT]
+- [CPFG](https://github.com/cpgf/cpgf) - 一个用于反射、回调和脚本绑定的 C++03 库。[Apache2]
+- [magic_get](https://github.com/apolukhin/magic_get) - 为用户定义类型提供类似 std::tuple 的方法，无需任何宏或样板代码。[Boost]
 - [Enchantum](https://github.com/ZXShady/enchantum) - 现代C++17仅头文件库，用于编译时枚举反射。[MIT]
 - [Easy Reflection](https://github.com/chocolacula/easy_reflection_cpp) - 像Rust、Java或Go那样简单快速的反射+序列化解决方案。[Apache]
 - [TSMP](https://github.com/fabian-jung/tsmp) - 一个无侵入且无宏的C++20静态反射库。它使用libclang从源代码中提取反射数据，并通过模板特化使其可用。[MIT]
-- [simple_enum](https://github.com/arturbac/simple_enum) - 一个快速、直观且类型安全的C++枚举支持库。[BSL-1.0] [网站](https://arturbac.github.io/simple_enum/)
+- [simple_enum](https://github.com/arturbac/simple_enum) - 一个快速、直观且类型安全的 C++ 枚举支持库。[BSL-1.0] [网站](https://arturbac.github.io/simple_enum/)
 :::
 
 ::: masonry
 ## 串口
-- [Asio](https://github.com/chriskohlhoff/asio/) - Asio 包含以可移植方式创建和操作串口的类。[Boost] [网站](https://think-async.com/)
+- [Asio](https://github.com/chriskohlhoff/asio/) - Asio 包含用于以可移植方式创建和操作串口的类。[Boost] [网站](https://think-async.com/)
 - [Serial Communication Library](https://github.com/wjwwood/serial) - 用 C++ 编写的跨平台串口库。[MIT] [网站](https://wjwwood.io/serial/)
-- [Boost.Asio](https://github.com/boostorg/asio) - Boost.Asio 包含以可移植方式创建和操作串口的类。[Boost] [网站](https://boost.org/libs/asio)
+- [Boost.Asio](https://github.com/boostorg/asio) - Boost.Asio 包含用于以可移植方式创建和操作串口的类。[Boost] [网站](https://boost.org/libs/asio)
 - [CSerialPort](https://github.com/itas109/CSerialPort) - 轻量级跨平台串口库。[LGPL3]
 - [Libserial](https://github.com/crayzeewulf/libserial) - C++ 串口编程。[BSD-3-Clause]
 :::
@@ -1369,9 +1369,9 @@ pageClass: container-page container-columns
 ## 字体
 > 用于解析和操作字体文件的库。
 - [harfbuzz](https://github.com/harfbuzz/harfbuzz) - 一个文本整形引擎。[Old MIT]
-- [libschrift](https://github.com/tomolt/libschrift) - 一个轻量级TrueType字体渲染库。[ISC]
+- [libschrift](https://github.com/tomolt/libschrift) - 一个轻量级 TrueType 字体渲染库。[ISC]
 - [otfcc](https://github.com/caryll/otfcc) - 一个用于解析和编写OpenType字体文件的C库和实用程序。[Apache-2.0]
-- [SheenBidi](https://github.com/Tehreer/SheenBidi) - 一个复杂的Unicode双向算法实现。[Apache-2.0]
+- [SheenBidi](https://github.com/Tehreer/SheenBidi) - 一个复杂的 Unicode 双向算法实现。[Apache-2.0]
 - [Fontconfig](https://gitlab.freedesktop.org/fontconfig/fontconfig) - 字体配置和定制库。[MIT] [网站](https://www.freedesktop.org/wiki/Software/fontconfig/)
 - [FreeType](https://www.freetype.org/) - FreeType是一个免费可用的软件库，用于渲染字体。[FTL & GPLv2]
 :::
@@ -1386,12 +1386,12 @@ pageClass: container-page container-columns
 - [libvpx](https://www.webmproject.org/code/) - VP8/VP9 编解码器 SDK。[BSD]
 - [FFmpeg](https://www.ffmpeg.org/) - 一个完整的跨平台解决方案，用于录制、转换和流式传输音频和视频。[LGPL2/GPL2]
 - [x265](https://bitbucket.org/multicoreware/x265_git/src) - 开放的 h.265 视频编解码器实现。[GPL2] [网站](https://x265.readthedocs.io/en/master/)
-- [Theora](https://www.theora.org/) - 一种自由开放的视频压缩格式。[BSD]
+- [Theora](https://www.theora.org/) - 一种免费开放的视频压缩格式。[BSD]
 :::
 
 ::: masonry
 ## Yaml
-- [yaml-cpp](https://github.com/jbeder/yaml-cpp) - 一个用 C++ 编写的 YAML 解析器和生成器。[MIT]
+- [yaml-cpp](https://github.com/jbeder/yaml-cpp) - 一个 C++ 的 YAML 解析器和生成器。[MIT]
 - [LibYAML](https://github.com/yaml/libyaml) - 一个用于解析和生成 YAML 的 C 库。[MIT] [网站](https://pyyaml.org/wiki/LibYAML)
 - [rapidyaml](https://github.com/biojppm/rapidyaml) - Rapid YAML 是一个用于解析和生成 YAML 的 C++ 库。[MIT]
 - [libfyaml](https://github.com/pantoniou/libfyaml) - 一个花哨的 1.2 YAML 和 JSON 解析器/写入器。[MIT]
@@ -1415,24 +1415,24 @@ pageClass: container-page container-columns
 - [Mini-XML](https://github.com/michaelrsweet/mxml) - 一个用 ANSI C 编写的小型 XML 解析库。[LGPL2 带例外]
 - [TinyXML++](https://github.com/rjpcomputing/ticpp) - 一个全新的 TinyXML 接口，充分利用了 C++ 的许多优势：模板、异常和更好的错误处理。[MIT]
 - [Boost.PropertyTree](https://github.com/boostorg/property_tree) - 一个属性树解析器/生成器，可用于解析XML/JSON/INI/Info文件。[Boost] [网站](https://boost.org/libs/property_tree)
-- [Xalan C](https://github.com/apache/xalan-c) - 一个库和一个命令行程序，使用符合 XSLT 1.0 标准的样式表转换 XML 文档。[Apache-2.0] [网站](https://xalan.apache.org/)
+- [Xalan C](https://github.com/apache/xalan-c) - 一个库和一个命令行程序，用于使用符合 XSLT 1.0 标准的样式表转换 XML 文档。[Apache-2.0] [网站](https://xalan.apache.org/)
 - [Expat](https://www.libexpat.org/) - 一个用 C 编写的 XML 解析器库。[MIT]
 - [Libxml2](https://xmlsoft.org/) - Gnome 的 XML C 解析器和工具包。[MIT]
-- [libxml++](https://libxmlplusplus.sourceforge.net/) - 一个用于 C++ 的 XML 解析器。[LGPL2]
-- [PugiXML](https://pugixml.org/) - 一个轻量、简单且快速的 C++ XML 解析器，支持 XPath。[MIT]
+- [libxml++](https://libxmlplusplus.sourceforge.net/) - 一个 C++ 的 XML 解析器。[LGPL2]
+- [PugiXML](https://pugixml.org/) - 一个轻量、简单、快速的 C++ XML 解析器，支持 XPath。[MIT]
 - [RapidXml](https://rapidxml.sourceforge.net/) - 尝试创建最快的 XML 解析器，同时保持可用性、可移植性和合理的 W3C 兼容性。[Boost]
 - [TinyXML](https://sourceforge.net/projects/tinyxml/) - 一个简单、小巧、极简的 C++ XML 解析器，可轻松集成到其他程序中。[zlib]
-- [Xerces-C++](https://xerces.apache.org/xerces-c/) - 一个用可移植的 C++ 子集编写的验证性 XML 解析器。[Apache2]
+- [Xerces-C++](https://xerces.apache.org/xerces-c/) - 一个用可移植的 C++ 子集编写的验证型 XML 解析器。[Apache2]
 :::
 
 ::: masonry
 ## PDF
 > 用于解析和操作 PDF 文档的库。
-- [QPDF](https://github.com/qpdf/qpdf) - 用于对 PDF 文件进行内容保持转换的工具和 C++ 库。 [Apache-2.0] [网站](https://qpdf.sourceforge.io/)
+- [QPDF](https://github.com/qpdf/qpdf) - 用于 PDF 文件内容保持转换的工具和 C++ 库。 [Apache-2.0] [网站](https://qpdf.sourceforge.io/)
 - [libharu](https://github.com/libharu/libharu) - 一个免费、跨平台、开源的 PDF 生成软件库。 [zlib]
 - [PDF4QT](https://github.com/JakubMelka/PDF4QT) - 包含渲染和编辑库、查看器及命令行工具的 PDF 工具包。 [MIT] [网站](https://jakubmelka.github.io/)
 - [PDF-Writer](https://github.com/galkahana/PDF-Writer) - 用于在 C++ 中创建、修改和解析 PDF 文件的高性能库 [Apache-2.0] [网站](https://www.pdfhummus.com/)
-- [pdfio](https://github.com/michaelrsweet/pdfio) - 一个用于读写 PDF 文件的简单 C 库。 [Apache-2] [网站](https://www.msweet.org/pdfio/)
+- [pdfio](https://github.com/michaelrsweet/pdfio) - 用于读写 PDF 文件的简单 C 库。 [Apache-2] [网站](https://www.msweet.org/pdfio/)
 - [litePDF](https://litepdf.sourceforge.io) - 用于创建和编辑 PDF 文档的库，通过设备上下文使用 GDI 函数绘制页面内容。 [LGPL v3 和 zlib]
 - [MuPDF](https://mupdf.com/) - 一个轻量级的 PDF、XPS 和电子书查看器。 [AGPL/专有]
 - [PDFium](https://pdfium.googlesource.com/pdfium/) - PDF 生成和渲染库。 [BSD-3-Clause]
@@ -1449,38 +1449,38 @@ pageClass: container-page container-columns
 - [matplotlib-cpp](https://github.com/lava/matplotlib-cpp) - 围绕 matplotlib Python 绘图库的 C++ 封装。[MIT]
 - [Plotly++](https://github.com/jimmyorourke/plotlypp) - 面向 Plotly.js 图形规范的 C++ 接口，用于创建交互式数据可视化。[MIT]
 - [mathplot](https://github.com/sebsjames/mathplot) - 基于现代 OpenGL 的 C++ 仅头文件绘图与数据可视化库。[Apache-2.0] [网站](https://sebsjames.github.io/mathplot/)
-- [gplot++](https://github.com/ziotom78/gplotpp) - 跨平台仅头文件的 C++ 绘图库，与 Gnuplot 交互。[MIT]
+- [gplot++](https://github.com/ziotom78/gplotpp) - 跨平台、仅头文件的 C++ 绘图库，与 Gnuplot 交互。[MIT]
 :::
 
 ::: masonry
 ## 容器
-- [parallel-hashmap](https://github.com/greg7mdp/parallel-hashmap) - 一系列头文件-only、极快且内存友好的哈希映射和B树容器。[Apache2] [网站](https://greg7mdp.github.io/parallel-hashmap/)
+- [parallel-hashmap](https://github.com/greg7mdp/parallel-hashmap) - 一系列头文件版、极快且内存友好的哈希表和 B 树容器。[Apache2] [网站](https://greg7mdp.github.io/parallel-hashmap/)
 - [CRoaring](https://github.com/RoaringBitmap/CRoaring) - C（及C++）实现的Roaring位图，带有SIMD优化。[Apache-2.0]
 - [flat_hash_map](https://github.com/skarupke/flat_hash_map) - 一个使用斐波那契哈希的极快扁平哈希表。
-- [robin-hood-hashing](https://github.com/martinus/robin-hood-hashing) - 基于robin hood哈希的快速且内存高效的C++14哈希表。[MIT]
+- [robin-hood-hashing](https://github.com/martinus/robin-hood-hashing) - 基于 robin hood 哈希的快速且内存高效的哈希表，适用于 C++14。[MIT]
 - [frozen](https://github.com/serge-sans-paille/frozen) - 面向C++14用户的gperf的头文件-only、constexpr替代方案。[Apache-2.0]
-- [robin-map](https://github.com/Tessil/robin-map) - 使用robin hood哈希的快速哈希映射和哈希集合。[MIT]
-- [unordered_dense](https://github.com/martinus/unordered_dense) - 基于robin-hood向后移位删除的快速且密集存储的哈希映射和哈希集合。[MIT]
-- [sparsepp](https://github.com/greg7mdp/sparsepp) - 一个快速、内存高效的C++哈希映射。[BSD 3-clause]
+- [robin-map](https://github.com/Tessil/robin-map) - 使用 robin hood 哈希的快速哈希表和哈希集合。[MIT]
+- [unordered_dense](https://github.com/martinus/unordered_dense) - 基于 robin-hood 向后移位删除的快速且密集存储的哈希表和哈希集合。[MIT]
+- [sparsepp](https://github.com/greg7mdp/sparsepp) - 一个快速、内存高效的 C++ 哈希表。[BSD 3-clause]
 - [PGM-index](https://github.com/gvinciguerra/PGM-index) - 一种数据结构，支持数十亿项数组中的快速查找、前驱、范围搜索和更新，使用的空间比传统索引少几个数量级。[Apache2] [网站](https://pgm.di.unipi.it)
-- [hat-trie](https://github.com/Tessil/hat-trie) - C++实现的快速且内存高效的HAT-trie。[MIT]
+- [hat-trie](https://github.com/Tessil/hat-trie) - C++ 实现的快速且内存高效的 HAT-trie。[MIT]
 - [Hopscotch map](https://github.com/Tessil/hopscotch-map) - 一个使用hopscotch哈希解决冲突的快速头文件-only哈希映射。[MIT]
 - [marisa-trie](https://github.com/s-yata/marisa-trie) - 使用递归实现的存储年龄匹配算法。[BSD-2-Clause/LGPL-2.1]
-- [ordered-map](https://github.com/Tessil/ordered-map) - 一个保持插入顺序的C++哈希映射和哈希集合。[MIT]
+- [ordered-map](https://github.com/Tessil/ordered-map) - 一个保持插入顺序的 C++ 哈希表和哈希集合。[MIT]
 - [plf::colony](https://github.com/mattreecebentley/plf_colony) - 一种无序的“包”型容器，在高修改场景下优于std容器，同时无论插入/删除如何，都保持对未擦除元素的永久指针。[zLib] [网站](https://www.plflib.org/colony.htm)
 - [fixed-containers](https://github.com/teslamotors/fixed-containers) - 头文件-only的C++20库，提供固定容量constexpr容器。[MIT]
 - [LSHBOX](https://github.com/RSIA-LIESMARS-WHU/LSHBOX) - 一个C++局部敏感哈希（LSH）工具箱，提供多种流行的LSH算法，同时支持Python和MATLAB。[GPL]
 - [Hashmaps](https://github.com/goossaert/hashmap) - C++中开放寻址哈希表算法的实现。[MIT]
-- [fifo_map](https://github.com/nlohmann/fifo_map) - 一个FIFO有序的C++关联容器。[MIT]
+- [fifo_map](https://github.com/nlohmann/fifo_map) - 一个 FIFO 有序的 C++ 关联容器。[MIT]
 - [dynamic_bitset](https://github.com/pinam45/dynamic_bitset) - 简单实用库：C++17/20头文件-only动态位集。[MIT] [网站](https://pinam45.github.io/dynamic_bitset/)
 - [plf::list](https://github.com/mattreecebentley/plf_list) - 一种std::list实现，通过移除范围拼接来获得更缓存友好的结构，从而带来显著的性能提升。[zLib] [网站](https://www.plflib.org/list.htm)
 - [ring_span lite](https://github.com/martinmoene/ring-span-lite) - Arthur O'Dwyer的ring_span实现的简化版本，即环形缓冲区视图。[MIT]
 - [tree.hh](https://github.com/kpeeters/tree.hh) - 一个类似STL的C++头文件-only树库。[GPL2+]
-- [svector](https://github.com/martinus/svector) - 紧凑的SVO优化向量，适用于C++17或更高版本。[MIT]
-- [st_tree](https://github.com/erikerlandson/st_tree) - 一个快速灵活的C++树数据结构模板类。[Apache-2.0]
-- [plf::stack](https://github.com/mattreecebentley/plf_stack) - std::stack容器适配器的替代容器，在栈场景下性能优于任何std容器。[zLib] [网站](https://www.plflib.org/stack.htm)
+- [svector](https://github.com/martinus/svector) - 适用于 C++17 或更高版本的紧凑 SVO 优化向量。[MIT]
+- [st_tree](https://github.com/erikerlandson/st_tree) - 一个快速灵活的 C++ 模板类，用于树数据结构。[Apache-2.0]
+- [plf::stack](https://github.com/mattreecebentley/plf_stack) - std::stack 容器适配器的替代容器，在栈场景下性能优于任何 std 容器。[zLib] [网站](https://www.plflib.org/stack.htm)
 - [librb](https://github.com/mlyszczek/librb) - C实现的环形（循环）缓冲区，完全线程感知，支持并发读写，并可在需要时自动增长。[BSD] [网站](https://librb.bofc.pl/)
-- [sqlitemap](https://github.com/bw-hro/sqlitemap) - 由SQLite支持的持久化映射。[MIT]
+- [sqlitemap](https://github.com/bw-hro/sqlitemap) - 由 SQLite 支持的持久化映射。[MIT]
 :::
 
 ::: masonry
@@ -1499,15 +1499,15 @@ pageClass: container-page container-columns
 ## CSV
 > 用于解析逗号分隔值（CSV）文件的库
 - [Glaze](https://github.com/stephenberry/glaze) - 高性能、仅头文件、支持反射的CSV库。[MIT]
-- [Fast C++ CSV Parser](https://github.com/ben-strasser/fast-cpp-csv-parser) - 小巧、易用且快速的仅头文件库，用于读取CSV文件。[BSD-3-Clause]
+- [Fast C++ CSV Parser](https://github.com/ben-strasser/fast-cpp-csv-parser) - 小巧、易用且快速的仅头文件库，用于读取 CSV 文件。[BSD-3-Clause]
 - [Vince's CSV Parser](https://github.com/vincentlaucsb/csv-parser) - 一个快速、自包含、流式C++17 CSV解析器，支持可选类型转换和统计。[MIT]
-- [rapidcsv](https://github.com/d99kris/rapidcsv) - 一个易用、仅头文件的C++ CSV解析器库。[BSD-3-Clause]
-- [csv2](https://github.com/p-ranav/csv2) - 适用于现代C++的快速CSV解析器。[MIT]
+- [rapidcsv](https://github.com/d99kris/rapidcsv) - 一个易用的仅头文件 C++ CSV 解析库。[BSD-3-Clause]
+- [csv2](https://github.com/p-ranav/csv2) - 适用于现代 C++ 的快速 CSV 解析器。[MIT]
 - [zsv](https://github.com/liquidaty/zsv) - 全球最快（SIMD）的CSV解析器，带有可扩展的CLI。[MIT]
 - [lazycsv](https://github.com/ashtum/lazycsv) - 一个快速、轻量且单头文件的现代C++ CSV解析器。[MIT]
 - [ssp](https://github.com/red0124/ssp) - 一个仅头文件的“csv”解析器，快速且通用，具有现代C++ API。[MIT]
-- [Csv::Parser](https://github.com/ashaduri/csv-parser) - 用C++17编写的编译时和运行时CSV解析器。[Zlib]
-- [commata](https://github.com/furfurylic/commata) - 又一个仅头文件的C++17 CSV解析器。[Unlicense]
+- [Csv::Parser](https://github.com/ashaduri/csv-parser) - 用 C++17 编写的编译期和运行时 CSV 解析器。[Zlib]
+- [commata](https://github.com/furfurylic/commata) - 又一个仅头文件的 C++17 CSV 解析器。[Unlicense]
 :::
 
 ::: masonry
@@ -1534,7 +1534,7 @@ pageClass: container-page container-columns
 - [inih](https://github.com/jtilly/inih) - [inih](https://github.com/benhoyt/inih) 的仅头文件 C++ 版本。[BSD-3-Clause]
 - [inifile-cpp](https://github.com/Rookfighter/inifile-cpp) - 一个仅头文件且易于使用的 C++ INI 文件解析器。[MIT]
 - [inipp](https://github.com/mcmtroffaes/inipp) - 简单的仅头文件 C++ INI 解析器和生成器。[MIT]
-- [ini-cpp](https://github.com/SSARCandy/ini-cpp) - 仅头文件的 C++ 版本，带有一些方便的读写接口，扩展自 [inih](https://github.com/benhoyt/inih)。[BSD-3-Clause] [网站](https://ssarcandy.tw/ini-cpp/index.html)
+- [ini-cpp](https://github.com/SSARCandy/ini-cpp) - 仅头文件 C++ 版本，带有一些方便的读写接口，扩展自 [inih](https://github.com/benhoyt/inih)。[BSD-3-Clause] [网站](https://ssarcandy.tw/ini-cpp/index.html)
 :::
 
 ::: masonry
@@ -1549,19 +1549,19 @@ pageClass: container-page container-columns
 ::: masonry
 ## DSP
 > 数字信号处理。
-- [DSPFilters](https://github.com/vinniefalco/DSPFilters) - 一组用于数字信号处理的有用C++类。[MIT]
+- [DSPFilters](https://github.com/vinniefalco/DSPFilters) - 一组用于数字信号处理的有用 C++ 类。[MIT]
 - [kissfft](https://github.com/mborgerding/kissfft) - 一个快速傅里叶变换（FFT）库，力求保持简单直接。[BSD-3-Clause]
-- [iir1](https://github.com/berndporr/iir1) - IIR实时C++滤波器库。[MIT]
-- [wavelib](https://github.com/rafat/wavelib) - 一维和二维小波变换的C实现。[BSD-3-Clause]
-- [fCWT](https://github.com/fastlib/fCWT) - 快速连续小波变换（fCWT）是一个用于快速计算CWT的库。[Apache-2.0]
+- [iir1](https://github.com/berndporr/iir1) - IIR 实时 C++ 滤波器库。[MIT]
+- [wavelib](https://github.com/rafat/wavelib) - 一维和二维小波变换的 C 实现。[BSD-3-Clause]
+- [fCWT](https://github.com/fastlib/fCWT) - 快速连续小波变换（fCWT）是一个用于快速计算 CWT 的库。[Apache-2.0]
 - [pocketfft](https://github.com/mreineck/pocketfft) - 基于FFTPack的FFT实现，但进行了多项改进。[BSD-3-Clause]
-- [FFTW](https://www.fftw.org/) - 一个用于计算一维或多维DFT的C库。[GPL]
+- [FFTW](https://www.fftw.org/) - 一个用于计算一维或多维 DFT 的 C 库。[GPL]
 :::
 
 ::: masonry
 ## 国际化
-- [simdutf](https://github.com/simdutf/simdutf) - Unicode例程（UTF8、UTF16、UTF32）：使用SSE2、AVX2、NEON、AVX-512每秒处理数十亿字符。[Apache-2/MIT]
-- [utf8.h](https://github.com/sheredom/utf8.h) - 用于C和C++的单头文件utf8字符串函数。[Unlicense]
+- [simdutf](https://github.com/simdutf/simdutf) - Unicode 例程（UTF8、UTF16、UTF32）：使用 SSE2、AVX2、NEON、AVX-512 每秒处理数十亿字符。[Apache-2/MIT]
+- [utf8.h](https://github.com/sheredom/utf8.h) - 用于 C 和 C++ 的单头文件 utf8 字符串函数。[Unlicense]
 - [utf8proc](https://github.com/JuliaStrings/utf8proc) - 一个用于处理UTF-8 Unicode数据的简洁C库。[MIT]
 - [uni-algo](https://github.com/uni-algo/uni-algo) - C/C++的Unicode算法实现。[Unlicense or MIT]
 - [gettext](https://www.gnu.org/software/gettext/) - GNU 'gettext'。[GPL2]
@@ -1577,14 +1577,14 @@ pageClass: container-page container-columns
 - [libxls](https://github.com/libxls/libxls) - 从 C/C++ 读取二进制 Excel 文件 [BSD-2-Clause]
 - [XLSX I/O](https://github.com/brechtsanders/xlsxio) - 用于读写 .xlsx 文件的 C 库。 [MIT]
 - [DuckX](https://github.com/amiremohamadi/DuckX) - 用于创建和修改 Microsoft Word（.docx）文件的 C++ 库。 [MIT]
-- [FreeXL](https://www.gaia-gis.it/fossil/freexl/index) - 一个用于从电子表格中提取有效数据的开源库。 [MPL/GPL-2/LGPL-2]
-- [SimpleXlsxWriter](https://sourceforge.net/projects/simplexlsx/) - 适用于 Microsoft Excel 2007 及以上版本的 XLSX 文件写入器。 [zlib]
+- [FreeXL](https://www.gaia-gis.it/fossil/freexl/index) - 一个从电子表格中提取有效数据的开源库。 [MPL/GPL-2/LGPL-2]
+- [SimpleXlsxWriter](https://sourceforge.net/projects/simplexlsx/) - 用于 Microsoft Excel 2007 及以上版本的 XLSX 文件写入器。 [zlib]
 :::
 
 ::: masonry
 ## 网站
 > 有用的 C 或 C++ 相关网站。
-- [CppPatterns](https://github.com/sftrabbit/CppPatterns-Patterns) - 一个现代 C++ 模式和惯用法的仓库。[网站](https://cpppatterns.com)
+- [CppPatterns](https://github.com/sftrabbit/CppPatterns-Patterns) - 一个现代 C++ 模式与惯用法的仓库。[网站](https://cpppatterns.com)
 - [Function Pointers](https://github.com/jerryryle/fuckingfunctionpointers.com) - 一份理解 C/C++ 中函数指针的指南。
 - [Standard C++](https://isocpp.org/) - zap：标准 C++ 的新闻、状态与讨论。
 - [Build Bench](https://build-bench.com/) - 比较 C++ 构建。
@@ -1594,11 +1594,11 @@ pageClass: container-page container-columns
 - [cppstat](https://cppstat.dev) - 一个以易懂方式列出 C++ 特性及其编译器与标准库实现支持情况的网站。
 - [C++ by Example](https://www.cbyexample.com/) - 通过示例学习 C++。
 - [cplusplus.com](https://www.cplusplus.com/) - C++ 资源网络。
-- [C FAQ](https://c-faq.com/) - C 语言常见问题。
+- [C FAQ](https://c-faq.com/) - C 常见问题。
 - [C++ FAQ](https://www.parashift.com/c++-faq/) - C++ 常见问题。
 - [C++ FQA Lite](https://yosefk.com/c++fqa/) - C++ 常见问题解答。
 - [C++ Quiz](https://cppquiz.org) - 一个简单的在线测验，可用于测试你对 C++ 编程语言的掌握程度。
-- [Guru of the Week](https://www.gotw.ca/gotw/) - 由 Herb Sutter 创作和编写的定期 C++ 编程问题系列。
+- [Guru of the Week](https://www.gotw.ca/gotw/) - 由 Herb Sutter 创作并撰写的定期 C++ 编程问题系列。
 - [Meeting C++](https://meetingcpp.com/)
 - [PVS-Studio’s challenge](https://quiz.pvs-studio.com) - PVS-Studio 的 C++ 测验，要求你在开源项目的代码片段中找出错误。
 - [Udemy C++ Courses and Tutorials](https://www.udemy.com/topic/c-plus-plus/)
@@ -1630,7 +1630,7 @@ pageClass: container-page container-columns
 
 ::: masonry
 ## 演讲
-- [Quick game development with C++11/C++14](https://github.com/SuperV1234/cppcon2014) - CppCon 2014 演讲，由 Vittorio Romeo 主讲。
+- [Quick game development with C++11/C++14](https://github.com/SuperV1234/cppcon2014) - Vittorio Romeo 在 CppCon 2014 的演讲。
 - [C++ Conferences](https://github.com/eoan-ermine/cpp-conferences) - C++ 会议目录
 - [Presentation on Hana for C++Now 2015](https://github.com/ldionne/hana-cppnow-2015)
 - [CppCon Talks](https://www.youtube.com/user/CppCon/videos) - zap: - C++ 会议。
@@ -1712,6 +1712,6 @@ pageClass: container-page container-columns
 - [Sutter’s Mill](https://herbsutter.com/gotw/)
 - [Vorbrodt's C++ Blog](https://vorbrodt.blog/)
 - [foonathan::blog()](https://foonathan.net/index.html)
-- [C++ Team Blog](https://devblogs.microsoft.com/cppblog/) - 来自 Microsoft Visual C++ 团队的开发博客
+- [C++ Team Blog](https://devblogs.microsoft.com/cppblog/) - 来自 Microsoft Visual C++ 团队的开发博客。
 :::
 

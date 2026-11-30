@@ -14,7 +14,6 @@ pageClass: container-page container-columns
 - [vllm](https://github.com/vllm-project/vllm) - 一个高吞吐量、内存高效的 LLM 推理和服务引擎。
 - [unsloth](https://github.com/unslothai/unsloth) - 更快速、更低内存的 LLM 微调，可作为 Python 库或桌面应用使用。
 - [mem0](https://github.com/mem0ai/mem0) - 一个用于 AI 智能体的智能记忆层，实现个性化交互。
-- [litellm](https://github.com/BerriAI/litellm) - 使用 OpenAI 格式调用 100+ 个 LLM。
 - [crewai](https://github.com/crewAIInc/crewAI) - 一个用于编排角色扮演自主 AI 智能体以协作解决任务的框架。
 - [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) - 使用 scikit-learn、polars 和 biopython 等 Python 库进行科学研究和分析的智能体技能。
 - [llama-index](https://github.com/run-llama/llama_index) - 一个用于在你的数据上构建 RAG 管道和智能体的工具包。
@@ -46,6 +45,7 @@ pageClass: container-page container-columns
 - [gTTS](https://github.com/pndurette/gTTS) - 使用 Google Translate TTS 将文本转换为语音的 Python 库和 CLI 工具。
 - [sentry-skills](https://github.com/getsentry/skills) - Sentry 团队用于代码审查、拉取请求和 Django 审查的智能体技能。
 - [django-ai-plugins](https://github.com/vintasoftware/django-ai-plugins) - 面向 Django、DRF、Celery 及 Django 特定代码审查的 Django 后端智能体技能。
+- [litellm](https://github.com/BerriAI/litellm) - 使用 OpenAI 格式调用 100+ 个 LLM。
 :::
 
 ::: masonry
@@ -296,7 +296,6 @@ pageClass: container-page container-columns
 - [scikit-learn](https://github.com/scikit-learn/scikit-learn) - 最流行的 Python 机器学习库，拥有丰富的文档和社区支持。
 - [timesfm](https://github.com/google-research/timesfm) - 来自 Google Research 的预训练基础模型，用于时间序列预测，默认权重为非商业用途。
 - [xgboost](https://github.com/dmlc/xgboost) - 一个可扩展、可移植、分布式的梯度提升库。
-- [prophet](https://github.com/facebook/prophet) - 用于生成具有多重季节性和趋势变化的时间序列预测的工具。
 - [lightgbm](https://github.com/lightgbm-org/LightGBM) - 一个快速、分布式、高性能的梯度提升框架。
 - [optuna](https://github.com/optuna/optuna) - 一个超参数优化框架，支持定义即运行的搜索空间，并剪枝无希望的试验。
 - [sktime](https://github.com/sktime/sktime) - 一个统一的 scikit-learn 风格框架，用于预测和其他时间序列学习任务。
@@ -306,6 +305,7 @@ pageClass: container-page container-columns
 - [statsforecast](https://github.com/Nixtla/statsforecast) - 快速统计预测模型，如 ARIMA、ETS 和 Theta，使用 numba 编译。
 - [pgmpy](https://github.com/pgmpy/pgmpy) - 用于图形模型因果和概率推理的 Python 库。
 - [feature-engine](https://github.com/feature-engine/feature_engine) - 与 sklearn 兼容的 API，提供最广泛的特征工程和选择工具集。
+- [prophet](https://github.com/facebook/prophet) - 用于生成具有多重季节性和趋势变化的时间序列预测的工具。
 :::
 
 ::: masonry
@@ -361,7 +361,6 @@ pageClass: container-page container-columns
 - [pyright](https://github.com/microsoft/pyright) - 来自微软的全功能 Python 静态类型检查器，是 Pylance 的引擎。
 - [pre-commit](https://github.com/pre-commit/pre-commit) - 用于管理和维护多语言 pre-commit 钩子的框架。
 - [bandit](https://github.com/PyCQA/bandit) - 一个旨在发现 Python 代码中常见安全问题的工具。
-- [pyrefly](https://github.com/facebook/pyrefly) - 一个快速的 Python 类型检查器和语言服务器。
 - [isort](https://github.com/PyCQA/isort) - 用于排序导入的 Python 工具/库。
 - [pylint](https://github.com/pylint-dev/pylint) - 一个完全可定制的源代码分析器。
 - [vulture](https://github.com/jendrikseipp/vulture) - 用于查找和分析 Python 死代码的工具。
@@ -369,8 +368,9 @@ pageClass: container-page container-columns
 - [rope](https://github.com/python-rope/rope) - Rope 是一个 Python 重构库。
 - [prospector](https://github.com/prospector-dev/prospector) - 用于分析 Python 代码的工具。
 - [awesome-flake8-extensions](https://github.com/DmytroLitvinov/awesome-flake8-extensions)
-- [import-linter](https://github.com/seddonym/import-linter) - 一个强制 Python 模块间导入架构约束的代码检查器。
 - [complexipy](https://github.com/rohaquinlop/complexipy) - 用 Rust 编写的 Python 代码认知复杂度分析工具。
+- [import-linter](https://github.com/seddonym/import-linter) - 一个强制 Python 模块间导入架构约束的代码检查器。
+- [pyrefly](https://github.com/facebook/pyrefly) - 一个快速的 Python 类型检查器和语言服务器。
 :::
 
 ::: masonry

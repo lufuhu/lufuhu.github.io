@@ -162,7 +162,7 @@ pageClass: container-page container-columns
 :::
 
 ::: masonry
-## 动画。
+## 动画
 > 动画框架、关键帧播放器和运动工具。
 - [Lottie](https://github.com/airbnb/lottie-ios) - 一个 iOS 库，用于实时渲染来自 Adobe After Effects 的原生矢量动画。
 - [ViewAnimator](https://github.com/marcosgriselli/ViewAnimator) - ViewAnimator 只需一行代码即可让你的 UI 生动起来。
@@ -174,7 +174,7 @@ pageClass: container-page container-columns
 - [JHChainableAnimations](https://github.com/jhurray/JHChainableAnimations) - 在 Objective-C 中易于读写可链式动画。
 - [Stellar](https://github.com/AugustRush/Stellar) - 一个出色的 Swift 物理动画库。
 - [EasyAnimation](https://github.com/icanzilb/EasyAnimation) - 一个 Swift 库，将 UIView.animateWithDuration() 的能力提升到全新水平——图层、弹簧、可链式动画，以及视图/图层动画的混合。
-- [CKWaveCollectionViewTransition](https://github.com/CezaryKopacz/CKWaveCollectionViewTransition) - 两个或多个 UICollectionView 之间酷炫的波浪式转场。
+- [CKWaveCollectionViewTransition](https://github.com/CezaryKopacz/CKWaveCollectionViewTransition) - 两个或多个 UICollectionView 之间炫酷的波浪式转场。
 - [Interpolate](https://github.com/marmelroy/Interpolate) - 用于手势驱动动画的 Swift 插值。
 - [LoadingShimmer](https://github.com/jogendra/LoadingShimmer) - 只需一行代码即可为任何视图添加闪烁效果。作为不显眼的加载指示器非常有用。
 - [MotionBlur](https://github.com/fastred/MotionBlur) - MotionBlur 允许你为 iOS 动画添加运动模糊效果。
@@ -211,7 +211,7 @@ pageClass: container-page container-columns
 - [SwiftyAnimate](https://github.com/rchatham/SwiftyAnimate) - Swift 中的可组合动画。
 - [AGInterfaceInteraction](https://github.com/agilie/AGInterfaceInteraction) - 库执行与UI界面的交互。
 - [AGInterfaceInteraction](https://github.com/agilie/AGInterfaceInteraction) - 库执行与UI界面的交互。
-- [MotionAnimation](https://github.com/lkzhao/MotionAnimation) - 轻量级 UIKit 动画库。
+- [MotionAnimation](https://github.com/lkzhao/MotionAnimation) - 轻量级的 UIKit 动画库。
 - [CurryFire](https://github.com/devinross/curry-fire) - 一个用于创建独特动画的框架。
 - [ADPuzzleAnimation](https://github.com/Antondomashnev/ADPuzzleAnimation) - 受Fabric - Answers动画启发的UIView自定义动画。
 - [ADPuzzleAnimation](https://github.com/Antondomashnev/ADPuzzleAnimation) - 受Fabric - Answers动画启发的UIView自定义动画。
@@ -309,18 +309,18 @@ pageClass: container-page container-columns
 > 自定义视图控制器和导航转场库。
 - [Hero](https://github.com/HeroTransitions/Hero) - 适用于 iOS 和 tvOS 的优雅转场库。
 - [BubbleTransition](https://github.com/andreamazz/BubbleTransition) - 自定义模态转场，以气泡扩散效果呈现和关闭控制器。
-- [SPStorkController](https://github.com/IvanVorobei/SPStorkController) - 与苹果音乐、播客和邮件等苹果应用中的控制器非常相似。
+- [SPStorkController](https://github.com/IvanVorobei/SPStorkController) - 与 Apple Music、播客和邮件等 Apple 应用中的控制器非常相似。
 - [Transition](https://github.com/Touchwonders/Transition) - 易于交互且可中断的自定义 ViewController 转场。
 - [AnimatedTransitionGallery](https://github.com/shu223/AnimatedTransitionGallery) - 使用 UIViewControllerAnimatedTransitioning 协议实现的 iOS 7 自定义动画转场集合。
 - [ZFDragableModalTransition](https://github.com/zoonooz/ZFDragableModalTransition) - 用于呈现模态视图控制器的自定义动画转场。
-- [DeckTransition](https://github.com/HarshilShah/DeckTransition) - 重现 iOS 苹果音乐正在播放转场的库。
+- [DeckTransition](https://github.com/HarshilShah/DeckTransition) - 重现 iOS Apple Music 正在播放转场的库。
 - [ElasticTransition](https://github.com/lkzhao/ElasticTransition) - 模拟弹性拖拽的 UIKit 自定义转场，使用 Swift 编写。
 - [Motion](https://github.com/CosmicMind/Motion) - 使用 Swift 实现的无缝动画和转场。
 - [RMPZoomTransitionAnimator](https://github.com/recruit-mp/RMPZoomTransitionAnimator) - 适用于 UIViewController 的自定义缩放转场动画。
 - [TBIconTransitionKit](https://github.com/AlexeyBelezeko/TBIconTransitionKit) - 易于使用的图标转场工具包，可平滑地从一种形状过渡到另一种形状。
 - [NavigationTransitions](https://github.com/davdroman/swiftui-navigation-transitions) - 纯 SwiftUI 导航转场。
 - [JTMaterialTransition](https://github.com/jonathantribouharet/JTMaterialTransition) - 基于 Material Design 的 iOS 控制器转场。
-- [BlurryModalSegue](https://github.com/Citrrus/BlurryModalSegue) - 自定义模态 segue，提供模糊叠加效果。
+- [BlurryModalSegue](https://github.com/Citrrus/BlurryModalSegue) - 自定义模态 segue，用于提供模糊叠加效果。
 - [ZOZolaZoomTransition](https://github.com/NewAmsterdamLabs/ZOZolaZoomTransition) - 缩放转场，动画化整个视图层级。在 Zola iOS 应用中广泛使用。
 - [Gagat](https://github.com/Boerworz/Gagat) - 在 iOS 应用中切换视觉风格的愉悦方式。
 - [View2ViewTransition](https://github.com/naru-jpn/View2ViewTransition) - 从一个视图到另一个视图的自定义交互式视图控制器转场。
@@ -523,11 +523,11 @@ pageClass: container-page container-columns
 ::: masonry
 ## 键盘
 > 键盘避让、自定义键盘和输入辅助工具。
-- [IQKeyboardManager](https://github.com/hackiftekhar/IQKeyboardManager) - 无需编码的即插即用通用库，可防止键盘上滑遮挡 UITextField/UITextView 的问题。
+- [IQKeyboardManager](https://github.com/hackiftekhar/IQKeyboardManager) - 无需编码的即插即用通用库，可防止键盘上滑覆盖 UITextField/UITextView 的问题。
 - [TPKeyboardAvoiding](https://github.com/michaeltyson/TPKeyboardAvoiding) - 一个即插即用的通用解决方案，用于在 iOS 中将文本字段移出键盘的遮挡范围
 - [IHKeyboardAvoiding](https://github.com/IdleHandsApps/IHKeyboardAvoiding) - 一个即插即用的通用解决方案，用于在键盘显示时保持任何 UIView 可见——不再需要 UIScrollView！
 - [Typist](https://github.com/totocaster/Typist) - 小巧、即插即用的 Swift UIKit 键盘管理器，适用于 iOS 应用——无需通知中心即可管理键盘的屏幕显示和行为。
-- [MMNumberKeyboard](https://github.com/matmartinez/MMNumberKeyboard) - 一个简单的键盘，用于输入数字，并可选择包含小数点。
+- [MMNumberKeyboard](https://github.com/matmartinez/MMNumberKeyboard) - 一个简单的数字键盘，可选小数点。
 - [NgKeyboardTracker](https://github.com/meiwin/NgKeyboardTracker) - 用于跟踪 iOS 应用中键盘的 Objective-C 库。
 - [ISEmojiView](https://github.com/isaced/ISEmojiView) - iOS 表情键盘
 - [YYKeyboardManager](https://github.com/ibireme/YYKeyboardManager) - iOS 实用工具类，允许你访问键盘视图并跟踪键盘动画。
@@ -554,10 +554,10 @@ pageClass: container-page container-columns
 - [PKHUD](https://github.com/pkluz/PKHUD) - 基于Swift对Apple HUD（音量、铃声、旋转等）的重新实现，适用于iOS 8及以上版本。
 - [ProgressHUD](https://github.com/relatedcode/ProgressHUD) - ProgressHUD是一个轻量且易于使用的HUD。
 - [MRProgress](https://github.com/mrackwitz/MRProgress) - iOS即插即用组件集合，用于可视化进度。
-- [DACircularProgress](https://github.com/danielamitay/DACircularProgress) - DACircularProgress 是一个具有圆形 UIProgressView 属性的 UIView 子类。
+- [DACircularProgress](https://github.com/danielamitay/DACircularProgress) - DACircularProgress 是一个带有圆形 UIProgressView 属性的 UIView 子类。
 - [SwiftSpinner](https://github.com/icanzilb/SwiftSpinner) - 用Swift编写的精美活动指示器和模态警告，使用模糊效果、半透明、扁平且粗体设计。
-- [FillableLoaders](https://github.com/polqf/FillableLoaders) - 完全可自定义的基于进度的加载器，使用 Swift 编写的自定义 CGPath 绘制。
-- [ActivityIndicatorView](https://github.com/exyte/ActivityIndicatorView) - 一些使用 SwiftUI 创建的预设加载指示器。
+- [FillableLoaders](https://github.com/polqf/FillableLoaders) - 完全可自定义的基于进度的加载器，使用 Swift 绘制自定义 CGPath。
+- [ActivityIndicatorView](https://github.com/exyte/ActivityIndicatorView) - 使用 SwiftUI 创建的多种预设加载指示器。
 - [MKRingProgressView](https://github.com/maxkonovalov/MKRingProgressView) - 用Swift编写的类似Apple Watch活动应用的漂亮环形/圆形进度视图。
 - [LiquidLoader](https://github.com/yoavlt/LiquidLoader) - 带液体动画的加载指示器组件。
 - [KDCircularProgress](https://github.com/kaandedeoglu/KDCircularProgress) - 用Swift编写的带渐变的圆形进度视图。
@@ -607,13 +607,13 @@ pageClass: container-page container-columns
 - [FengNiao](https://github.com/onevcat/FengNiao) - 一个用于清理 Xcode 中未使用资源的命令行工具。
 - [LifetimeTracker](https://github.com/krzysztofzablocki/LifetimeTracker) - 更早地发现保留循环/内存泄漏。
 - [Peek](https://github.com/shaps80/Peek) - 查看你的应用程序。
-- [LicensePlist](https://github.com/mono0926/LicensePlist) - 一个为 iOS 应用生成所有依赖项许可证列表的生成器。
+- [LicensePlist](https://github.com/mono0926/LicensePlist) - 一个为 iOS 应用生成所有依赖项许可证列表的工具。
 - [ProvisionQL](https://github.com/ealeksandrov/ProvisionQL) - 用于应用和配置文件（provisioning profile）的 Quick Look 插件。
 - [SourceKitten](https://github.com/jpsim/SourceKitten) - 一个用于与 SourceKit 交互的可爱小框架和命令行工具。
 - [GDPerformanceView-Swift](https://github.com/dani-gavrilov/GDPerformanceView-Swift) - 在状态栏上方显示 FPS、CPU 使用率、应用和 iOS 版本，并通过委托报告 FPS 和 CPU 使用率。
 - [swiftenv](https://github.com/kylef/swiftenv) - swiftenv 允许你轻松安装并在多个 Swift 版本之间切换。
 - [Xtrace](https://github.com/johnno1962/Xtrace) - 按类或实例跟踪 Objective-C 方法调用。
-- [Pecker](https://github.com/woshiccm/Pecker) - CodePeeker 是一个用于检测未使用代码的工具。
+- [Pecker](https://github.com/woshiccm/Pecker) - CodePecker 是一个检测未使用代码的工具。
 - [AppDevKit](https://github.com/yahoo/AppDevKit) - AppDevKit 是一个 iOS 开发库，为开发者提供日常 iOS 应用开发所需的有用功能。
 - [Attabench](https://github.com/attaswift/Attabench) - 用于 Swift 的微基准测试应用，带有漂亮的 log-log 图。
 - [Laurine](https://github.com/JiriTrecak/Laurine) - Laurine - 用 Swift 编写的本地化代码生成器。太棒了！
@@ -622,8 +622,8 @@ pageClass: container-page container-columns
 - [Traits](https://github.com/krzysztofzablocki/Traits) - 用于实时修改原生 iOS 应用设计和行为而无需重新编译的库（支持代码和 Interface Builder 更改）。
 - [Blade](https://github.com/jondot/blade) - 为 iOS / macOS 应用图标、通用图像等生成 Xcode 图像目录。
 - [ViewMonitor](https://github.com/daisuke0131/ViewMonitor) - ViewMonitor 可以精确测量视图位置。
-- [Rugby](https://github.com/swiftyfinch/Rugby) - 🏈 缓存 CocoaPods 以加快 Xcode 项目的重建和索引。
-- [PlayAlways](https://github.com/insidegui/PlayAlways) - 从菜单栏创建 Xcode playgrounds
+- [Rugby](https://github.com/swiftyfinch/Rugby) - 🏈 缓存 CocoaPods 以加快重建和索引 Xcode 项目。
+- [PlayAlways](https://github.com/insidegui/PlayAlways) - 从菜单栏创建 Xcode playground
 - [WatchdogInspector](https://github.com/tapwork/WatchdogInspector) - 在 iOS 应用的状态栏中显示当前帧率（fps）。
 - [Plank](https://github.com/pinterest/plank) - 一个用于生成不可变模型对象的工具。
 - [Shark](https://github.com/kaandedeoglu/Shark) - 将 .xcassets 文件夹转换为类型安全枚举的 Swift 脚本。
@@ -632,26 +632,26 @@ pageClass: container-page container-columns
 - [SwiftLintXcode](https://github.com/ypresto/SwiftLintXcode) - 一个使用 SwiftLint 格式化代码的 Xcode 插件。
 - [fastlane-plugin-appicon](https://github.com/fastlane-community/fastlane-plugin-appicon) - 从主应用图标生成所需的图标尺寸和图标集。
 - [Duration](https://github.com/SwiftStudies/Duration) - 一个用于测量和报告操作耗时的简单 Swift 包。
-- [SBConstants](https://github.com/paulsamuels/SBConstants) - 通过从项目中的 storyboards 获取标识符来生成常量文件。
-- [Transformer](https://github.com/andresinaka/transformer) - 简易在线富文本字符串创建器。此工具让你直接在浏览器中格式化字符串，然后将富文本字符串代码复制粘贴到应用中。
+- [SBConstants](https://github.com/paulsamuels/SBConstants) - 通过从项目中的 storyboard 提取标识符来生成常量文件。
+- [Transformer](https://github.com/andresinaka/transformer) - 简易在线富文本字符串创建器。此工具让你直接在浏览器中格式化字符串，然后将富文本字符串代码复制粘贴到你的应用中。
 - [nef](https://github.com/bow-swift/nef) - 一组用于 Xcode Playground 的命令行工具：让你对以 Xcode Playground 编写的文档进行编译时验证，生成 markdown 文件，与 Jekyll 集成以构建微站点，以及与 Carbon 集成以导出代码片段。
 - [playgroundbook](https://github.com/playgroundbooks/playgroundbook) - 用于 Swift Playground 书籍的工具。
 - [xcenv](https://github.com/xcenv/xcenv) - 整理你的 Xcode 环境。
 - [Cichlid](https://github.com/dealforest/Cichlid) - 自动删除当前项目的 DerivedData 目录。
-- [StoryboardMerge](https://github.com/marcinolawski/StoryboardMerge) - Xcode storyboards 差异和合并工具。
+- [StoryboardMerge](https://github.com/marcinolawski/StoryboardMerge) - Xcode storyboard 差异和合并工具。
 - [AssetChecker 👮](https://github.com/freshOS/AssetChecker) - 保持 Assets.xcassets 文件整洁，并在出现可疑情况时发出警告。
 - [Retini](https://github.com/terwanerik/Retini) - 一个超简单的视网膜（2x、3x）图像转换器。
-- [Zolang](https://github.com/Zolang/Zolang) - 一种用于在 iOS、Android 和工具之间共享逻辑的编程语言。
+- [Zolang](https://github.com/Zolang/Zolang) - 一种在 iOS、Android 和工具之间共享逻辑的编程语言。
 - [SwiftCompilationPerformanceReporter](https://github.com/TumblrArchive/SwiftCompilationPerformanceReporter) - 为特定目标中的慢速 Swift 编译路径生成自动化报告。
 - [xib2Storyboard](https://github.com/novemberfiveco/xib2Storyboard) - 将 Xcode .xib 转换为 .storyboard 文件的工具。
-- [Misen](https://github.com/tasanobu/Misen) - 一个用于在 Swift 中轻松使用 Xcode Asset Catalog 的脚本。
+- [Misen](https://github.com/tasanobu/Misen) - 用于在 Swift 中轻松使用 Xcode Asset Catalog 的脚本。
 - [Ecno](https://github.com/xmartlabs/Ecno) - Ecno 是一个基于 UserDefaults 构建的任务状态管理器，使用纯 Swift 3 编写。
 - [Cutter](https://cutter.albemala.me/) - 一个从单个模板生成所有屏幕尺寸的 iOS 启动图（闪屏）的工具。
 - [GetUniversal.link](https://getuniversal.link/) - 免费的通用链接和 Apple App Site Association 测试工具。
-- [IBM Swift Sandbox](https://swift.sandbox.bluemix.net) - IBM Swift Sandbox 是一个交互式网站，让你可以在服务器环境中编写 Swift 代码并执行——基于 Linux！
+- [IBM Swift Sandbox](https://swift.sandbox.bluemix.net) - IBM Swift Sandbox 是一个交互式网站，让你编写 Swift 代码并在服务器环境中执行——基于 Linux！
 - [Nomad](https://nomad-cli.com) - 一套用于发送 APNs、创建和分发 `.ipa`、验证应用内购买收据等的命令行工具和库。
 - [Respresso Image Converter](https://respresso.io/image-converter) - 支持 iOS、Android 和 Web 的多平台图像转换器，支持 pdf、svg、vector drawable、jpg、png 和 webp 格式。
-- [Speculid](https://speculid.com) - 从 SVG、PNG 和 JPEG 文件生成图像集和应用图标。
+- [Speculid](https://speculid.com) - 从 SVG、PNG 和 JPEG 文件生成图像集和应用图标
 - [Storyboard -> SwiftUI Converter](https://swiftify.com/#/converter/storyboard2swiftui/) - Storyboard -> SwiftUI 转换器是一个将 .storyboard 和 .xib 转换为 SwiftUI 的转换器。
 - [Struct](https://www.get-struct.tools) - 一个为 iOS 和 Mac 开发者自动化创建和管理 Xcode 项目的工具。
 - [Swift Package Index](https://swiftpackageindex.com) - Swift 包列表，包含有关包质量和兼容性的许多信息。
@@ -661,19 +661,19 @@ pageClass: container-page container-columns
 ## 实用工具
 > 用于 iOS 的通用工具、扩展和瑞士军刀式辅助功能。
 - [SwifterSwift](https://github.com/SwifterSwift/SwifterSwift) - 一个包含超过400个原生Swift 4扩展的便捷集合，提升你的生产力。
-- [BlocksKit](https://github.com/BlocksKit/BlocksKit) - 你一直希望拥有的 Objective-C 块工具。
-- [libextobjc](https://github.com/jspahrsummers/libextobjc) - 一个扩展 Objective-C 编程语言的 Cocoa 库。
+- [BlocksKit](https://github.com/BlocksKit/BlocksKit) - 你一直希望拥有的 Objective-C block 工具。
+- [libextobjc](https://github.com/jspahrsummers/libextobjc) - 一个用于扩展 Objective-C 编程语言的 Cocoa 库。
 - [Then](https://github.com/devxoul/Then) - ✨ 为 Swift 初始化器提供的超甜语法糖。
 - [MMWormhole](https://github.com/mutualmobile/MMWormhole) - iOS应用与扩展之间的消息传递。
 - [InAppSettingsKit](https://github.com/futuretap/InAppSettingsKit) - 这个iOS框架允许设置显示在应用内，作为设置应用的补充或替代。
 - [EZSwiftExtensions](https://github.com/goktugyil/EZSwiftExtensions) - smirk：Swift 标准类型和类本应如此工作。
-- [ObjectiveSugar](https://github.com/supermarin/ObjectiveSugar) - 为人类设计的 Objective-C 扩展。Ruby 风格。
+- [ObjectiveSugar](https://github.com/supermarin/ObjectiveSugar) - 面向人类的 Objective-C 扩展。Ruby 风格。
 - [Closures](https://github.com/vhesener/Closures) - UIKit和Foundation的Swifty闭包。
 - [WhatsNew](https://github.com/BalestraPatrick/WhatsNew) - 应用更新后展示新功能，类似Pages、Numbers和Keynote。
-- [RandomKit](https://github.com/nvzqz/RandomKit/) - Swift 中的随机数据生成。
+- [RandomKit](https://github.com/nvzqz/RandomKit/) - 用 Swift 生成随机数据。
 - [Underscore.m](https://github.com/robb/Underscore.m) - 用于数据操作的 DSL。
 - [SwiftTweaks](https://github.com/Khan/SwiftTweaks) - 无需重新编译即可调整你的 iOS 应用！
-- [SwiftLinkPreview](https://github.com/LeonardoCardoso/SwiftLinkPreview) - 它从 URL 生成预览，抓取所有信息，如标题、相关文本和图片。
+- [SwiftLinkPreview](https://github.com/LeonardoCardoso/SwiftLinkPreview) - 它从 URL 生成预览，抓取标题、相关文本和图片等信息。
 - [ios_system](https://github.com/holzschu/ios_system) - iOS程序中system()的即插即用替代品。
 - [Sugar](https://github.com/hyperoslo/Sugar) - 与你的 Cocoa 搭配极佳的甜点。
 - [BFKit-Swift](https://github.com/FabrizioBrancati/BFKit-Swift) - 一个包含有用类的 Swift 集合，用于更快地开发应用。
@@ -708,26 +708,26 @@ pageClass: container-page container-columns
 - [SwiftBoost](https://github.com/sparrowcode/SwiftBoost) - 提升开发过程的Swift扩展集合。
 - [MoyaSugar](https://github.com/devxoul/MoyaSugar) - Moya 的语法糖。
 - [DuctTape](https://github.com/marty-suzuki/DuctTape) - 基于KeyPath dynamicMemberLookup的Swift语法糖。
-- [Outlets](https://github.com/phatblat/Outlets) - 用于验证 IBOutlet 和 IBAction 连接的工具函数。
+- [Outlets](https://github.com/phatblat/Outlets) - 用于验证 IBOutlet 和 IBAction 连接的实用函数。
 - [ActionClosurable](https://github.com/takasek/ActionClosurable) - 帮助将Objective-C风格的target/action转换为swifty闭包的扩展。
 - [FluxCapacitor](https://github.com/marty-suzuki/FluxCapacitor) - FluxCapacitor通过协议和typealias轻松实现Flux设计模式。
 - [DefaultStringConvertible](https://github.com/jessesquires/DefaultStringConvertible) - Swift类型的默认CustomStringConvertible实现。
 - [MissionControl-iOS](https://github.com/appculture/MissionControl-iOS) - 用 Swift 编写的超强远程配置工具（iOS、watchOS、tvOS、macOS）。
 - [VersionTrackerSwift](https://github.com/tbaranes/VersionTrackerSwift) - 跟踪用户之前安装过的应用版本。
-- [XExtensionItem](https://github.com/tumblr/XExtensionItem) - 在 iOS 应用和分享扩展之间更轻松地共享结构化数据。
+- [XExtensionItem](https://github.com/tumblr/XExtensionItem) - 更轻松地在 iOS 应用和分享扩展之间共享结构化数据。
 - [Notificationz](https://github.com/SwiftKitz/Notificationz) - 帮助你在 Swift 中掌控 NSNotificationCenter。
 - [SwiftProvisioningProfile](https://github.com/Sherlouk/SwiftProvisioningProfile) - 将配置文件解析为Swift模型。
 - [SwiftSortUtils](https://github.com/dsmatter/SwiftSortUtils) - 这个库让 Swift 中的排序更加愉快。它还允许你在 Swift 中重用旧的 NSSortDescriptor 实例。
 - [EasyAbout](https://github.com/JARMourato/EasyAbout) - 一种使用设置包轻松将 CocoaPods 许可证和应用版本添加到 iOS 应用的方法。
 - [OpenSourceController](https://github.com/floriangbh/OpenSourceController) - 显示应用中使用的库许可证的最简单方式。
 - [OpinionatedC](https://github.com/leoschweizer/OpinionatedC) - 因为 Objective-C 本应从 Smalltalk 继承更多。
-- [Once](https://github.com/luoxiu/Once) - 管理一次性操作的极简库。
+- [Once](https://github.com/luoxiu/Once) - 用于管理一次性操作的极简库。
 - [ReviewKit](https://github.com/simonmitchell/ReviewKit) - 一个框架，通过记录正面和负面操作，帮助使用SKStoreReviewController将评论提示请求限制在那些使用体验良好的用户。
-- [App-Update-Tracker](https://github.com/Stunner/App-Update-Tracker) - 轻松检测应用安装或更新并运行相应代码。
+- [App-Update-Tracker](https://github.com/Stunner/App-Update-Tracker) - 轻松检测应用安装或更新并执行相应代码。
 - [ContactsWrapper](https://github.com/abdullahselek/ContactsWrapper) - 一个易于使用的Objective-C联系人及联系人组封装。
 - [AEAppVersion](https://github.com/tadija/AEAppVersion) - 用 Swift 编写的简单轻量级 iOS 应用版本跟踪。
 - [TimeLord](https://github.com/JonFir/TimeLord) - Swift 中简单的 DateTime（NSDate）管理。
-- [UnsupportedOSVersionAlert](https://github.com/caloon/UnsupportedOSVersionAlert) - 如果用户使用不受支持的 iOS 版本（例如 iOS 测试版）的应用，则通过弹窗提醒用户。
+- [UnsupportedOSVersionAlert](https://github.com/caloon/UnsupportedOSVersionAlert) - 如果用户使用不受支持的 iOS 版本（例如 iOS 测试版）的应用，则通过弹出窗口提醒用户。
 - [BundleInfos](https://github.com/rollmind/BundleInfos) - 获取 Bundle 信息的简单方法，例如从 bundle 获取短版本号。
 - [ExtensionalSwift](https://github.com/4taras4/SwiftExtension) - 实用的Swift扩展集于一处。
 :::
@@ -780,7 +780,7 @@ pageClass: container-page container-columns
 ## 下拉刷新
 > 下拉刷新控件和动画。
 - [MJRefresh](https://github.com/CoderMJLee/MJRefresh) - 一种使用下拉刷新的简单方法。
-- [SVPullToRefresh](https://github.com/samvermette/SVPullToRefresh) - 用一行代码为任何 UIScrollView 添加下拉刷新和无限滚动。http://samvermette.com/314
+- [SVPullToRefresh](https://github.com/samvermette/SVPullToRefresh) - 用 1 行代码为任何 UIScrollView 添加下拉刷新和无限滚动。http://samvermette.com/314
 - [CBStoreHouseRefreshControl](https://github.com/coolbeet/CBStoreHouseRefreshControl) - 受 Storehouse iOS 应用启发的完全可定制下拉刷新控件。
 - [DGElasticPullToRefresh](https://github.com/gontovnik/DGElasticPullToRefresh) - 用 Swift 开发的 iOS 弹性下拉刷新。
 - [BreakOutToRefresh](https://github.com/dasdom/BreakOutToRefresh) - 使用 SpriteKit 实现的可播放下拉刷新视图。
@@ -791,7 +791,7 @@ pageClass: container-page container-columns
 - [KafkaRefresh](https://github.com/HsiaohuiHsiang/KafkaRefresh) - 动画、可定制且灵活的下拉刷新框架，用于更快更简单的 iOS 开发。
 - [CRRefresh](https://github.com/CRAnimation/CRRefresh) - 一种使用下拉刷新的简单方法。
 - [ReplaceAnimation](https://github.com/fruitcoder/ReplaceAnimation) - 用 Swift 编写的 UICollectionView 下拉刷新动画，带有粘性头部流布局。
-- [mntpulltoreact](https://github.com/mentionapp/mntpulltoreact) - 一个手势，多个操作。下拉刷新的进化版。
+- [mntpulltoreact](https://github.com/mentionapp/mntpulltoreact) - 一个手势，多种操作。下拉刷新的进化版。
 - [RainyRefreshControl](https://github.com/Onix-Systems/RainyRefreshControl) - 受 [概念](https://dribbble.com/shots/2242263--1-Pull-to-refresh-Freebie-Weather-Concept) 启发的 iOS 简单刷新控件。
 - [PullToRefreshSwift](https://github.com/dekatotoro/PullToRefreshSwift) - iOS 简单酷炫的 PullToRefresh 库，使用纯 Swift 编写。
 - [PullToRefreshCoreText](https://github.com/cemolcay/PullToRefreshCoreText) - 适用于所有 UIScrollView 类型类的 PullToRefresh 扩展，带有动画文本绘制风格。
@@ -842,8 +842,8 @@ pageClass: container-page container-columns
 - [folding-cell](https://github.com/Ramotion/folding-cell) - FoldingCell 是一个受折纸材料启发的可展开内容单元格。
 - [SWTableViewCell](https://github.com/CEWendel/SWTableViewCell) - 一个易用的 UITableViewCell 子类，实现可滑动的内容视图并暴露操作按钮（类似 iOS 7 邮件应用）。
 - [MGSwipeTableCell](https://github.com/MortimerGoro/MGSwipeTableCell) - UITableViewCell 子类，允许显示带有多种转场效果的可滑动按钮。
-- [SwipeCellKit](https://github.com/SwipeCellKit/SwipeCellKit) - 基于原生 Mail.app 的可滑动 UITableViewCell，用 Swift 实现。
-- [expanding-collection](https://github.com/Ramotion/expanding-collection) - ExpandingCollection 是一个卡片弹出/预览控制器。
+- [SwipeCellKit](https://github.com/SwipeCellKit/SwipeCellKit) - 基于原生 Mail.app 的可滑动 UITableViewCell，使用 Swift 实现。
+- [expanding-collection](https://github.com/Ramotion/expanding-collection) - ExpandingCollection 是一个卡片 peek/pop 控制器。
 - [CSStickyHeaderFlowLayout](https://github.com/CSStickyHeaderFlowLayout/CSStickyHeaderFlowLayout) - UITableView 的 UICollectionView 替代方案。支持更多功能，如视差头部、粘性分区头部。
 - [CHTCollectionViewWaterfallLayout](https://github.com/chiahsien/CHTCollectionViewWaterfallLayout) - 适用于 UICollectionView 的瀑布流（即 Pinterest 风格）布局。
 - [CollectionKit](https://github.com/SoySauceLab/CollectionKit) - 一个用于构建可复用数据驱动集合组件的现代 Swift 框架。
@@ -861,20 +861,20 @@ pageClass: container-page container-columns
 - [CenteredCollectionView](https://github.com/BenEmdon/CenteredCollectionView) - 一个轻量级的 UICollectionViewLayout，实现分页并居中单元格 🎡，使用 Swift 编写。
 - [Carbon](https://github.com/ra1028/Carbon) - 🚴 一个用于在 UITableView 和 UICollectionView 中构建基于组件的用户界面的声明式库。
 - [ParallaxTableViewHeader](https://github.com/Vinodh-G/ParallaxTableViewHeader) - 当 tableView 滚动时，UITableView 头部视图上的视差滚动效果。
-- [TimelineTableViewCell](https://github.com/kf99916/TimelineTableViewCell) - 用 Swift 3.0 编写的基于 UITableViewCell 的简单时间线视图。
-- [Static](https://github.com/venmo/Static) - 用 Swift 为 iOS 实现的简单静态表格视图。
+- [TimelineTableViewCell](https://github.com/kf99916/TimelineTableViewCell) - 使用 Swift 3.0 编写的基于 UITableViewCell 的简单时间线视图。
+- [Static](https://github.com/venmo/Static) - 用于 iOS 的 Swift 简单静态表格视图。
 - [ZYThumbnailTableView](https://github.com/liuzhiyi1992/ZYThumbnailTableView) - 一个只有缩略图单元格的 TableView，你可以通过手势让它展开其他扩展视图，全部可自定义。
 - [CascadingTableDelegate](https://github.com/edopelawi/CascadingTableDelegate) - 一种在 Swift 中编写更清晰的 UITableViewDelegate 和 UITableViewDataSource 的务实方式。
 - [DiffableDataSources](https://github.com/ra1028/DiffableDataSources) - 一个用于移植 UITableView/UICollectionViewDiffableDataSource 的库。
 - [ExpandableCell](https://github.com/younatics/ExpandableCell) - 完全重构的 YNExapnadableCell，更简洁、无 bug。适用于 iOS 的出色可展开、可折叠表格视图单元格。
 - [TableKit](https://github.com/maxsokolov/TableKit) - 使用 Swift 实现类型安全的声明式表格视图。
 - [GLTableCollectionView](https://github.com/giulio92/GLTableCollectionView) - 类似 Netflix 和 App Store 的 UITableView 与 UICollectionView 组合。
-- [SwiftSpreadSheet](https://github.com/stuffrabbit/SwiftSpreadsheet) - 用 Swift 编写的电子表格风格 CollectionViewLayout。完全可定制。
+- [SwiftSpreadSheet](https://github.com/stuffrabbit/SwiftSpreadsheet) - 用 Swift 编写的电子表格 CollectionViewLayout。完全可定制。
 - [ListPlaceholder](https://github.com/malkouz/ListPlaceholder) - ListPlaceholder 是一个 Swift 库，可轻松为你的 tableviews 或 collection views 添加 Facebook 风格的动画加载占位符。
 - [DataSources](https://github.com/muukii/DataSources) - 类型安全的数据驱动列表 UI 框架。（我们也可以使用 ASCollectionNode）
 - [QuickTableViewController](https://github.com/bcylin/QuickTableViewController) - 在 Swift 中创建设置 UITableView 的简单方法。
 - [TableFlip](https://github.com/mergesort/TableFlip) - 一种更简单的实现酷炫 UITableView 动画的方式！（╯°□°）╯︵ ┻━┻
-- [TableViewDragger](https://github.com/KyoheiG3/TableViewDragger) - UITableView 的单元格可以通过拖放重新排列。
+- [TableViewDragger](https://github.com/KyoheiG3/TableViewDragger) - UITableView 的单元格可通过拖放重新排列。
 - [KDDragAndDropCollectionView](https://github.com/mmick66/KDDragAndDropCollectionView) - 跨多个 UICollectionView 拖放数据。
 - [MYTableViewIndex](https://github.com/mindz-eye/MYTableViewIndex) - 一个像素完美的 UITableView 节索引替代品，用 Swift 编写。
 - [DTTableViewManager](https://github.com/DenTelezhkin/DTTableViewManager) - 面向协议的 UITableView 管理，由泛型和关联类型驱动。
@@ -885,7 +885,7 @@ pageClass: container-page container-columns
 - [CollapsibleTableSectionViewController](https://github.com/jeantimex/CollapsibleTableSectionViewController) - 一个支持表格视图中可折叠分区的 Swift 库。
 - [TLLayoutTransitioning](https://github.com/SwiftKickMobile/TLLayoutTransitioning) - iOS 中 UICollectionView 布局之间的增强过渡。
 - [TLIndexPathTools](https://github.com/SwiftKickMobile/TLIndexPathTools) - TLIndexPathTools 是一小组类，可以大大简化你的表格和集合视图。
-- [StickyCollectionView-Swift](https://github.com/matbeich/StickyCollectionView-Swift) - 用于呈现重叠单元格的 UICollectionView 布局。
+- [StickyCollectionView-Swift](https://github.com/matbeich/StickyCollectionView-Swift) - 用于展示重叠单元格的 UICollectionView 布局。
 - [WLEmptyState](https://github.com/wizeline/WLEmptyState) - 一个组件，允许你在 UITableView 数据集为空时自定义视图。
 - [PagingView](https://github.com/KyoheiG3/PagingView) - 无限分页、智能自动布局、类似 UIKit 的界面。
 - [MEVFloatingButton](https://github.com/manuelescrig/MEVFloatingButton) - 一个 iOS 即插即用的 UITableView、UICollectionView 和 UIScrollView 超类类别，用于在其上方显示可自定义的浮动按钮。
@@ -918,10 +918,10 @@ pageClass: container-page container-columns
 - [Pulley](https://github.com/52inc/Pulley) - 一个模仿 iOS 10 地图 UI 的库。
 - [NotchKit](https://github.com/HarshilShah/NotchKit) - 一种隐藏 iPhone X 刘海屏的简单方法。
 - [BAFluidView](https://github.com/antiguab/BAFluidView) - 模拟运动流体的 2D 视图的 UIView。
-- [OverlayContainer](https://github.com/applidium/OverlayContainer) - 一个用于开发基于覆盖层界面的库，例如 iOS 12 苹果地图或股票应用中呈现的界面。
+- [OverlayContainer](https://github.com/applidium/OverlayContainer) - 一个用于开发基于覆盖层界面的库，例如 iOS 12 苹果地图或股票应用中的界面。
 - [Cacao](https://github.com/PureSwift/Cacao) - 纯 Swift 跨平台 UIKit（Cocoa Touch）实现（支持 Linux）。
 - [Splitflap](https://github.com/yannickl/Splitflap) - 一个适用于 Swift 应用的简单翻页显示。
-- [GaugeKit](https://github.com/skywinder/GaugeKit) - 可自定义的仪表盘。轻松复现 Apple 风格的仪表盘。
+- [GaugeKit](https://github.com/skywinder/GaugeKit) - 可自定义的仪表盘，轻松复现 Apple 风格的仪表盘。
 - [LeeGo](https://github.com/wangshengjia/LeeGo) - 声明式、可配置且高度可复用的 UI 开发，如同搭建乐高积木。
 - [ElongationPreview](https://github.com/Ramotion/elongation-preview) - ElongationPreview 是一个优雅的推拉式视图控制器，支持 3D-Touch 和手势操作。
 - [Haptica](https://github.com/efremidze/Haptica) - 简易触觉反馈生成器。
@@ -929,12 +929,12 @@ pageClass: container-page container-columns
 - [SCTrelloNavigation](https://github.com/SergioChan/SCTrelloNavigation) - Trello 动画导航的 iOS 原生实现。
 - [JDFlipNumberView](https://github.com/calimarkus/JDFlipNumberView) - 模拟机场/火车站显示屏的翻页数字效果。
 - [DrawerKit](https://github.com/babylonhealth/DrawerKit) - DrawerKit 让 UIViewController 以类似于 Apple 地图应用的方式模态呈现另一个 UIViewController。
-- [BackgroundVideoiOS](https://github.com/Guzlan/BackgroundVideoiOS) - 一个 Swift 和 Objective-C 对象，可让你将背景视频添加到 iOS 视图。
-- [Pages](https://github.com/hyperoslo/Pages) - UIPageViewController 变得简单。
+- [BackgroundVideoiOS](https://github.com/Guzlan/BackgroundVideoiOS) - 一个 Swift 和 Objective-C 对象，可让你向 iOS 视图添加背景视频。
+- [Pages](https://github.com/hyperoslo/Pages) - 让 UIPageViewController 变得简单。
 - [FAQView](https://github.com/mukeshthawani/FAQView) - 一个用 Swift 编写的易于使用的 iOS FAQ 视图。
 - [SegmentedProgressBar](https://github.com/D-32/SegmentedProgressBar) - Snapchat / Instagram 故事风格的动画指示器。
-- [ShadowView](https://github.com/PierrePerrin/ShadowView) - 让 UIView 上的阴影管理变得简单。
-- [PageController](https://github.com/hirohisa/PageController) - 无限分页控制器，内容滚动和标题栏滚动带有延迟。
+- [ShadowView](https://github.com/PierrePerrin/ShadowView) - 让 UIView 的阴影管理变得简单。
+- [PageController](https://github.com/hirohisa/PageController) - 无限分页控制器，内容滚动时标题栏延迟跟随滚动。
 - [LTHRadioButton](https://github.com/rolandleth/LTHRadioButton) - 带有漂亮填充动画的单选按钮。
 - [Macaw-Examples](https://github.com/exyte/Macaw-Examples) - Macaw 库的各种用法。
 - [MEVHorizontalContacts](https://github.com/manuelescrig/MEVHorizontalContacts) - 一个 iOS UICollectionViewLayout 子类，用于显示联系人列表，并带有可配置的可展开菜单项。
@@ -958,7 +958,7 @@ pageClass: container-page container-columns
 - [SwiftyFORM](https://github.com/neoneye/SwiftyFORM) - SwiftyFORM 是一个用 Swift 编写的 iOS 表单框架
 - [ValidatedPropertyKit](https://github.com/SvenTiigi/ValidatedPropertyKit) - 使用属性包装器轻松验证你的属性。
 - [formvalidator-swift](https://github.com/ustwo/formvalidator-swift) - 一个以便捷方式验证文本字段和文本视图输入的框架。
-- [GenericPasswordRow](https://github.com/EurekaCommunity/GenericPasswordRow) - Eureka 的一个行，用于实现密码验证。
+- [GenericPasswordRow](https://github.com/EurekaCommunity/GenericPasswordRow) - Eureka 的一行，用于实现密码验证。
 - [Formalist](https://github.com/seedco/Formalist) - 适用于 iOS 的声明式表单构建框架
 :::
 
@@ -1011,11 +1011,11 @@ pageClass: container-page container-columns
 - [AZTabBarController](https://github.com/Minitour/AZTabBarController) - 一个用 Swift 3.0 编写的 iOS 自定义标签栏控制器。
 - [ExpandedTabBar](https://github.com/yervandsar/ExpandedTabBar) - 为 UITabBarController 中的“更多”项目设计的极具创意的解决方案。
 - [WormTabStrip](https://github.com/EzimetYusup/WormTabStrip) - 用 Swift 编写的漂亮 iOS ViewPager（灵感来自 Android [SmartTabLayout](https://github.com/ogaclejapan/SmartTabLayout)）。
-- [BEKCurveTabbar](https://github.com/behrad-kzm/BEKCurveTabbar) - 兼容 XCode +10，并可通过 Interface Builder 面板完全自定义。BEKCurveTabBar 派生自 UITabBar 类，兼容所有 iOS 设备。
+- [BEKCurveTabbar](https://github.com/behrad-kzm/BEKCurveTabbar) - 兼容 XCode +10，并可通过 Interface Builder 面板完全自定义。BEKCurveTabBar 继承自 UITabBar 类，兼容所有 iOS 设备。
 - [MiniTabBar](https://github.com/D-32/MiniTabBar) - 一个简洁的 UITabBar 替代方案。
-- [GGTabBar](https://github.com/Goles/GGTabBar) - 另一个 UITabBar 和 UITabBarController（iOS 标签栏）的替代品，但使用 Auto Layout 来安排其视图层次结构。
-- [ESTabBarController](https://github.com/ezescaruli/ESTabBarController) - 一个 iOS 标签栏控制器，支持高亮按钮并为其设置自定义操作。
-- [KYWheelTabController](https://github.com/ykyouhei/KYWheelTabController) - KYWheelTabController 是 UITabBarController 的子类。它显示圆形菜单而不是 UITabBar。
+- [GGTabBar](https://github.com/Goles/GGTabBar) - 另一个 UITabBar 和 UITabBarController（iOS 标签栏）的替代品，但使用 Auto Layout 来安排其视图层级。
+- [ESTabBarController](https://github.com/ezescaruli/ESTabBarController) - 一个 iOS 标签栏控制器，允许高亮按钮并为其设置自定义操作。
+- [KYWheelTabController](https://github.com/ykyouhei/KYWheelTabController) - KYWheelTabController 是 UITabBarController 的子类，它显示圆形菜单而不是 UITabBar。
 - [SmoothTab](https://github.com/yervandsar/SmoothTab) - 适用于 iOS 应用的平滑可自定义标签。
 :::
 
@@ -1039,7 +1039,7 @@ pageClass: container-page container-columns
 ::: masonry
 ## 日历
 > 日历视图、日期选择器和日程组件。
-- [FSCalendar](https://github.com/WenchaoD/FSCalendar) - 一个完全可定制的 iOS 日历库，兼容 Objective-C 和 Swift。
+- [FSCalendar](https://github.com/WenchaoD/FSCalendar) - 完全可定制的 iOS 日历库，兼容 Objective-C 和 Swift。
 - [JTAppleCalendar](https://github.com/patchthecode/JTAppleCalendar) - 非官方的 Swift Apple 日历库。视图。控件。适用于 iOS 和 tvOS
 - [CVCalendar](https://github.com/CVCalendar/CVCalendar) - 用 Swift (2.0) 编写的 iOS 8+ 自定义视觉日历。
 - [JTCalendar](https://github.com/jonathantribouharet/JTCalendar) - 一个适用于 iOS 的可定制日历视图。
@@ -1111,7 +1111,7 @@ pageClass: container-page container-columns
 - [Starscream](https://github.com/daltoniam/Starscream) - 适用于 iOS 和 macOS 的 Swift WebSocket 库。
 - [socket.io-client-swift](https://github.com/socketio/socket.io-client-swift) - 适用于 iOS/macOS 的 Socket.IO 客户端。
 - [SwiftSocket](https://github.com/swiftsocket/SwiftSocket) - 适用于 Apple Swift 语言的简单套接字库。
-- [Socks](https://github.com/vapor-community/sockets) - 纯 Swift 套接字：TCP、UDP；客户端、服务器；Linux、macOS。
+- [Socks](https://github.com/vapor-community/sockets) - 纯 Swift 套接字：TCP、UDP；客户端、服务端；Linux、macOS。
 - [Swift-ActionCableClient](https://github.com/danielrhodes/Swift-ActionCableClient) - ActionCable 是随 Rails 5 发布的新 WebSocket 服务器，可轻松为你的应用添加实时功能。
 :::
 
@@ -1144,7 +1144,7 @@ pageClass: container-page container-columns
 - [TwitterTextEditor](https://github.com/twitter/TwitterTextEditor) - 一个独立、灵活的 API，为 iOS 应用提供功能齐全的富文本编辑器。
 - [Down](https://github.com/iwasrobbed/Down) - 基于 cmark 构建的 Swift 超快 Markdown 渲染。
 - [libPhoneNumber-iOS](https://github.com/iziz/libPhoneNumber-iOS) - libphonenumber（Google 的电话号码处理库）的 iOS 移植。
-- [TextAttributes](https://github.com/delba/TextAttributes) - 一种更简单的组合属性字符串的方式。
+- [TextAttributes](https://github.com/delba/TextAttributes) - 一种更简单的属性字符串组合方式。
 - [MarkdownView](https://github.com/keitaoouchi/MarkdownView) - 适用于 iOS 的 Markdown 视图。
 - [Highlightr](https://github.com/raspu/Highlightr) - 一个 iOS 和 macOS 语法高亮器，支持 176 种语言，并附带 79 种样式。
 - [SwiftyMarkdown](https://github.com/SimonFairbairn/SwiftyMarkdown) - 将 Markdown 文件和字符串转换为 NSAttributedString。
@@ -1162,10 +1162,10 @@ pageClass: container-page container-columns
 - [Marklight](https://github.com/macteo/Marklight) - 适用于 iOS 的 Markdown 语法高亮器。
 - [Mustard](https://github.com/mathewsanders/Mustard) - Mustard 是一个 Swift 库，用于在按空白分割不够用时进行字符串分词。
 - [AztecEditor-iOS](https://github.com/wordpress-mobile/AztecEditor-iOS) - Aztec 是一个 Swift 库，提供具有 HTML 可视化编辑功能的 `UITextView` 子类。插件 API 支持自定义 HTML 转换，以满足您的需求。
-- [NSStringEmojize](https://github.com/diy/nsstringemojize) - 一个 NSString 分类，用于将 Emoji Cheat Sheet 代码转换为对应的 Unicode 字符。
+- [NSStringEmojize](https://github.com/diy/nsstringemojize) - 一个 NSString 分类，用于将 Emoji 速查表代码转换为对应的 Unicode 字符。
 - [Input Mask](https://github.com/RedMadRobot/input-mask-ios) - 基于模式的 iOS 用户输入格式化器、解析器和验证器。
 - [Translucid](https://github.com/Ekhoo/Translucid) - 轻量级库，用于将图像设置为文本背景。
-- [Smile](https://github.com/onmyway133/Smile) - Swift 中的 Emoji。
+- [Smile](https://github.com/onmyway133/Smile) - Swift 中的 Emoji 处理。
 - [AttributedTextView](https://github.com/evermeer/AttributedTextView) - 创建支持多个链接（包括话题标签和提及）的属性 UITextView 的最简单方法。
 - [Heimdall](https://github.com/henrinormak/Heimdall) - Heimdall 是 Security 框架的封装，用于简单的加密/解密操作。
 - [DTRichTextEditor](https://github.com/Cocoanetics/DTRichTextEditor) - 一个 iOS 富文本编辑器。
@@ -1195,7 +1195,7 @@ pageClass: container-page container-columns
 - [CountdownLabel](https://github.com/suzuki-0000/CountdownLabel) - 带有变形动画的简单倒计时 UILabel，以及一些实用功能。
 - [Preloader.Ophiuchus](https://github.com/Yalantis/Preloader.Ophiuchus) - 自定义标签，可对整个文本或字母应用动画。
 - [THLabel](https://github.com/tobihagemann/THLabel) - UILabel 子类，额外支持阴影模糊、内阴影、描边文本和填充渐变。
-- [TriLabelView](https://github.com/mukeshthawani/TriLabelView) - 用 Swift 编写的 iOS 三角形角标签视图。
+- [TriLabelView](https://github.com/mukeshthawani/TriLabelView) - 用 Swift 编写的 iOS 三角形角标视图。
 - [STULabel](https://github.com/stephan-tolksdorf/STULabel) - 一个比 UILabel 更快的标签视图，支持异步渲染、与 UIDragInteraction 的链接、非常灵活的文本截断、Auto Layout、UIAccessibility 等。
 :::
 
@@ -1277,7 +1277,7 @@ pageClass: container-page container-columns
 - [CRToast](https://github.com/cruffenach/CRToast) - 现代 iOS 吐司视图，满足你的通知需求。
 - [Toast-Swift](https://github.com/scalessec/Toast-Swift) - 一个为 UIView 对象类添加 toast 通知的 Swift 扩展。
 - [XLActionController](https://github.com/xmartlabs/XLActionController) - 用 Swift 编写的完全可定制和可扩展的操作表控制器。
-- [SPAlert](https://github.com/IvanVorobei/SPAlert) - 来自 Apple Music 和 App Store 反馈的原生弹窗。包含完成和心形预设。
+- [SPAlert](https://github.com/IvanVorobei/SPAlert) - 来自 Apple Music 和 AppStore 反馈的原生弹窗。包含 Done 和 Heart 预设。
 - [PMAlertController](https://github.com/pmusolino/PMAlertController) - PMAlertController 是 UIAlertController 的一个出色且可定制的替代品。
 - [Jelly](https://github.com/SebastianBoldt/Jelly) - Jelly 只需几行代码即可提供自定义视图控制器转场。
 - [SweetAlert](https://github.com/codestergit/SweetAlert-iOS) - 用 Swift 编写的 iOS 实时动画 Alert View。
@@ -1286,7 +1286,7 @@ pageClass: container-page container-columns
 - [RKDropdownAlert](https://github.com/cwRichardKim/RKDropdownAlert) - 极其简单的 UIAlertView 替代方案。
 - [RMDateSelectionViewController](https://github.com/CooperRS/RMDateSelectionViewController) - 以类似 UIAlertController 的方式使用 UIDatePicker 选择日期。
 - [CDAlertView](https://github.com/candostdagdeviren/CDAlertView) - 高度可定制的警报/通知/成功/错误/闹钟弹窗。
-- [Loaf](https://github.com/schmidyy/Loaf) - 一个用于轻松实现 iOS Toast 的简单框架。
+- [Loaf](https://github.com/schmidyy/Loaf) - 一个用于轻松实现 iOS Toasts 的简单框架。
 - [CFAlertViewController](https://github.com/Codigami/CFAlertViewController) - 帮助你在 iPad 和 iPhone 上显示和定制警报及操作表的库。
 - [BRYXBanner](https://github.com/bryx-inc/BRYXBanner) - 适用于 iOS 7+ 的轻量级下拉通知，使用 Swift 编写。
 - [Dodo](https://github.com/evgenyneu/Dodo) - 使用 Swift 编写的 iOS 消息栏。
@@ -1315,18 +1315,18 @@ pageClass: container-page container-columns
 - [BottomSheet](https://github.com/joomcode/BottomSheet) - 功能强大的底部抽屉组件，支持基于内容的尺寸、交互式关闭和导航控制器。
 - [Sheet](https://github.com/ParkGwangBeom/Sheet) - SHEET 帮助您轻松创建多种带有导航功能的动作面板，用于 Flipboard 应用。
 - [Alertift](https://github.com/sgr-ksmt/Alertift) - Swifty、现代的 UIAlertController 封装。
-- [NoticeBar](https://github.com/qiuncheng/NoticeBar) - 一个用 Swift 3 编写的简单 NoticeBar，类似于 QQ 通知视图。
+- [NoticeBar](https://github.com/qiuncheng/NoticeBar) - 一个用 Swift 3 编写的简单 NoticeBar，类似 QQ 通知视图。
 - [LNRSimpleNotifications](https://github.com/LISNR/LNRSimpleNotifications) - 简单的 Swift 应用内通知。LNRSimpleNotifications 是 TSMessages 的简化 Swift 移植版。
 - [CustomizableActionSheet](https://github.com/beryu/CustomizableActionSheet) - 操作表支持包含自定义视图和按钮。
 - [TOActionSheet](https://github.com/TimOliver/TOActionSheet) - 为 iOS 重新设计的自定义 UIActionSheet 控件。
-- [PCLBlurEffectAlert](https://github.com/hryk224/PCLBlurEffectAlert) - 带有 UIVisualEffectView 的 Swift AlertController。
+- [PCLBlurEffectAlert](https://github.com/hryk224/PCLBlurEffectAlert) - 带 UIVisualEffectView 的 Swift AlertController。
 - [FloatingActionSheetController](https://github.com/ra1028/FloatingActionSheetController) - FloatingActionSheetController 是一个用 Swift 编写的酷炫设计 ActionSheetController 库。
 - [BPStatusBarAlert](https://github.com/ppth0608/BPStatusBarAlert) - 显示在状态栏和导航栏下方的简单警报（类似 Facebook）。
 - [FCAlertView](https://github.com/krispenney/FCAlertView) - 适用于 iOS 的扁平化可定制 AlertView（Swift）。
 :::
 
 ::: masonry
-## TextField & TextView
+## TextField 与 TextView
 > UITextField 和 UITextView 子类，具有附加功能。
 - [JVFloatLabeledTextField](https://github.com/jverdi/JVFloatLabeledTextField) - 带有浮动标签的 UITextField 子类。
 - [TextFieldEffects](https://github.com/raulriera/TextFieldEffects) - 受 Codrops 启发的自定义 UITextField 效果，使用 Swift 构建。
@@ -1349,7 +1349,7 @@ pageClass: container-page container-columns
 - [UITextField-Navigation](https://github.com/T-Pham/UITextField-Navigation) - UITextField-Navigation 为你的 UITextField 键盘添加了上一个、下一个和完成按钮。
 - [TextFieldCounter](https://github.com/serralvo/TextFieldCounter) - UITextField 字符计数器，具有可爱的用户体验。
 - [VMaskTextField](https://github.com/viniciusmo/VMaskTextField) - VMaskTextField 是一个为 iOS 创建输入掩码的库。
-- [DTTextField](https://github.com/iDhaval/DTTextField) - DTTextField 是一个自定义文本字段，具有浮动占位符和错误标签，使用 Swift3.0 编写。
+- [DTTextField](https://github.com/iDhaval/DTTextField) - DTTextField 是一个自定义文本字段，具有浮动占位符和错误标签，使用 Swift 3.0 编写。
 - [IQDropDownTextField](https://github.com/hackiftekhar/IQDropDownTextField) - 支持使用 UIPickerView 的下拉选择的 TextField。
 - [HTYTextField](https://github.com/hanton/HTYTextField) - 一个带有弹跳占位符的 UITextField。
 - [PasswordTextField](https://github.com/PiXeL16/PasswordTextField) - 一个自定义 TextField，带有可切换图标，用于显示或隐藏密码，并强制实施良好的密码策略。
@@ -1358,9 +1358,9 @@ pageClass: container-page container-columns
 - [ARAutocompleteTextView](https://github.com/alexruperez/ARAutocompleteTextView) - UITextView 的子类，自动实时显示文本建议。非常适合电子邮件 Textviews。
 - [RSKPlaceholderTextView](https://github.com/ruslanskorb/RSKPlaceholderTextView) - 一个轻量级的 UITextView 子类，支持占位符。
 - [AwesomeTextField](https://github.com/aleksandrshoshiashvili/AwesomeTextFieldSwift) - Awesome TextField 是一个适用于 iOS 的简洁易用库。它高度可定制且易于使用。非常适合应用中的任何注册或登录表单。
-- [styled-text](https://github.com/blueapron/styled-text) - iOS 的声明式文本样式和简化的动态类型支持。
+- [styled-text](https://github.com/blueapron/styled-text) - 为 iOS 提供声明式文本样式和简化的 Dynamic Type 支持。
 - [CBPinEntryView](https://github.com/Fawxy/CBPinEntryView) - 使用 Swift 4.2 编写的可定制视图，适用于任何 PIN、验证码或密码输入。支持 iOS 12 中的一次性代码。
-- [RSFloatInputView](https://github.com/roytornado/RSFloatInputView) - 一个用 Swift 编写的浮动输入视图，具有平滑动画，并支持图标和分隔线。
+- [RSFloatInputView](https://github.com/roytornado/RSFloatInputView) - 一个用 Swift 编写的浮动输入视图，带有平滑动画，并支持图标和分隔线。
 :::
 
 ::: masonry
@@ -1391,11 +1391,11 @@ pageClass: container-page container-columns
 > 侧边菜单、下拉菜单、上下文菜单和导航抽屉。
 - [RESideMenu](https://github.com/romaonthego/RESideMenu) - 受 Dribbble 作品启发的 iOS 7/8 风格侧边菜单，带有视差效果。
 - [SideMenu](https://github.com/jonkykong/SideMenu) - 用 Swift 编写的简单侧边菜单控件，受 Facebook 启发。支持左右两侧。大量定制和动画选项。可在 Storyboard 中实现，无需代码。
-- [ViewDeck](https://github.com/ViewDeck/ViewDeck) - Path 2.0 或 Facebook iOS 应用中滑动功能的实现。
+- [ViewDeck](https://github.com/ViewDeck/ViewDeck) - Path 2.0 或 Facebook iOS 应用中的滑动功能实现。
 - [PageMenu](https://github.com/PageMenu/PageMenu) - 一个分页菜单控制器，由放置在滚动视图中的其他视图控制器构建（如 Spotify、Windows Phone、Instagram）。
 - [Parchment](https://github.com/rechsteiner/Parchment) - 一个带有高度可定制菜单的分页视图控制器。基于 UICollectionView，支持自定义布局和无限数据源。
 - [Persei](https://github.com/Yalantis/Persei) - 用 Swift 编写的适用于 UITableView / UICollectionView / UIScrollView 的动画顶部菜单。
-- [CircleMenu](https://github.com/Ramotion/circle-menu) - 一个动画的多选项菜单按钮。
+- [CircleMenu](https://github.com/Ramotion/circle-menu) - 一个带动画的多选项菜单按钮。
 - [SlideMenuControllerSwift](https://github.com/dekatotoro/SlideMenuControllerSwift) - 基于 Google+、iQON、Feedly、Ameba iOS 应用的 iOS 滑动菜单视图。使用纯 Swift 编写。
 - [GuillotineMenu](https://github.com/Yalantis/GuillotineMenu) - 我们的 Guillotine 菜单转场动画用 Swift 实现，让人联想到著名的杀戮机器。
 - [Side-Menu.iOS](https://github.com/Yalantis/Side-Menu.iOS) - 带有可定制 UI 的动画侧边菜单。
@@ -1410,30 +1410,30 @@ pageClass: container-page container-columns
 - [SwipeMenuViewController](https://github.com/yysskk/SwipeMenuViewController) - 可滑动的标签和菜单视图及视图控制器。
 - [IGLDropDownMenu](https://github.com/bestwnh/IGLDropDownMenu) - 一个带有漂亮动画且易于定制的 iOS 下拉菜单。
 - [SPLarkController](https://github.com/IvanVorobei/SPLarkController) - 带有按钮和开关的设置屏幕。
-- [ContextMenu](https://github.com/GitHawkApp/ContextMenu) - 一个受 Things 3 启发的 iOS 上下文菜单 UI。
+- [ContextMenu](https://github.com/GitHawkApp/ContextMenu) - 受 Things 3 启发的 iOS 上下文菜单界面。
 - [FlowingMenu](https://github.com/yannickl/FlowingMenu) - 使用 Swift 实现交互式视图转场，以流动和弹跳效果显示菜单。
-- [PopMenu](https://github.com/xhzengAIB/PopMenu) - PopMenu 是一个受新浪微博 / 网易应用启发的弹出动画菜单。
+- [PopMenu](https://github.com/xhzengAIB/PopMenu) - PopMenu 是受新浪微博 / 网易应用启发的弹出动画菜单。
 - [CircleBar](https://github.com/softhausHQ/CircleBar) - 🔶 一个有趣、易用的 iOS 标签栏导航控制器。
 - [FAPanels](https://github.com/fahidattique55/FAPanels) - FAPanels 用于转场
 - [FanMenu](https://github.com/exyte/fan-menu) - 基于 Macaw 的圆形布局菜单。
-- [InteractiveSideMenu](https://github.com/handsomecode/InteractiveSideMenu) - 用 Swift 3 编写的可定制 iOS 交互式侧边菜单。
+- [InteractiveSideMenu](https://github.com/handsomecode/InteractiveSideMenu) - 使用 Swift 3 编写的可定制 iOS 交互式侧边菜单。
 - [AirBar](https://github.com/uptechteam/AirBar) - 用 Swift 3 编写的由 UIScrollView 驱动的可展开菜单。
 - [SSASideMenu](https://github.com/SSA111/SSASideMenu) - RESideMenu 的 Swift 实现。一个 iOS 7/8 风格的侧边菜单，带有视差效果。
 - [LLSlideMenu](https://github.com/lilei644/LLSlideMenu) - 这是一个适用于 iOS 应用的弹簧滑动菜单。
 - [SwiftyMenu](https://github.com/KarimEbrahemAbdelaziz/SwiftyMenu) - 一个简单优雅的 iOS 下拉菜单 🔥💥
 - [MKDropdownMenu](https://github.com/maxkonovalov/MKDropdownMenu) - 一个适用于 iOS 的下拉菜单，具有许多可定制参数，以满足任何需求。
-- [ExpandingMenu](https://github.com/monoqlo/ExpandingMenu) - ExpandingMenu 是一个用 Swift 编写的 iOS 菜单按钮。
+- [ExpandingMenu](https://github.com/monoqlo/ExpandingMenu) - ExpandingMenu 是使用 Swift 编写的 iOS 菜单按钮。
 - [FrostedSidebar](https://github.com/edekhayser/FrostedSidebar) - 使用 Swift 和 iOS 8 API 实现的汉堡菜单。
 - [XXXRoundMenuButton](https://github.com/zsy78191/XXXRoundMenuButton) - 一个简单的圆形菜单。
 - [CategorySliderView](https://github.com/cemolcay/CategorySliderView) - 用于选择类别的滑块视图。可添加任何 UIView 类型作为类别项目视图。完全可自定义。
 - [Dropdowns](https://github.com/onmyway133/Dropdowns) - 💧 Swift 中的下拉菜单
-- [RadialMenu](https://github.com/bradjasper/radialmenu) - RadialMenu 是一个自定义控件，用于提供触摸上下文菜单（如 iOS 8 中的 iMessage 录制），使用 Swift 和 POP 构建。
+- [RadialMenu](https://github.com/bradjasper/radialmenu) - RadialMenu 是一个自定义控件，用于提供触摸上下文菜单（如 iOS 8 中的 iMessage 录音），使用 Swift 和 POP 构建。
 - [DropDownMenuKit](https://github.com/qmathe/DropDownMenuKit) - 一个简单、模块化且高度可定制的 UIKit 菜单，可附加到导航栏或工具栏，使用 Swift 编写。
 - [DTPagerController](https://github.com/tungvoduc/DTPagerController) - 一个完全可定制的容器视图控制器，用于在水平滚动器中显示一组视图控制器。
 - [AKSideMenu](https://github.com/dogo/AKSideMenu) - 带有视差效果的漂亮 iOS 侧边菜单库。
 - [VLDContextSheet](https://github.com/vangelov/VLDContextSheet) - 类似于 Pinterest iOS 应用中的上下文菜单。
 - [RHSideButtons](https://github.com/robertherdzik/RHSideButtons) - 该库为 iOS 提供了易于实现的 Android（Material Design）浮动操作按钮变体。您可以将其用作应用的小型侧边菜单。
-- [KWDrawerController](https://github.com/Kawoou/KWDrawerController) - 抽屉视图控制器，易于使用！
+- [KWDrawerController](https://github.com/Kawoou/KWDrawerController) - 易于使用的抽屉视图控制器！
 - [IGCMenu](https://github.com/sunilsharma08/IGCMenu) - 带有动画的网格和圆形菜单，易于定制。
 :::
 
@@ -1494,10 +1494,10 @@ pageClass: container-page container-columns
 > 引导页、逐步介绍和入门教程。
 - [Onboard](https://github.com/mamaral/Onboard) - 只需几行代码即可轻松创建美观且引人入胜的引导体验。
 - [JazzHands](https://github.com/IFTTT/JazzHands) - Jazz Hands 是一个基于关键帧的简单动画框架，适用于 UIKit。动画可以通过手势、滚动视图、KVO 或 ReactiveCocoa 进行控制。
-- [Instructions](https://github.com/ephread/Instructions) - 轻松为你的 iOS 项目添加可自定义的引导标记。
+- [Instructions](https://github.com/ephread/Instructions) - 轻松为你的 iOS 项目添加可定制的教练标记。
 - [WhatsNewKit](https://github.com/SvenTiigi/WhatsNewKit) - 展示你出色的新应用功能。
 - [EAIntroView](https://github.com/ealeksandrov/EAIntroView) - 高度可定制的即插即用介绍视图解决方案。
-- [RazzleDazzle](https://github.com/IFTTT/RazzleDazzle) - 一个用 Swift 编写的简单关键帧动画框架，适用于 iOS，非常适合滚动应用介绍。
+- [RazzleDazzle](https://github.com/IFTTT/RazzleDazzle) - 一个基于关键帧的简单 iOS 动画框架，用 Swift 编写，非常适合滚动式应用介绍。
 - [AMPopTip](https://github.com/andreamazz/AMPopTip) - 一个动画弹出视图，从给定框架弹出，非常适合细微的UI提示和引导。
 - [paper-onboarding](https://github.com/Ramotion/paper-onboarding) - PaperOnboarding 是一个材料设计风格的滑动组件。
 - [Presentation](https://github.com/hyperoslo/Presentation) - Presentation 帮助你制作教程、发布说明和动画页面。
@@ -1507,12 +1507,12 @@ pageClass: container-page container-columns
 - [VideoSplashKit](https://github.com/svhawks/VideoSplashKit) - VideoSplashKit - 一个 UIViewController 库，用于创建带背景视频的简单介绍页面。
 - [AlertOnboarding](https://github.com/PhilippeBoisney/AlertOnboarding) - 一个简单而美观的AlertView，用于引导用户进入你的精彩世界。
 - [ICETutorial](https://github.com/icepat/ICETutorial) - 一个类似 Path 3.X App 中介绍的漂亮教程。
-- [GHWalkThrough](https://github.com/GnosisHub/GHWalkThrough) - 一个基于 UICollectionView 的即插即用组件，用于制作介绍页面。
-- [OnboardKit](https://github.com/NikolaKirev/OnboardKit) - 为你的 iOS 应用提供可自定义的用户引导。
+- [GHWalkThrough](https://github.com/GnosisHub/GHWalkThrough) - 一个基于 UICollectionView 的即插即用组件，用于引导页视图。
+- [OnboardKit](https://github.com/NikolaKirev/OnboardKit) - 为你的 iOS 应用提供可定制的用户引导。
 - [Material Showcase iOS](https://github.com/aromajoin/material-showcase-ios) - 一个优雅美观的 iOS 应用展示组件。
 - [SwiftyWalkthrough](https://github.com/ruipfcosta/SwiftyWalkthrough) - 在应用中创建出色引导体验的最简单方式，由 Swift 驱动。
 - [AwesomeSpotlightView](https://github.com/aleksandrshoshiashvili/AwesomeSpotlightView) - 用于创建精彩教程或教育用户使用应用的工具。或者只是高亮屏幕上的某些内容。使用Swift编写。
-- [Minamo](https://github.com/yukiasai/Minamo) - 用 Swift 编写的简单引导标记库。
+- [Minamo](https://github.com/yukiasai/Minamo) - 用 Swift 编写的简单教练标记库。
 :::
 
 ::: masonry
@@ -1575,9 +1575,9 @@ pageClass: container-page container-columns
 
 ::: masonry
 ## 其他 Xcode
-> 额外的 Xcode 插件、辅助工具和实用程序。
+> 其他 Xcode 插件、辅助工具和实用程序。
 - [Synx](https://github.com/venmo/synx) - 一个命令行工具，用于重新组织 Xcode 项目文件夹以匹配 Xcode 分组。
-- [Swift Macros 🚀](https://github.com/krzysztofzablocki/Swift-Macros) - 社区创建的宏及相关学习资源的精选列表。
+- [Swift Macros 🚀](https://github.com/krzysztofzablocki/Swift-Macros) - 精选的社区创建的宏及相关学习资源列表。
 - [SBShortcutMenuSimulator](https://github.com/DeskConnect/SBShortcutMenuSimulator) - 模拟器中的 3D Touch 快捷操作。
 - [Xcode Developer Disk Images](https://github.com/haikieu/xcode-developer-disk-image-all-platforms) - 当你想要将构建部署到设备时，需要 Xcode Developer Disk Images，但有时你的 Xcode 未更新到最新的 Disk Images，你可以在这里方便地找到它们。
 - [awesome-xcode-scripts](https://github.com/aashishtamsya/awesome-xcode-scripts) - 精选的实用 xcode 脚本列表。
@@ -1634,7 +1634,7 @@ pageClass: container-page container-columns
 > 面向 iOS 开发者的视频教程、主题演讲录音和会议演讲。
 - [Awesome-Swift-Education](https://github.com/hsavit1/Awesome-Swift-Education) - 学习 Swift 的所有资源。
 - [Awesome-Swift-Playgrounds](https://github.com/uraimo/Awesome-Swift-Playgrounds) - 一份精彩的 Swift Playground 列表！
-- [The Swift Summary Book](https://github.com/jakarmy/swift-summary) - 在 Playgrounds 上编写的 Apple Swift 语言摘要。
+- [The Swift Summary Book](https://github.com/jakarmy/swift-summary) - 用 Playgrounds 编写的 Apple Swift 语言摘要。
 - [learn-swift](https://github.com/nettlep/learn-swift) - 通过这些 playground 以交互方式学习 Apple 的 Swift 编程语言。
 - [Conferences.digital](https://github.com/zagahr/Conferences.digital) - 在原生 macOS 应用中观看会议视频。
 - [AppCoda](https://www.appcoda.com/)
@@ -1845,9 +1845,9 @@ pageClass: container-page container-columns
 - [HMSegmentedControl](https://github.com/HeshamMegid/HMSegmentedControl) - 一个可直接替换 UISegmentedControl 的控件，模仿 Google Currents 及其他 Google 产品中使用的分段控件样式。
 - [BetterSegmentedControl](https://github.com/gmarm/BetterSegmentedControl) - 一个易于使用、可自定义的 UISegmentedControl 和 UISwitch 替代品。
 - [DGRunkeeperSwitch](https://github.com/gontovnik/DGRunkeeperSwitch) - Runkeeper 设计风格的开关控件（两部分分段控件）。
-- [TwicketSegmentedControl](https://github.com/twicketapp/TwicketSegmentedControl) - 用于 iOS 的自定义 UISegmentedControl 替代品，使用 Swift 编写。
-- [SJFluidSegmentedControl](https://github.com/sasojadrovski/SJFluidSegmentedControl) - 具有自定义外观和交互动画的分段控件。使用 Swift 3.0 编写。
-- [PinterestSegment](https://github.com/TBXark/PinterestSegment) - 类似 Pinterest 的分段控件，带有遮罩动画。
+- [TwicketSegmentedControl](https://github.com/twicketapp/TwicketSegmentedControl) - 为 iOS 设计的自定义 UISegmentedControl 替代品，使用 Swift 编写。
+- [SJFluidSegmentedControl](https://github.com/sasojadrovski/SJFluidSegmentedControl) - 一个具有自定义外观和交互动画的分段控件，使用 Swift 3.0 编写。
+- [PinterestSegment](https://github.com/TBXark/PinterestSegment) - 一个类似 Pinterest 的分段控件，带有遮罩动画。
 - [LUNSegmentedControl](https://github.com/Stormotion-Mobile/LUNSegmentedControl) - 带有交互动画的可自定义分段控件。
 - [MultiSelectSegmentedControl](https://github.com/yonat/MultiSelectSegmentedControl) - 为标准 `UISegmentedControl` 添加多选功能。
 :::
@@ -1855,16 +1855,16 @@ pageClass: container-page container-columns
 ::: masonry
 ## 按钮
 > 可定制的按钮控件和辅助工具。
-- [LiquidFloatingActionButton](https://github.com/yoavlt/LiquidFloatingActionButton) - 液态 Material Design 浮动操作按钮。
+- [LiquidFloatingActionButton](https://github.com/yoavlt/LiquidFloatingActionButton) - 液态 Material Design 浮动操作按钮
 - [DOFavoriteButton](https://github.com/okmr-d/DOFavoriteButton) - 用 Swift 编写的可爱动画按钮。
 - [VBFPopFlatButton](https://github.com/victorBaro/VBFPopFlatButton) - 使用 Facebook POP 动画的扁平按钮，具有 9 种不同状态。
 - [BEMCheckBox](https://github.com/Boris-Em/BEMCheckBox) - 适用于 iOS 的优雅复选框。
-- [LGButton](https://github.com/loregr/LGButton) - 原生 UIControl 的完全可定制子类，无需编写任何代码即可创建漂亮的按钮。
-- [Floaty](https://github.com/kciter/Floaty) - heart：iOS 浮动操作按钮。
+- [LGButton](https://github.com/loregr/LGButton) - 原生 UIControl 的完全可定制子类，无需编写任何代码即可创建精美按钮。
+- [Floaty](https://github.com/kciter/Floaty) - heart：iOS 浮动操作按钮
 - [TransitionButton](https://github.com/AladinWay/TransitionButton) - 用于加载和过渡动画的 UIButton 子类。
 - [ZFRippleButton](https://github.com/zoonooz/ZFRippleButton) - 受 Google Material Design 启发的自定义 UIButton 效果。
 - [WCLShineButton](https://github.com/imwcl/WCLShineButton) - 这是一个 iOS UI 库。具有闪光等效果。
-- [FloatingButton](https://github.com/exyte/FloatingButton) - 使用 SwiftUI 创建的易于定制的浮动按钮菜单。
+- [FloatingButton](https://github.com/exyte/FloatingButton) - 使用 SwiftUI 轻松定制的浮动按钮菜单。
 - [DynamicButton](https://github.com/yannickl/DynamicButton) - 又一个用 Swift 编写的动画扁平按钮。
 - [HTPressableButton](https://github.com/Famolus/HTPressableButton) - 扁平设计可按压按钮。
 - [PMSuperButton](https://github.com/pmusolino/PMSuperButton) - 一个功能强大的 UIButton，可从 Storyboard 定制！
@@ -1872,7 +1872,7 @@ pageClass: container-page container-columns
 - [SwiftyButton](https://github.com/TakeScoop/SwiftyButton) - 用 Swift 编写的简单且可定制的按钮。
 - [TORoundedButton](https://github.com/TimOliver/TORoundedButton) - 高性能圆角按钮控件。
 - [OnOffButton](https://github.com/rakaramos/OnOffButton) - 自定义开/关动画 UIButton，用 Swift 编写。由 Creativedash 开发。
-- [JOEmojiableBtn](https://github.com/lojals/JOEmojiableBtn) - 类似 Facebook 反应的 Emoji 选择器。
+- [JOEmojiableBtn](https://github.com/lojals/JOEmojiableBtn) - 类似 Facebook Reactions 的表情选择器。
 - [SSBouncyButton](https://github.com/StyleShare/SSBouncyButton) - iOS7 风格的弹跳按钮 UI 组件。
 - [EasySocialButton](https://github.com/Minitour/EasySocialButton) - 创建漂亮的社交认证按钮的简单方法。
 :::
@@ -1912,13 +1912,13 @@ pageClass: container-page container-columns
 :::
 
 ::: masonry
-## ScrollView
+## 滚动视图
 > 自定义 UIScrollView 子类和滚动辅助工具。
 - [SpreadsheetView](https://github.com/bannzai/SpreadsheetView) - 适用于 iOS 应用的完全可配置电子表格视图用户界面。使用此框架，你可以像使用 Excel 一样轻松创建复杂布局，如日程表、甘特图或时间表。
 - [VegaScroll](https://github.com/AppliKeySolutions/VegaScroll) - VegaScroll 是一个完全用 Swift 4 编写的轻量级 UICollectionView 动画流布局，兼容 iOS 11 和 Xcode 9。
-- [SegementSlide](https://github.com/Jiar/SegementSlide) - 多层 UIScrollView 嵌套滚动解决方案。
+- [SegementSlide](https://github.com/Jiar/SegementSlide) - 多层级 UIScrollView 嵌套滚动解决方案。
 - [UIScrollView-InfiniteScroll](https://github.com/pronebird/UIScrollView-InfiniteScroll) - UIScrollView 无限滚动分类。
-- [AppStoreStyleHorizontalScrollView](https://github.com/terenceLuffy/AppStoreStyleHorizontalScrollView) - 应用商店风格的水平滚动视图。
+- [AppStoreStyleHorizontalScrollView](https://github.com/terenceLuffy/AppStoreStyleHorizontalScrollView) - App Store 风格的水平滚动视图。
 - [PullToDismiss](https://github.com/sgr-ksmt/PullToDismiss) - 在 Swift 中，你可以通过拉动 scrollview 或 navigationbar 来关闭模态视图控制器。
 - [SlideController](https://github.com/touchlane/SlideController) - SlideController 是完全用 Swift 编写的简单灵活的 UI 组件。它是基于泛型类型构建的 UIPageViewController 的绝佳替代品。
 - [ShelfView-iOS](https://github.com/tdscientist/ShelfView-iOS) - 用于在书架上显示书籍的 iOS 自定义视图。
@@ -1929,7 +1929,7 @@ pageClass: container-page container-columns
 ::: masonry
 ## UIPageControl
 > UIPageControl 的替代方案和分页指示器。
-- [CHIPageControl](https://github.com/ChiliLabs/CHIPageControl) - 一组很酷的动画页面控件，用于替换无聊的 UIPageControl。
+- [CHIPageControl](https://github.com/ChiliLabs/CHIPageControl) - 一组炫酷的动画页面控件，用于替代无聊的 UIPageControl。
 - [TKRubberIndicator](https://github.com/TBXark/TKRubberIndicator) - 用 Swift 编写的橡皮筋指示器。
 - [PageControls](https://github.com/popwarsweet/PageControls) - 这是一组自定义页面控件，用于替换 UIPageControl，灵感来自这里找到的一个 dribbble 作品。
 :::
@@ -2012,7 +2012,7 @@ pageClass: container-page container-columns
 ::: masonry
 ## 开关
 > 自定义 UISwitch 替代品和切换控件。
-- [RAMPaperSwitch](https://github.com/Ramotion/paper-switch) - RAMPaperSwitch 是一个 Swift 模块，当开关打开时会在父视图上绘制覆盖层。
+- [RAMPaperSwitch](https://github.com/Ramotion/paper-switch) - RAMPaperSwitch 是一个 Swift 模块，当开关打开时会在父视图上绘制一层覆盖效果。
 - [AIFlatSwitch](https://github.com/cocoatoucher/AIFlatSwitch) - iOS 上 UISwitch 的扁平化替代组件。
 - [TKSwitcherCollection](https://github.com/TBXark/TKSwitcherCollection) - 一个动画开关集合。
 - [SevenSwitch](https://github.com/bvogelzang/SevenSwitch) - iOS 7 风格的 UISwitch 即插即用替代品。
@@ -2029,9 +2029,9 @@ pageClass: container-page container-columns
 - [FontAwesomeKit](https://github.com/PrideChung/FontAwesomeKit) - iOS 图标字体库，目前支持 Font-Awesome、Foundation icons、Zocial 和 ionicons。
 - [ios-fontawesome](https://github.com/alexdrone/ios-fontawesome) - NSString+FontAwesome。
 - [FontAwesome.swift](https://github.com/thii/FontAwesome.swift) - 在 Swift 项目中使用 FontAwesome。
-- [UIFontComplete](https://github.com/Nirma/UIFontComplete) - 适用于 iOS 和 tvOS 的字体管理（系统与自定义）。
+- [UIFontComplete](https://github.com/Nirma/UIFontComplete) - 适用于 iOS 和 tvOS 的字体管理（系统字体和自定义字体）。
 - [SwiftIconFont](https://github.com/0x73/SwiftIconFont) - iOS 图标字体（FontAwesome、Iconic、Ionicon、Octicon、Themify、MapIcon、MaterialIcon）。
-- [SwiftIcons](https://github.com/ranesr/SwiftIcons) - 一个使用不同字体图标的库：dripicons、emoji、font awesome、icofont、ionicons、linear icons、map icons、material icons、open iconic、state、weather。支持 UIImage、UIImageView、UILabel、UIButton、UISegmentedControl、UITabBarItem、UISlider、UIBarButtonItem、UIViewController、UITextfield、UIStepper。
+- [SwiftIcons](https://github.com/ranesr/SwiftIcons) - 一个用于使用不同字体图标的库：dripicons、emoji、font awesome、icofont、ionicons、linear icons、map icons、material icons、open iconic、state、weather。支持 UIImage、UIImageView、UILabel、UIButton、UISegmentedControl、UITabBarItem、UISlider、UIBarButtonItem、UIViewController、UITextfield、UIStepper。
 - [Font-Awesome-Swift](https://github.com/Vaberer/Font-Awesome-Swift) - 适用于 iOS 的 Font Awesome Swift 库。
 - [GoogleMaterialDesignIcons](https://github.com/dekatotoro/GoogleMaterialDesignIcons) - 适用于 iOS 的 Google Material Design 图标字体。
 - [FontAwesomeKit.Swift](https://github.com/qiuncheng/FontAwesomeKit.Swift) - iOS 开发者使用 FontAwesome 图标的更好选择。
@@ -2047,15 +2047,15 @@ pageClass: container-page container-columns
 
 ::: masonry
 ## 滑块
-> UISlider 子类和自定义滑块控件。
+> UISlider 子类及自定义滑块控件。
 - [HGCircularSlider](https://github.com/HamzaGhazouani/HGCircularSlider) - 一个用于 iOS 应用的自定义可复用圆形滑块控件。
 - [Fluid Slider](https://github.com/Ramotion/fluid-slider) - 一个带有弹出气泡显示所选精确值的滑块控件。
 - [ASValueTrackingSlider](https://github.com/alskipp/ASValueTrackingSlider) - 一个 UISlider 子类，在弹出视图中显示滑块值。
 - [TTRangeSlider](https://github.com/TomThorpe/TTRangeSlider) - 一个类似 UISlider 的滑块，但允许选择最小和最大范围。
 - [RangeSeekSlider](https://github.com/WorldDownTown/RangeSeekSlider) - 一个用于 iOS 的可自定义范围滑块。
-- [AGCircularPicker](https://github.com/agilie/AGCircularPicker) - AGCircularPicker 是一个有用的组件，用于创建管理任意计算参数的控制器。
+- [AGCircularPicker](https://github.com/agilie/AGCircularPicker) - AGCircularPicker 是一个有助于创建控制器的组件，用于管理任何计算参数。
 - [StepSlider](https://github.com/spromicky/StepSlider) - StepSlider 是 UISlider 的自定义实现，用于预设整数值。
-- [MultiSlider](https://github.com/yonat/MultiSlider) - UISlider 克隆，支持多个滑块和值、可选吸附间隔、可选值标签。
+- [MultiSlider](https://github.com/yonat/MultiSlider) - UISlider 克隆，支持多个拇指和值、可选吸附间隔、可选值标签。
 - [RangeSlider](https://github.com/warchimede/RangeSlider) - 一个用 Swift 制作的简单范围滑块。
 - [MARKRangeSlider](https://github.com/vadymmarkov/MARKRangeSlider) - 一个带有两个滑块（范围滑块）的自定义可复用滑块控件。
 - [CircleSlider](https://github.com/shushutochako/CircleSlider) - CircleSlider 是一个圆形滑块库，使用纯 Swift 编写。
@@ -2104,7 +2104,7 @@ pageClass: container-page container-columns
 :::
 
 ::: masonry
-## Web 视图
+## Web View
 > WKWebView 和 UIWebView 的封装和辅助工具。
 - [SVWebViewController](https://github.com/TransitApp/SVWebViewController) - 一个可直接嵌入的 iOS 应用内浏览器。
 - [SwiftWebVC](https://github.com/meismyles/SwiftWebVC) - 一个可直接嵌入的 Swift iOS 应用内浏览器。
@@ -2148,7 +2148,7 @@ pageClass: container-page container-columns
 - [nef](https://github.com/bow-swift/nef-plugin) - 此 Xcode 扩展允许你选择代码并将其导出为代码片段。可在 Mac App Store 上获取。
 - [XcodeEquatableGenerator](https://github.com/sergdort/XcodeEquatableGenerator) - Xcode 8 源代码扩展将根据类型和字段选择生成对 Swift Equatable 协议的遵循。
 - [CleanClosureXcode](https://github.com/BalestraPatrick/CleanClosureXcode) - 一个用于清理闭包语法的 Xcode 源代码编辑器扩展。
-- [Comment Spell Checker](https://github.com/velyan/Comment-Spell-Checker) - 用于拼写检查和自动纠正代码注释的 Xcode 扩展。
+- [Comment Spell Checker](https://github.com/velyan/Comment-Spell-Checker) - 用于拼写检查和自动更正代码注释的 Xcode 扩展。
 - [Mark](https://github.com/velyan/Mark) - 用于生成 MARK 注释的 Xcode 扩展。
 - [Snowonder](https://github.com/Karetski/Snowonder) - Xcode 的神奇导入声明格式化工具。
 - [XGist](https://github.com/Bunn/Xgist) - Xcode 扩展，允许你将选中的文本或整个文件发送到 GitHub 的 Gist，并自动将 Gist URL 复制到剪贴板。
@@ -2188,7 +2188,7 @@ pageClass: container-page container-columns
 - [TTGTagCollectionView](https://github.com/zekunyan/TTGTagCollectionView) - 在垂直可滚动视图中显示简单文本标签或自定义标签视图。
 - [WSTagsField](https://github.com/whitesmith/WSTagsField) - 一个表示不同标签的 iOS 文本字段。
 - [YNSearch](https://github.com/younatics/YNSearch) - 类似 Pinterest 的出色完全可定制搜索视图，使用 Swift 3 编写。
-- [AMTagListView](https://github.com/andreamazz/AMTagListView) - UIScrollView 子类，允许添加高度可定制的标签列表。
+- [AMTagListView](https://github.com/andreamazz/AMTagListView) - UIScrollView 子类，允许添加高度可自定义的标签列表。
 - [RKTagsView](https://github.com/kuler90/RKTagsView) - 高度可定制的 iOS 标签视图（类似 NSTokenField）。支持编辑、多选、Auto Layout 等更多功能。
 - [PARTagPicker](https://github.com/paulrolfe/PARTagPicker) - 此 pod 提供一个视图控制器，用于以 wordpress 或 tumblr 风格选择和创建标签。
 - [TagCellLayout](https://github.com/riteshhgupta/TagCellLayout) - 支持左、中、右对齐的标签 UICollectionView 布局。
@@ -2298,7 +2298,7 @@ pageClass: container-page container-columns
 
 ::: masonry
 ## 步进器
-> UIStepper 子类和增减控件。
+> UIStepper 子类及增减控件。
 - [GMStepper](https://github.com/gmertk/GMStepper) - 一个中间带有滑动标签的步进器。
 - [SnappingStepper](https://github.com/yannickl/SnappingStepper) - 一个用 Swift 编写的优雅的 UIStepper 替代品。
 - [ValueStepper](https://github.com/BalestraPatrick/ValueStepper) - 一个显示其值的步进器对象。
@@ -2327,12 +2327,12 @@ pageClass: container-page container-columns
 > 用于在 Swift 和 Objective-C 中读写 CSV 文件的库。
 - [CSV.swift](https://github.com/yaslab/CSV.swift) - 用 Swift 编写的 CSV 读写库。
 - [CodableCSV](https://github.com/dehesa/CodableCSV) - 逐行逐字段或通过 Swift 的 Codable 接口读写 CSV 文件。
-- [CSwiftV](https://github.com/Daniel1of1/CSwiftV) - 一个用 Swift 编写的符合 RFC 4180 的 CSV 解析器。
+- [CSwiftV](https://github.com/Daniel1of1/CSwiftV) - 一个用 Swift 编写的符合 rfc4180 的 CSV 解析器。
 :::
 
 ::: masonry
 ## 登录
-> 预构建的登录 UI 和认证流程。
+> 预构建的登录界面和认证流程。
 - [LoginKit](https://github.com/IcaliaLabs/LoginKit) - LoginKit 是一种快速简便的方式，可为你的 iOS 应用添加登录/注册用户体验。
 - [Cely](https://github.com/cely-tools/Cely) - 用 Swift 编写的即插即用登录框架。
 - [LFLoginController](https://github.com/awesome-labs/LFLoginController) - 可自定义的登录屏幕，用 Swift 编写。
@@ -2412,7 +2412,7 @@ pageClass: container-page container-columns
 - [Braze](https://www.braze.com/)
 - [Carnival](https://www.sailthru.com)
 - [Catapush](https://www.catapush.com/)
-- [Growth Push](https://growthpush.com) - 在日本很流行。
+- [Growth Push](https://growthpush.com) - 在日本广受欢迎。
 - [Netmera](https://www.netmera.com/)
 - [OneSignal](https://onesignal.com) - 免费。
 - [PushBots](https://pushbots.com/)

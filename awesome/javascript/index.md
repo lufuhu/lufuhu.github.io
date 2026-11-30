@@ -529,10 +529,10 @@ pageClass: container-page container-columns
 - [stroll](https://github.com/hakimel/stroll.js) - 一组 CSS 列表滚动效果，通过 JavaScript 绑定到 DOM。
 - [scrollMonitor](https://github.com/stutrek/scrollMonitor) - 一个简单快速的 API，用于在滚动时监控元素。
 - [plax](https://github.com/cameronmcefee/plax) - 基于 jQuery 的视差效果。
-- [simpleParallax](https://github.com/geosigno/simpleParallax) - 简单小巧的 JavaScript 库，可为任何图像添加视差动画。
 - [jparallax](https://github.com/stephband/jparallax) - 用于创建交互式视差效果的 jQuery 插件。
 - [asscroll](https://github.com/ashthornton/asscroll) - 一种混合平滑滚动方案，结合了虚拟滚动的性能优势和原生滚动的可靠性。
 - [ScrollMenu](https://github.com/s-yadav/ScrollMenu) - 一个替代旧式无聊滚动条的新界面。
+- [simpleParallax](https://github.com/geosigno/simpleParallax) - 简单小巧的 JavaScript 库，可为任何图像添加视差动画。
 :::
 
 ::: masonry

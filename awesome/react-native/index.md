@@ -14,7 +14,7 @@ pageClass: container-page container-columns
 
 ::: masonry
 ## 状态管理
-- [Zustand](https://github.com/pmndrs/zustand) - 状态管理的基本要素。
+- [Zustand](https://github.com/pmndrs/zustand) - 状态管理的基本必需品。
 - [Jotai](https://github.com/pmndrs/jotai) - 原始且灵活的原子状态。
 - [Redux Toolkit](https://github.com/reduxjs/redux-toolkit) - 官方、开箱即用的 Redux 工具集。
 - [Legend State](https://github.com/LegendApp/legend-state) - 超快状态管理，具备细粒度响应性和内置同步。
@@ -57,7 +57,7 @@ pageClass: container-page container-columns
 - [styled-components](https://github.com/styled-components/styled-components) - CSS-in-JS 样式方案，同样适用于 React Native。
 - [Emotion](https://github.com/emotion-js/emotion) - 高性能的 CSS-in-JS 样式组合。
 - [NativeWind](https://github.com/nativewind/nativewind) - React Native 的 Tailwind CSS。
-- [react-native-typography](https://github.com/hectahertz/react-native-typography) - 像素级完美、外观原生的排版样式。
+- [react-native-typography](https://github.com/hectahertz/react-native-typography) - 像素级完美、原生外观的排版样式。
 - [Unistyles](https://github.com/jpudysz/react-native-unistyles) - 基于 C++ 的 StyleSheet 超集，支持主题和断点，专为新架构构建。
 - [react-native-safe-area-context](https://github.com/AppAndFlow/react-native-safe-area-context) - 灵活的安全区域插入处理。
 - [react-native-edge-to-edge](https://github.com/zoontek/react-native-edge-to-edge) - 在 Android 上轻松实现无边框显示。
@@ -66,7 +66,7 @@ pageClass: container-page container-columns
 
 ::: masonry
 ## 存储与数据库
-- [Drizzle ORM](https://github.com/drizzle-team/drizzle-orm) - TypeScript ORM，对 Expo/React Native SQLite 有一流支持。
+- [Drizzle ORM](https://github.com/drizzle-team/drizzle-orm) - TypeScript ORM，对 Expo/React Native SQLite 提供一流支持。
 - [RxDB](https://github.com/pubkey/rxdb) - 本地优先、响应式数据库，可与后端复制同步。
 - [WatermelonDB](https://github.com/Nozbe/WatermelonDB) - 响应式异步数据库，适用于可扩展的强大应用。
 - [react-native-mmkv](https://github.com/mrousavy/react-native-mmkv) - React Native 最快的键值存储，比 AsyncStorage 快约 30 倍。
@@ -146,7 +146,7 @@ pageClass: container-page container-columns
 
 ::: masonry
 ## 测试
-- [Maestro](https://github.com/mobile-dev-inc/Maestro) - 无痛声明式移动端 E2E 自动化。
+- [Maestro](https://github.com/mobile-dev-inc/Maestro) - 移动端无痛声明式 E2E 自动化。
 - [Detox](https://github.com/wix/Detox) - 灰盒端到端测试与自动化框架。
 - [React Native Testing Library](https://github.com/callstack/react-native-testing-library) - 鼓励良好实践的测试工具。
 - [Loki](https://github.com/oblador/loki) - Storybook 的视觉回归测试。
@@ -155,9 +155,9 @@ pageClass: container-page container-columns
 ::: masonry
 ## 地图与定位
 - [react-native-maps](https://github.com/react-native-maps/react-native-maps) - 适用于 iOS 和 Android 的 MapView 组件。
-- [react-native-background-geolocation](https://github.com/transistorsoft/react-native-background-geolocation) - 注重电池续航的后台定位，支持运动检测。
+- [react-native-background-geolocation](https://github.com/transistorsoft/react-native-background-geolocation) - 带运动检测的省电后台定位。
 - [rnmapbox/maps](https://github.com/rnmapbox/maps) - 用于自定义地图体验的 Mapbox 地图。
-- [react-native-google-places-autocomplete](https://github.com/FaridSafi/react-native-google-places-autocomplete) - 可自定义的 Google Places 自动补全。
+- [react-native-google-places-autocomplete](https://github.com/FaridSafi/react-native-google-places-autocomplete) - 可定制的 Google Places 自动补全。
 - [react-native-map-link](https://github.com/tschoffelen/react-native-map-link) - 打开用户偏好的地图应用。
 :::
 
@@ -214,7 +214,7 @@ pageClass: container-page container-columns
 ::: masonry
 ## 面板、菜单与提示
 - [react-native-bottom-sheet](https://github.com/gorhom/react-native-bottom-sheet) - 高性能、可交互的底部面板，支持可配置手势。
-- [Zeego](https://github.com/nandorojo/zeego) - 为 React Native 打造的菜单——真正原生的下拉菜单和上下文菜单。
+- [Zeego](https://github.com/nandorojo/zeego) - React Native 菜单的正确实现——真正的原生下拉菜单和上下文菜单。
 - [react-native-actions-sheet](https://github.com/ammarahm-ed/react-native-actions-sheet) - 跨平台 ActionSheet，提供灵活的 API。
 - [react-native-root-toast](https://github.com/magicismight/react-native-root-toast) - 纯 JavaScript 的提示解决方案。
 - [react-native-true-sheet](https://github.com/lodev09/react-native-true-sheet) - 真正的原生底部面板体验。
@@ -248,12 +248,12 @@ pageClass: container-page container-columns
 - [react-native-permissions](https://github.com/zoontek/react-native-permissions) - 统一的权限 API。
 - [react-native-share](https://github.com/react-native-share/react-native-share) - 原生分享面板和社交分享。
 - [react-native-keychain](https://github.com/oblador/react-native-keychain) - 安全的钥匙串和密钥库访问。
-- [react-native-contacts](https://github.com/morenoh149/react-native-contacts) - 原生联系人访问。
+- [react-native-contacts](https://github.com/morenoh149/react-native-contacts) - 原生通讯录访问。
 - [react-native-background-fetch](https://github.com/transistorsoft/react-native-background-fetch) - iOS 和 Android 上的周期性后台回调。
 - [document-picker](https://github.com/react-native-documents/document-picker) - 文档选择器和查看器。
 - [react-native-haptic-feedback](https://github.com/mkuczera/react-native-haptic-feedback) - 恰到好处的触觉反馈，包括 Core Haptics 模式。
 - [react-native-sensors](https://github.com/react-native-sensors/react-native-sensors) - 对开发者友好的设备传感器访问。
-- [react-native-calendar-events](https://github.com/wmcmahan/react-native-calendar-events) - 适用于 iOS 和 Android 的日历事件访问。
+- [react-native-calendar-events](https://github.com/wmcmahan/react-native-calendar-events) - iOS 和 Android 的日历事件访问。
 - [expo-quick-actions](https://github.com/EvanBacon/expo-quick-actions) - 主屏幕快捷操作和自定义应用图标。
 - [react-native-ssl-pinning](https://github.com/MaxToyberman/react-native-ssl-pinning) - SSL 固定和 Cookie 处理。
 - [react-native-background-downloader](https://github.com/kesha-antonov/react-native-background-downloader) - 下载和上传大文件，即使应用处于后台。
@@ -265,7 +265,7 @@ pageClass: container-page container-columns
 - [Expo Examples](https://github.com/expo/examples) - 展示 Expo API 和集成的示例项目。
 - [rn-diff-purge](https://github.com/react-native-community/rn-diff-purge) - 为 Upgrade Helper 提供支持的原始版本间差异。
 - [React Native](https://reactnative.dev) - 官方文档，包括环境设置、指南和 API 参考。
-- [Expo](https://expo.dev) - 构建 React Native 应用的首选框架：开箱即用的基于文件的路由、原生模块、构建和更新。
+- [Expo](https://expo.dev) - 构建 React Native 应用的首选框架：开箱即用地支持基于文件的路由、原生模块、构建和更新。
 - [React Native Directory](https://reactnative.directory) - 可搜索、可筛选的 React Native 库目录，包含维护状态和新架构兼容性信号。
 :::
 
@@ -288,7 +288,7 @@ pageClass: container-page container-columns
 ## 图表
 - [react-native-graph](https://github.com/margelo/react-native-graph) - 使用 Skia 构建的漂亮、高性能折线图。
 - [react-native-gifted-charts](https://github.com/Abhinandan-Kushwaha/react-native-gifted-charts) - 柱状图、折线图、面积图、饼图、环形图和堆叠图。
-- [victory-native-xl](https://github.com/FormidableLabs/victory-native-xl) - 基于 Skia 和 Reanimated 构建，注重性能的图表库。
+- [victory-native-xl](https://github.com/FormidableLabs/victory-native-xl) - 基于 Skia 和 Reanimated 构建，注重性能的图表。
 :::
 
 ::: masonry
@@ -310,7 +310,7 @@ pageClass: container-page container-columns
 :::
 
 ::: masonry
-## 文本与富文本内容
+## 文本与富内容
 - [react-native-live-markdown](https://github.com/Expensify/react-native-live-markdown) - 即插即用的 TextInput 替代品，支持实时 Markdown 格式化，由 Expensify 开发。
 - [react-native-hyperlink](https://github.com/obipawan/react-native-hyperlink) - 让 URL、邮箱和模糊链接可点击。
 - [react-native-markdown-display](https://github.com/iamacup/react-native-markdown-display) - 100% 兼容 CommonMark 的 Markdown 渲染器。

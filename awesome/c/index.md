@@ -214,14 +214,14 @@ pageClass: container-page container-columns
 ::: masonry
 ## 图形用户界面
 > 小部件工具包，或旨在以类似方式使用的东西。
-- [nuklear](https://github.com/Immediate-Mode-UI/Nuklear) - 小巧的 C89 单头文件控件工具包，公有领域。
+- [nuklear](https://github.com/Immediate-Mode-UI/Nuklear) - 小型、C89、单头文件控件工具包。公有领域。
 - [microui](https://github.com/rxi/microui) - 用可移植 ANSI C 编写的极简即时模式 UI 库。
 - [luigi](https://github.com/nakst/luigi) - 一个极简的单头文件 GUI 库，支持 Win32、X11 和 Essence。
 - [GTK+](https://www.gtk.org/) - 跨平台控件工具包。
 - [IUP](http://webserver2.tecgraf.puc-rio.br/iup/) - 另一个跨平台控件工具包。
 - [nappgui](https://nappgui.com/) - 使用 C 语言构建跨平台桌面应用的专业 SDK。
-- [tinyfiledialogs](https://sourceforge.net/projects/tinyfiledialogs/) - 用于简单对话框的单文件库，兼容许多其他工具包和操作系统。
-- [Tk](http://www.tcl.tk/) - 基础控件工具包，是 Tcl/Tk 的一部分。
+- [tinyfiledialogs](https://sourceforge.net/projects/tinyfiledialogs/) - 用于简单对话框的单文件库。兼容许多其他工具包和操作系统。
+- [Tk](http://www.tcl.tk/) - 基础控件工具包。Tcl/Tk 的一部分。
 - [XForms Toolkit](http://xforms-toolkit.org/) - 为 XWindow 系统设计的控件工具包。
 - [LVGL](https://lvgl.io/) - 嵌入式 GUI，具有易用的图形元素、美观的视觉效果和低内存占用。
 :::
@@ -530,12 +530,12 @@ pageClass: container-page container-columns
 
 ::: masonry
 ## 哈希
-> 用于非加密目的的哈希函数实现。加密哈希
-- [HighwayHash](https://github.com/google/highwayhash) - 快速、强健、使用 SIMD 的哈希函数。也包含 SipHash 的实现（但较慢）。
+> 用于*非*加密目的的哈希函数实现。加密哈希
+- [HighwayHash](https://github.com/google/highwayhash) - 快速、强健、使用 SIMD 的哈希函数。还包含 SipHash 的实现（尽管较慢）。
 - [t1ha](https://github.com/leo-yuriev/t1ha) - Fast Positive Hash——一个可移植、快速的哈希函数。
 - [CLHash](https://github.com/lemire/clhash) - 实现极快的 CLHash 哈希函数的库。仅适用于 Intel Haswell 或更新版本。
 - [SpookyHash](https://github.com/centaurean/spookyhash) - 极快的哈希函数。
-- [xxHash](http://cyan4973.github.io/xxHash) - 极快的哈希算法，提供 32 位和 64 位版本。
+- [xxHash](http://cyan4973.github.io/xxHash) - 极快的哈希算法。提供 32 位和 64 位版本。
 :::
 
 ::: masonry
@@ -756,24 +756,24 @@ pageClass: container-page container-columns
 
 ::: masonry
 ## 参考书籍
-- [C: A Reference Manual 5E](https://savedparadigms.files.wordpress.com/2014/09/harbison-s-p-steele-g-l-c-a-reference-manual-5th-ed.pdf) - C99 完整参考书。
-- [C in a Nutshell 2E](http://shop.oreilly.com/product/0636920033844.do) - C11 简明参考书。
-- [C Pocket Reference](http://shop.oreilly.com/product/9780596004361.do) - C99 简明参考书。
-- [The C Programming Language 2E](https://en.wikipedia.org/wiki/The_C_Programming_Language) - C 语言创始人所著的原始书籍。
+- [C: A Reference Manual 5E](https://savedparadigms.files.wordpress.com/2014/09/harbison-s-p-steele-g-l-c-a-reference-manual-5th-ed.pdf) - C99 的完整参考书。
+- [C in a Nutshell 2E](http://shop.oreilly.com/product/0636920033844.do) - C11 的简明参考书。
+- [C Pocket Reference](http://shop.oreilly.com/product/9780596004361.do) - C99 的简明参考书。
+- [The C Programming Language 2E](https://en.wikipedia.org/wiki/The_C_Programming_Language) - C 语言的原始著作，由创建者编写。
 :::
 
 ::: masonry
 ## 入门书籍
-- [C Primer Plus 6E](https://www.pearson.com/us/higher-education/program/Prata-C-Primer-Plus-6th-Edition/PGM4399.html) - C11 编程完整教程。
+- [C Primer Plus 6E](https://www.pearson.com/us/higher-education/program/Prata-C-Primer-Plus-6th-Edition/PGM4399.html) - C11 编程的完整教程。
 - [C Programming: A Modern Approach](http://knking.com/books/c2/index.html) - 学习 C 语言基础的优秀书籍。
 - [Head First C](http://shop.oreilly.com/product/0636920015482.do) - 'Head-first' 风格的 C 语言学习书籍。
 :::
 
 ::: masonry
 ## 中级书籍
-- [21st Century C](http://shop.oreilly.com/product/0636920033677.do) - 优秀的 C 语言第二本编程书。
+- [21st Century C](http://shop.oreilly.com/product/0636920033677.do) - 优秀的 C 语言*第二本*编程书。
 - [Understanding and Using C Pointers](http://shop.oreilly.com/product/0636920028000.do) - 深入讲解 C 语言指针的资源。
-- [ZeroMQ](http://shop.oreilly.com/product/0636920026136.do) - 使用 ZeroMQ 与 C 语言结合的书籍。
+- [ZeroMQ](http://shop.oreilly.com/product/0636920026136.do) - 在 C 中使用 ZeroMQ 的书籍。
 :::
 
 ::: masonry
