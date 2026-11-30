@@ -27,7 +27,6 @@ pageClass: container-page
         reader.readAsDataURL(file);
         readBarcodes(file, {
           tryHarder: true,
-          formats: ['QRCode'],
           maxNumberOfSymbols: 1,
         }).then((codes) => {
           if (codes.length > 0) {

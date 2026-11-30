@@ -1,6 +1,6 @@
 ---
 title: 单位转换
-description: 在不同单位之间进行转换
+description: 支持长度、重量、温度、面积、体积、数据等多种类别，同类单位之间相互转换
 sidebar: false
 aside: false
 lastUpdated: false

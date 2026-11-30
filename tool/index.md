@@ -6,7 +6,7 @@ column: 3
 features:
   - title: 单位转换
     link: /tool/unit-convert/
-    details: 在不同单位之间进行转换。
+    details: 支持长度、重量、温度、面积、体积、数据等多种类别，同类单位之间相互转换。
     icon:
       html: <span class="icon-[withicons-suite--component]"></span>
       size: 2rem
@@ -41,28 +41,28 @@ features:
       position: 'left'
   - title: OTP 生成
     link: /tool/otp/
-    details: 生成 TOTP 一次性密码，适用于 MFA / 2FA 双因素认证场景。
+    details: 生成并校验 TOTP 一次性密码，支持二维码导出与识别，适用于 MFA / 2FA 双因素认证。
     icon:
       html: <span class="icon-[streamline-freehand-color--password-desktop-lock-approved]"></span>
       size: 2rem
       position: 'left'
   - title: 颜色转换
     link: /tool/color/
-    details: 在 HEX、RGB、HSL 及 CSS 颜色名称等格式之间相互转换。
+    details: 在 HEX、RGB、HSL、HSV、CMYK、Lab 等 10 种颜色格式之间相互转换。
     icon:
       html: <span class="icon-[fluent-emoji-flat--artist-palette]"></span>
       size: 2rem
       position: 'left'
   - title: ULID 生成
     link: /tool/ulid/
-    details: 生成可按字典序排序的 ULID 通用唯一标识符，适合用作数据库主键。
+    details: 生成按字典序可排序的 ULID 唯一标识符，支持递增模式及 ULID 与 UUID 互转。
     icon:
       html: <span class="icon-[streamline-ultimate-color--arrange-number]"></span>
       size: 2rem
       position: 'left'
   - title: UUID 生成
     link: /tool/uuid/
-    details: 生成 128 位 UUID 通用唯一标识符，用于标识计算机系统中的信息。
+    details: 生成 128 位通用唯一标识符（UUID），支持 V1 ~ V7 多种版本。
     icon:
       html: <span class="icon-[vp--uuid]"></span>
       size: 2rem

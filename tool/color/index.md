@@ -1,6 +1,6 @@
 ---
 title: Color 转换
-description: 在不同格式（十六进制、rgb、hsl和css名称）之间转换颜色
+description: 在 HEX、RGB、HSL、HSV、CMYK、Lab 等 10 种颜色格式之间相互转换
 sidebar: false
 aside: false
 lastUpdated: false

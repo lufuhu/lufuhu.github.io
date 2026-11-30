@@ -1,6 +1,6 @@
 ---
 title: OTP 生成
-description: 一次性密码生成，常用于多因素认证（MFA）/双因素认证（2FA）。
+description: 生成并校验 TOTP 一次性密码，支持二维码导出与识别，适用于 MFA / 2FA 双因素认证。
 sidebar: false
 aside: false
 lastUpdated: false
