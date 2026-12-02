@@ -4,6 +4,13 @@ title: 在线工具
 pageClass: tool-page
 column: 3
 features:
+  - title: 图片转换
+    link: /tool/image-convert/
+    details: 支持超过 100 种主要文件格式的图片转换。
+    icon:
+      html: <span class="icon-[vp--image-convert]"></span>
+      size: 2rem
+      position: 'left'
   - title: 单位转换
     link: /tool/unit-convert/
     details: 支持长度、重量、温度、面积、体积、数据等多种类别，同类单位之间相互转换。
