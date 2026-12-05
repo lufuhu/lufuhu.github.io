@@ -15,8 +15,8 @@ pageClass: container-page
     (scope) => {
       const module = scope.window.ImageMagick;
       scope.formatOptions = [];
-      module.Initialize().then(() => {
-        scope.formatOptions = module.MagickFormatInfo.all;
+      module.Initialize().then(async () => {
+        scope.formatOptions = await module.getFormats();
         console.log(scope.formatOptions)
       });
       scope.image = '';
