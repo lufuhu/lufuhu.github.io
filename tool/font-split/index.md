@@ -13,7 +13,9 @@ pageClass: container-page
   :scripts="['/assets/iife/cn-font-split/index.js', '/assets/iife/fflate/index.js', '/assets/iife/bytes/index.js']"
   :load="
     (scope) => {
-      const fontSplit = scope.window.CnFontSplit;
+      const module = scope.window.CnFontSplit;
+      module.Initialize();
+      const fontSplit =module.fontSplit;
       const fflate = scope.window.Fflate;
       const bytes = scope.window.Bytes;
       scope.results = '';

@@ -17,7 +17,6 @@ pageClass: container-page
       scope.formatOptions = [];
       module.Initialize().then(async () => {
         scope.formatOptions = await module.getFormats();
-        console.log(scope.formatOptions)
       });
       scope.image = '';
       scope.filename = '';
